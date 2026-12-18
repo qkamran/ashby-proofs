@@ -180,7 +180,7 @@
   "date": "2026-12-02"
  },
  "AshbyProofs.Info.norm_converse": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -192,7 +192,7 @@
   "companion": "Proposition 3(i)"
  },
  "AshbyProofs.Info.norm_compliance_requires": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -201,7 +201,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.norm_compliance_attained": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",

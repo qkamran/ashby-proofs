@@ -49,6 +49,21 @@
   "sha256": "847dcadf17adfc2fdaf034db0443f84fa74845de503e48e9aa1702e15103fddd",
   "text": ": negMulLog (4⁻¹ : ℝ) = 2⁻¹ * log 2"
  },
+ "AshbyProofs.Info.norm_compliance_attained": {
+  "file": "Normative.lean",
+  "sha256": "2f95b053aa38ba45ff58ed18d633391c676ef67c9be10ae4248b3ad2c6193853",
+  "text": "(pX : X → ℝ) (anorm : X → A) : let κ : X → A → ℝ := fun x a => if a = anorm x then 1 else 0 errProb pX κ anorm id = 0 ∧ mutualInfo pX κ = entropy (lawK pX anorm)"
+ },
+ "AshbyProofs.Info.norm_compliance_requires": {
+  "file": "Normative.lean",
+  "sha256": "4eed4dbaac23eae61d073d9ffde06d713bed45063f93b1a528e1e166324fcd95",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (anorm : X → A) (pol : M → A) (hE : errProb pX κ anorm pol = 0) : entropy (lawK pX anorm) ≤ mutualInfo pX κ"
+ },
+ "AshbyProofs.Info.norm_converse": {
+  "file": "Normative.lean",
+  "sha256": "7dbe9dc04d4ded4721ab6cf69369e88edfa0a79d1037c05db440e82216292165",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (anorm : X → A) (pol : M → A) : (entropy (lawK pX anorm) - mutualInfo pX κ - 1) / logb 2 (univ.image anorm).card ≤ errProb pX κ anorm pol"
+ },
  "AshbyProofs.Info.requisite_info_achievable": {
   "file": "TheoremA.lean",
   "sha256": "03f790bbfbdec2fde4c4efc5d3a7df7742bd77c0665d335722730fe856a4b8ee",

@@ -18,7 +18,7 @@ that `astar` is optimal for a loss, so they apply word for word to the norm acti
 chapter's proof sketch says. The Lean form is therefore stronger than the paper's: it does
 not need `A_P`, `L_P` or the uniqueness of the minimiser at all.
 
-Status: statements PROPOSED (not frozen, awaiting Qeis's approval).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
 -/
 
 namespace AshbyProofs.Info

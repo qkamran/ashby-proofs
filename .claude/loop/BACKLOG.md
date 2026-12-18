@@ -3,7 +3,7 @@
 
 | # | Item | Paper | Deps | Status | Next step |
 |---|---|---|---|---|---|
-| 1 | Norm converse as a corollary of `requisite_info_converse` (the Lean theorem never uses optimality of `astar`) | c Prop 2(i); C Lemma 7, Prop 3(i) | — | checked (statement pending approval) | Done 2026-12-18 in Normative.lean: `norm_converse`, `norm_compliance_requires`, `norm_compliance_attained`. Qeis to approve, then `freeze.py lock` each. |
+| 1 | Norm converse as a corollary of `requisite_info_converse` (the Lean theorem never uses optimality of `astar`) | c Prop 2(i); C Lemma 7, Prop 3(i) | — | checked | Done 2026-12-18 in Normative.lean; statements approved by Qeis and frozen 2026-12-18. |
 | 2 | `I(X;M) ≤ H(M) ≤ log₂ |M|` | C Lemma for Prop 6(v) | — | todo | Use `deficit_ge`-style Gibbs argument with uniform comparison law. |
 | 3 | Central-regulator bound | c Prop 5(ii); C Prop 6(v) | 2 | todo | Combine item 2 with `requisite_info_converse`. |
 | 4 | Conditional entropy `H(U|V)` for a joint law on finite types; `H(U|V) = H(U,V) − H(V)`; non-negativity | C §1 notation | — | todo | Define on `U × V → ℝ`; reuse `entropy`. Statement needs Qeis's approval (new definition). |
