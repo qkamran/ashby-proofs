@@ -249,6 +249,11 @@
   "sha256": "39fb8368da1a0f1d833ea002d85b9e81cd29455bd6effff8d66c04a83ba586b8",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (Δ : A → ℝ) (δ : ℝ) (hδ : 0 ≤ δ) (hΔ : ∀ k, δ ≤ Δ k) {p : ℝ} (hp : p ≤ ∑ x, pX x) : δ * p ≤ phiGap pX astar Δ p"
  },
+ "AshbyProofs.Info.gap_nonneg": {
+  "file": "RhoZero.lean",
+  "sha256": "a5a2104123f4739c3878c0551ecaad79c02c25b9c4ae484d54bcee7d5ff8d1b9",
+  "text": "{w q : ℝ} (hw : 0 ≤ w) (hq : 0 ≤ q) (hwq : 0 < w → 0 < q) : 0 ≤ w * (log w - log q) - (w - q)"
+ },
  "AshbyProofs.Info.garble_expLoss": {
   "file": "Garbling.lean",
   "sha256": "194bc81dfc9fff0f58005eaf01101eeea7d741b9781b236b4cee075d1621b954",
@@ -268,6 +273,11 @@
   "file": "Garbling.lean",
   "sha256": "4509e6d5cf674fbf7f7b72c2b95a3d14dd9e3fe04dce7ce31ed4af781814e2d3",
   "text": "[Nonempty A] [DecidableEq Y] [DecidableEq Z] (pX : X → ℝ) (σ : X → Y → ℝ) (γ : Y → Z → ℝ) (hγ0 : ∀ y z, 0 ≤ γ y z) (hγ1 : ∀ y, ∑ z, γ y z = 1) (L : A → X → ℝ) : structRegret pX σ L ≤ structRegret pX (compKernel σ γ) L"
+ },
+ "AshbyProofs.Info.gibbs_eq_of_le": {
+  "file": "RhoZero.lean",
+  "sha256": "a25f0e762f445b976244f90af1ca9072657c393f61e481418835d69a820a2997",
+  "text": "{w q : ℝ} (hw : 0 ≤ w) (hq : 0 ≤ q) (hwq : 0 < w → 0 < q) (h : w * (log w - log q) - (w - q) ≤ 0) : w = q"
  },
  "AshbyProofs.Info.gibbs_term": {
   "file": "TheoremA.lean",
@@ -319,6 +329,11 @@
   "sha256": "aa4c5e287f36ad495b979759a3a19bde2ce0cd23b1ef20bb40336810b731d7e3",
   "text": "(pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (hp1 : ∑ x, pX x = 1) (aold : X → B) (ν : B → M → ℝ) (hn0 : ∀ b m, 0 ≤ ν b m) (hn1 : ∀ b, ∑ m, ν b m = 1) (anew : X → A) (pol : M → A) (hE : errProb pX (fun x => ν (aold x)) anew pol = 0) : ∃ f : B → A, ∀ x, anew x = f (aold x)"
  },
+ "AshbyProofs.Info.indep_of_mutualInfo_le_zero": {
+  "file": "RhoZero.lean",
+  "sha256": "fc4d9110ebb38ab4f78e2d4b325900a9d952adb5b19494d88e11746763e5f282",
+  "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (hI : mutualInfo pX κ ≤ 0) : ∀ x m, pX x * κ x m = pX x * lawM pX κ m"
+ },
  "AshbyProofs.Info.infoK_le_entropy": {
   "file": "Capacity.lean",
   "sha256": "b7c1f8de05ae5d20374dea91e0651ea3412e422c8a5f3f337711daa89469cbc5",
@@ -344,6 +359,11 @@
   "sha256": "9a1f9d634a99f42567132e45fad78d2e93cb847c1814b9b1e8302c1062a3c404",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ay : A × Y) : 0 ≤ jointKY pX astar σ ay"
  },
+ "AshbyProofs.Info.joint_pos_imp": {
+  "file": "RhoZero.lean",
+  "sha256": "d5730ff8e334e5e6b3fa9b65ab4d2ef82be1d471aaf2f9705450a394209f994b",
+  "text": "{M : Type*} (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (x : X) (m : M) : 0 < pX x * κ x m → 0 < pX x * lawM pX κ m"
+ },
  "AshbyProofs.Info.lawK_comp": {
   "file": "Attenuation.lean",
   "sha256": "ae270d828c0f02e69a46675468efd471c863e4ae05bb2e78d9822a796750f46b",
@@ -358,6 +378,11 @@
   "file": "Recursion.lean",
   "sha256": "ca11dda4ccfc1ef9cb6408ea7b82c0944a6b77811585f03c6f1e3338aae69f0a",
   "text": "{Y B : Type*} [Fintype Y] [Fintype B] [DecidableEq B] (q : Y → ℝ) (hq1 : ∑ y, q y = 1) (a : Y → B) : ∑ b, lawK q a b = 1"
+ },
+ "AshbyProofs.Info.lawM_nonneg": {
+  "file": "RhoZero.lean",
+  "sha256": "481d9aa8b0e1fa3f061d4c034def177b23f223c3c13bdbe6780a4f3028304977",
+  "text": "{M : Type*} (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (m : M) : 0 ≤ lawM pX κ m"
  },
  "AshbyProofs.Info.lawM_sum": {
   "file": "TheoremA.lean",
@@ -419,6 +444,11 @@
   "sha256": "9dba03a4a6023b32ad7b122d36d782af07124f0711b276af40337c3dfad4656b",
   "text": "{N : Type*} [Fintype N] (pX : X → ℝ) (κ : X → N → ℝ) : mutualInfo pX κ = entropy pX - condEntropy (fun xn : X × N => pX xn.1 * κ xn.1 xn.2)"
  },
+ "AshbyProofs.Info.mutualInfo_gap_sum": {
+  "file": "RhoZero.lean",
+  "sha256": "f11820c68b1c6c09a60df6ca54a66cfe6b9164ef5dea46bc84ce274080baba9a",
+  "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) : mutualInfo pX κ * log 2 = ∑ x, ∑ m, (pX x * κ x m * (log (pX x * κ x m) - log (pX x * lawM pX κ m)) - (pX x * κ x m - pX x * lawM pX κ m))"
+ },
  "AshbyProofs.Info.mutualInfo_le_entropy_lawM": {
   "file": "InfoBounds.lean",
   "sha256": "9871860735d495a3f43b52582a6df6328f5b49f783ba6de0b899dabe3be56ff1",
@@ -433,6 +463,16 @@
   "file": "InfoRegret.lean",
   "sha256": "cecb55ac1cbef85cecac9ac53e52b82c2b5c2c0f038cf8a6096720d17c220d9f",
   "text": "{M₁ M₂ : Type*} [Fintype M₁] [Fintype M₂] (pX : X → ℝ) (hp1 : ∑ x, pX x = 1) (a b : ℝ) (hab : a + b = 1) (κ₁ : X → M₁ → ℝ) (hk₁ : ∀ x, ∑ m, κ₁ x m = 1) (κ₂ : X → M₂ → ℝ) (hk₂ : ∀ x, ∑ m, κ₂ x m = 1) : mutualInfo pX (mixKernel a b κ₁ κ₂) = a * mutualInfo pX κ₁ + b * mutualInfo pX κ₂"
+ },
+ "AshbyProofs.Info.mutualInfo_mul_log_two": {
+  "file": "RhoZero.lean",
+  "sha256": "5e1315e89ed1d3a6043aedcbc88e022808afff11ddea1cb6795de1eb3b52e66b",
+  "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) : mutualInfo pX κ * log 2 = ∑ x, ∑ m, pX x * κ x m * (log (pX x * κ x m) - log (pX x * lawM pX κ m))"
+ },
+ "AshbyProofs.Info.mutualInfo_nonneg": {
+  "file": "RhoZero.lean",
+  "sha256": "6539b4d747bf7d0b2d86bbf9045d3473d7b82d6bc4ad155f88102fb24aab15d9",
+  "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) : 0 ≤ mutualInfo pX κ"
  },
  "AshbyProofs.Info.negMulLog_half": {
   "file": "Addendum.lean",
@@ -534,6 +574,11 @@
   "sha256": "8638ec04a84b931611e02326dceee4e2afa624c802ad241efeef79e894ea2377",
   "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (L : A → X → ℝ) (astar : X → A) (Δ : ℝ) (hgap : ∀ x a, a ≠ astar x → Δ ≤ L a x - L (astar x) x) (pol : M → A) : Δ * errProb pX κ astar pol ≤ regret pX κ L astar pol"
  },
+ "AshbyProofs.Info.regret_ge_of_mutualInfo_le_zero": {
+  "file": "RhoZero.lean",
+  "sha256": "2f2e5212bdfd8a3ee74e1274a70827a109c58b4d54f9a5ff8f7eae5fe19c4996",
+  "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (hI : mutualInfo pX κ ≤ 0) (L : A → X → ℝ) (astar : X → A) (pol : M → A) (c : ℝ) (hc : ∀ a, c ≤ ∑ x, pX x * (L a x - L (astar x) x)) : c ≤ regret pX κ L astar pol"
+ },
  "AshbyProofs.Info.regret_ge_phiGap": {
   "file": "InfoRegret.lean",
   "sha256": "c171349fa37306e4b87a8ab62ddd077f536c12f68d92dba05c94ebba99c90ca2",
@@ -608,6 +653,16 @@
   "file": "InfoRegret.lean",
   "sha256": "e21c913129fb05374049f41a7087b42d13482c1f8ee0583e5df30eea9c66a788",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, L (astar x) x ≤ L a x) (R : ℝ) : 0 ≤ rhoStar pX L astar R"
+ },
+ "AshbyProofs.Info.rhoStar_zero_eq": {
+  "file": "RhoZero.lean",
+  "sha256": "1ecc067aeb2dc101069f6a7211a4c78951675ed66effc788574464461a4b0035",
+  "text": "[Nonempty A] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, L (astar x) x ≤ L a x) : rhoStar pX L astar 0 = univ.inf' univ_nonempty (fun a => ∑ x, pX x * (L a x - L (astar x) x))"
+ },
+ "AshbyProofs.Info.rhoStar_zero_ge": {
+  "file": "RhoZero.lean",
+  "sha256": "3e961ff354fab846f0d5acadde606cfd44d91e62b5015e17756a8fe7f4d28b03",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (L : A → X → ℝ) (astar : X → A) (c : ℝ) (hc : ∀ a, c ≤ ∑ x, pX x * (L a x - L (astar x) x)) : c ≤ rhoStar pX L astar 0"
  },
  "AshbyProofs.Info.rhoStar_zero_le": {
   "file": "InfoRegret.lean",

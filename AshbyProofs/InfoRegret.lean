@@ -18,7 +18,7 @@ with `I(X;M) ≤ R`. The model sets are taken to be `Fin n`, `n : ℕ`; every fi
 bijection with one of them, and `rhoStar_le_regret` accepts regulators on any finite type.
 `phiGap pX astar Δ p` is `Φ(p) = inf {∑ₖ qₖ Δ(k) : 0 ≤ qₖ ≤ Pr[K = k], ∑ₖ qₖ ≥ p}`.
 
-Not formalised here: the lower half of Theorem 2(ii) at R = 0 (it needs I(X;M) = 0 ⇒ M ⊥ X),
+Not formalised here: the lower half of Theorem 2(ii) at R = 0 (now in RhoZero.lean, item 16),
 the sharp converse through φ̄⁻¹ in Theorem 2(iii), and the cheapest-first formula and convexity
 of Φ in Proposition 1 (only the bound, monotonicity and Φ(p) ≥ Δ_min·p are checked).
 

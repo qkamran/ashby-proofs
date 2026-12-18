@@ -10,7 +10,7 @@ The upper half is `rhoStar_zero_le` (InfoRegret.lean). The lower half needs: a r
 `I(X;M) ≤ 0` has `M` independent of `X`, i.e. `pX x · κ x m = pX x · p_M(m)` for all `x, m`.
 This is the equality case of Gibbs' inequality, proved here from `log t < t − 1` for `t ≠ 1`.
 
-Status: proved, statements proposed (awaiting Qeis's approval).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
 -/
 
 namespace AshbyProofs.Info

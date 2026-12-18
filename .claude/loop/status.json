@@ -1203,7 +1203,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.mutualInfo_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1212,7 +1212,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.indep_of_mutualInfo_le_zero": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1221,7 +1221,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.regret_ge_of_mutualInfo_le_zero": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1230,7 +1230,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_zero_ge": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1239,7 +1239,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_zero_eq": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
