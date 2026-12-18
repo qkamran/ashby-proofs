@@ -16,7 +16,7 @@ Relation to Eq. (39): for `n` autonomous units with independent parts the chapte
 (two units: `Structure.entBits_prod`); the bound here holds for any decision-relevant
 partition, with or without the product structure.
 
-Status: statement PROPOSED (not frozen, awaiting Qeis's approval).
+Status: proved; statement approved by Qeis and frozen on 18 December 2026.
 -/
 
 namespace AshbyProofs.Info

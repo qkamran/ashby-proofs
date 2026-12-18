@@ -5,7 +5,7 @@
 |---|---|---|---|---|---|
 | 1 | Norm converse as a corollary of `requisite_info_converse` (the Lean theorem never uses optimality of `astar`) | c Prop 2(i); C Lemma 7, Prop 3(i) | — | checked | Done 2026-12-18 in Normative.lean; statements approved by Qeis and frozen 2026-12-18. |
 | 2 | `I(X;M) ≤ H(M) ≤ log₂ |M|` | C Lemma for Prop 6(v) | — | checked | Done 2026-12-18 in InfoBounds.lean; statements approved by Qeis and frozen 2026-12-18. Unblocks item 3. |
-| 3 | Central-regulator bound | c Prop 5(ii); C Prop 6(v) | 2 | checked (statement pending approval) | Done 2026-12-18 in Central.lean: `central_regulator_bound`, general form with H(K) and log₂|K|. The Σᵢ form of Eq. (39) follows once item 10 gives H(K) = Σ H(Kᵢ) for n units. Qeis to approve, then `freeze.py lock`. |
+| 3 | Central-regulator bound | c Prop 5(ii); C Prop 6(v) | 2 | checked | Done 2026-12-18 in Central.lean: `central_regulator_bound`, general form with H(K) and log₂|K|. The Σᵢ form of Eq. (39) follows once item 10 gives H(K) = Σ H(Kᵢ) for n units. Statement approved by Qeis and frozen 2026-12-18. |
 | 4 | Conditional entropy `H(U|V)` for a joint law on finite types; `H(U|V) = H(U,V) − H(V)`; non-negativity | C §1 notation | — | todo | Define on `U × V → ℝ`; reuse `entropy`. Statement needs Qeis's approval (new definition). |
 | 5 | Data processing for conditional entropy: `U − V − W` Markov ⇒ `H(U|V) ≤ H(U|W)` | C Lemma 8 | 4 | todo | Gibbs on comparison weights, as in `deficit_ge`. Define Markov by kernel factorisation. |
 | 6 | Theorem 6 (structure bound) | c Thm 6; C Thm 7 | 5, converse | todo | Fano via `deficit_ge` with `Y_S` in place of `X`. |

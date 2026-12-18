@@ -1,4 +1,9 @@
 {
+ "AshbyProofs.Info.central_regulator_bound": {
+  "file": "Central.lean",
+  "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (entropy (lawK pX astar) - C - 1) / logb 2 (univ.image astar).card ≤ errProb pX κ astar pol"
+ },
  "AshbyProofs.Info.deficit_ge": {
   "file": "TheoremA.lean",
   "sha256": "0a7b77755544c7098db2b7e7e5c6f8548d49a7658b2c80d8326c46c03fe5581f",

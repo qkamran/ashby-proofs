@@ -237,7 +237,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.central_regulator_bound": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
