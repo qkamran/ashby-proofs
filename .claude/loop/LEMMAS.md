@@ -51,3 +51,6 @@
 | `Info.sum_negMulLog_mul` | InfoRegret.lean | `∑ η(t fᵢ) = t ∑ η(fᵢ) + (∑ fᵢ) η(t)` |
 | `Info.phiGap`, `Info.regret_ge_phiGap`, `Info.phiGap_mono`, `Info.gap_mul_le_phiGap` | InfoRegret.lean | Φ as `sInf`; ρ ≥ Φ(Pr[E]); monotone; Φ(p) ≥ Δ_min p |
 | `Info.sum_lawK`, `Info.errProb_le_one`, `Info.logb_card_nonneg` | InfoRegret.lean | `∑ Pr[K=k] = ∑ pX`; `Pr[E] ≤ ∑ pX`; `0 ≤ log₂ n` |
+| `Info.gibbs_eq_of_le` | RhoZero.lean | equality case: `w(log w − log q) − (w − q) ≤ 0` ⇒ `w = q` |
+| `Info.mutualInfo_gap_sum` | RhoZero.lean | `I(X;M)·ln 2 = ∑ₓ∑ₘ` of non-negative Gibbs gaps; gives `I ≥ 0` and `I = 0 ⇒` independence |
+| `Info.lawM_nonneg`, `Info.joint_pos_imp` | RhoZero.lean | `p_M ≥ 0`; `p(x,m) > 0 ⇒ p(x)p(m) > 0` |

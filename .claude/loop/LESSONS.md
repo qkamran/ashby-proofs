@@ -62,3 +62,6 @@
 - Convexity of an infimum: from `c ≤ a r₁ + b r₂` for all feasible pairs, pass to the infima one at a time with `Real.sInf_smul_of_nonneg` (`a * sInf S = sInf (a • S)`, needs `open scoped Pointwise`) and `le_csInf` on `a • S`.
 - Time sharing is a kernel on `M₁ ⊕ M₂`; split the joint sum with `Equiv.prodSumDistrib` and `Fintype.sum_sum_type`, and `negMulLog_mul` gives the `η(a) + η(b)` terms that cancel between H(M) and H(X,M).
 - A converse with I(K;M) instead of I(X;M) is `capacity_converse` with `ι = Unit`; `capK` then reduces by `simp [capK]`.
+- Equality in Gibbs: write the quantity as a sum of gaps `w(log w − log q) − (w − q) ≥ 0`; a sum ≤ 0 of non-negative terms makes each zero (`sum_eq_zero_iff_of_nonneg` twice), and `Real.log_lt_sub_one_of_pos` (t ≠ 1) turns a zero gap into `w = q`.
+- `I(X;M)·ln 2` as `∑ p(x,m)(log p(x,m) − log p(x)p(m))`: split `log(p(x)·p(m))` only where `p(x,m) ≠ 0` (then both factors are positive); elsewhere the term is 0.
+- `linter.unusedFintypeInType` also fires for `[Fintype M]` on a lemma about `lawM` alone (only `Fintype X` is used); drop it.

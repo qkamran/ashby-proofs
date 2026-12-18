@@ -19,3 +19,4 @@ import AshbyProofs.Attenuation
 import AshbyProofs.Capacity
 import AshbyProofs.Garbling
 import AshbyProofs.InfoRegret
+import AshbyProofs.RhoZero

@@ -1201,5 +1201,53 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.mutualInfo_nonneg": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.indep_of_mutualInfo_le_zero": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.regret_ge_of_mutualInfo_le_zero": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_zero_ge": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_zero_eq": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "mutualInfo_nonneg, indep_of_mutualInfo_le_zero, regret_ge_of_mutualInfo_le_zero, rhoStar_zero_ge, rhoStar_zero_eq",
+  "chapter": "Remark 1, ρ* at zero rate: I(X;M) = 0 forces independence, so ρ*(0) = minₐ E[L(a,X)] − E[L(a*(X),X)]",
+  "companion": "Theorem 2(ii) (lower half at R = 0; with the upper half, equality)"
  }
 }

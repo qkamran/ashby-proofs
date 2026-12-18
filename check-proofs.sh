@@ -148,6 +148,11 @@ open AshbyProofs
 #print axioms Info.rhoStar_ge_phiGap
 #print axioms Info.structure_regret_ge_rhoStar
 #print axioms Info.normRegret_ge_rhoStar
+#print axioms Info.mutualInfo_nonneg
+#print axioms Info.indep_of_mutualInfo_le_zero
+#print axioms Info.regret_ge_of_mutualInfo_le_zero
+#print axioms Info.rhoStar_zero_ge
+#print axioms Info.rhoStar_zero_eq
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="
