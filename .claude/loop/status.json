@@ -292,5 +292,23 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.margV_jointUW": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.condEntropy_data_processing": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

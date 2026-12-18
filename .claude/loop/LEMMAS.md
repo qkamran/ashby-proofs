@@ -18,3 +18,6 @@
 | `Info.condEntropy_eq_sum` | CondEntropy.lean | `H(U|V) = ∑ v, p_V(v)·H(U | V = v)` (needs only `pUV ≥ 0`) |
 | `Info.condEntropy_row` | CondEntropy.lean | per-`v`: `∑ u nml p(u,v) − nml p_V(v) = p_V(v)·∑ u nml (p(u,v)/p_V(v))` |
 | `Info.condEntropy_nonneg`, `Info.condEntropy_le_logb_card` | CondEntropy.lean | `0 ≤ H(U|V) ≤ log₂ |U|` |
+| `Info.jointUW` | DataProcessing.lean | law of `(U, W)` for the Markov chain `U − V − W`: `∑ v, pUV (u, v) * κ v w` |
+| `Info.margV_jointUW` | DataProcessing.lean | law of `W` is `∑ v, p_V(v)·κ v w` |
+| `Info.condEntropy_data_processing` | DataProcessing.lean | `H(U|V) ≤ H(U|W)` for `U − V − W` (needs `pUV ≥ 0`, `κ` a kernel; no normalisation) |
