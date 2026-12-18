@@ -6,3 +6,4 @@
 - 2026-12-18 (cloud session): backlog item 1 done. New file AshbyProofs/Normative.lean with norm_converse, norm_compliance_requires, norm_compliance_attained (chapter Prop 2(i); companion Prop 3(i)), each a direct corollary of Theorem 1. lake build passed (18,305 jobs); no sorry; standard axioms only. Status checked-pending-approval; statements not frozen.
 - 2026-12-18 (cloud session): Qeis approved the three Normative.lean statements; frozen with freeze.py lock; status set to checked.
 - 2026-12-18 (cloud session): backlog item 2 done. New file AshbyProofs/InfoBounds.lean: entropy_le_logb_card, mutualInfo_le_entropy_lawM, mutualInfo_le_logb_card (Jensen + negMulLog chain rule). lake build passed (18,307 jobs); no sorry; standard axioms only. Status checked-pending-approval; not frozen.
+- 2026-12-18 (cloud session): Qeis approved the three InfoBounds.lean statements; frozen with freeze.py lock; status set to checked.

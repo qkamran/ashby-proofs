@@ -14,7 +14,7 @@ Companion: the lemma used for Proposition 6(v) (central-regulator bound); chapte
   (`negMulLog (p·κ) = κ·negMulLog p + p·negMulLog κ`, and `negMulLog κ ≥ 0` on `[0,1]`).
 * `mutualInfo_le_logb_card`: the two combined.
 
-Status: statements PROPOSED (not frozen, awaiting Qeis's approval).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
 -/
 
 namespace AshbyProofs.Info

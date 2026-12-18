@@ -4,6 +4,11 @@
   "sha256": "0a7b77755544c7098db2b7e7e5c6f8548d49a7658b2c80d8326c46c03fe5581f",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (c : X → M → ℝ) (hc0 : ∀ x m, 0 ≤ c x m) (hcpos : ∀ x m, 0 < pX x * κ x m → 0 < c x m) (hcsum : ∑ x, ∑ m, pX x * lawM pX κ m / lawK pX astar (astar x) * c x m ≤ 1) : ∑ x, ∑ m, pX x * κ x m * log (c x m) ≤ (∑ x, negMulLog (pX x) + ∑ m, negMulLog (lawM pX κ m) - ∑ xm : X × M, negMulLog (pX xm.1 * κ xm.1 xm.2)) - ∑ a, negMulLog (lawK pX astar a)"
  },
+ "AshbyProofs.Info.entropy_le_logb_card": {
+  "file": "InfoBounds.lean",
+  "sha256": "f161180b06b352cf5cdb7895957ab789a3cb6fa906db15046a239ca64346a070",
+  "text": "{α : Type*} [Fintype α] (p : α → ℝ) (hp0 : ∀ a, 0 ≤ p a) (hp1 : ∑ a, p a = 1) : entropy p ≤ logb 2 (Fintype.card α)"
+ },
  "AshbyProofs.Info.errProb_nonneg": {
   "file": "TheoremA.lean",
   "sha256": "07cd3910980bdc142ec1588307c2e8ee6e9d2c4ae64cab95a4917a8450fc7658",
@@ -38,6 +43,16 @@
   "file": "TheoremA.lean",
   "sha256": "9156ce0b7930855e384b7da3eaa93ffd65b826d792f6fec91677fb205d5e45a6",
   "text": "(pX : X → ℝ) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk1 : ∀ x, ∑ m, κ x m = 1) : ∑ m, lawM pX κ m = 1"
+ },
+ "AshbyProofs.Info.mutualInfo_le_entropy_lawM": {
+  "file": "InfoBounds.lean",
+  "sha256": "9871860735d495a3f43b52582a6df6328f5b49f783ba6de0b899dabe3be56ff1",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) : mutualInfo pX κ ≤ entropy (lawM pX κ)"
+ },
+ "AshbyProofs.Info.mutualInfo_le_logb_card": {
+  "file": "InfoBounds.lean",
+  "sha256": "0aa5788ec954b0eb47fd0ee8617cc1fb370e55db793d7bfadd0f097a035e9cc7",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) : mutualInfo pX κ ≤ logb 2 (Fintype.card M)"
  },
  "AshbyProofs.Info.negMulLog_half": {
   "file": "Addendum.lean",
