@@ -57,3 +57,8 @@
 - Finite classes: `Finset.sup'` with `univ_nonempty`, `Finset.le_sup'`, `Finset.exists_mem_eq_sup'`.
 - `Finset.sum_fiberwise` after `classical` may fail to `rw` because the filter's `DecidableEq` instance differs; `convert (Finset.sum_fiberwise univ d f).trans h` closes it.
 - Least expected loss over rules `d : Y → A`: `univ.inf'` over the function type (needs `[DecidableEq Y]`, `[Nonempty A]`); `choose d _ hd using fun y => Finset.exists_mem_eq_inf' …` builds the signal-by-signal minimiser.
+- An infimum over regulators on *any* finite model set: quantify over `n : ℕ` and `Fin n` (no universe issues), and prove one transport lemma with `Fintype.equivFin`, `Equiv.sum_comp` and `entropy_equiv ((Equiv.refl X).prodCongr e.symm)`.
+- `sInf` on ℝ: `csInf_le` needs `BddBelow` (regret ≥ 0 from the minimiser hypothesis), `le_csInf` and `csInf_le_csInf` need `Nonempty` (the constant regulator, I = 0, for R ≥ 0); `Real.sInf_nonneg` needs neither.
+- Convexity of an infimum: from `c ≤ a r₁ + b r₂` for all feasible pairs, pass to the infima one at a time with `Real.sInf_smul_of_nonneg` (`a * sInf S = sInf (a • S)`, needs `open scoped Pointwise`) and `le_csInf` on `a • S`.
+- Time sharing is a kernel on `M₁ ⊕ M₂`; split the joint sum with `Equiv.prodSumDistrib` and `Fintype.sum_sum_type`, and `negMulLog_mul` gives the `η(a) + η(b)` terms that cancel between H(M) and H(X,M).
+- A converse with I(K;M) instead of I(X;M) is `capacity_converse` with `ι = Unit`; `capK` then reduces by `simp [capK]`.

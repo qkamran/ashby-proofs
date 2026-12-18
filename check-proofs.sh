@@ -131,6 +131,23 @@ open AshbyProofs
 #print axioms Info.garble_strategy
 #print axioms Info.garbling_dominates
 #print axioms Info.garbling_regret
+#print axioms Info.rhoStar_le_regret
+#print axioms Info.rhoStar_nonneg
+#print axioms Info.rhoStar_antitone
+#print axioms Info.rhoStar_eq_zero
+#print axioms Info.rhoStar_zero_le
+#print axioms Info.rhoStar_converse
+#print axioms Info.mutualInfo_mix
+#print axioms Info.regret_mix
+#print axioms Info.rhoStar_convex
+#print axioms Info.rhoStar_chord
+#print axioms Info.regret_ge_phiGap
+#print axioms Info.phiGap_mono
+#print axioms Info.gap_mul_le_phiGap
+#print axioms Info.regret_ge_phiGap_converse
+#print axioms Info.rhoStar_ge_phiGap
+#print axioms Info.structure_regret_ge_rhoStar
+#print axioms Info.normRegret_ge_rhoStar
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

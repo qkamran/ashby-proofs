@@ -75,3 +75,7 @@
 - Status checked-pending-approval; Table A1 row 26 rendered. Not frozen.
 - Approved by Qeis; 7 statements locked with freeze.py and set to checked.
 - Documents updated for Theorem 7's easy direction (all 125 statements frozen). Chapter: "Seventeen" results; Theorem 7 status remark, Section on structure, formalisation paragraph, summary paragraph (was "eleven ... four more") and Appendix scope note; Table A1 row added. Teaching notes, slides (265) and the 479-page package rebuilt. Old Drive copies renamed SUPERSEDED_…_before-Thm7. New chapter docx 1rELOUniNmZTIy6-DlsFbB1HCtfvTzVAd, tracked 14u60eHmM-2_4wt-emMkdwHnrz_5Lygnn, pdf 1VgRAENEVone3ZwjEQEV2YkxhvfECoy1f; package folder 1J21p5AEUn-ZLp3BLO7YmsXYfHYxv3NnD.
+
+## 2026-12-18 — backlog 14, information–regret function ρ* and Φ
+- New InfoRegret.lean (defs regretSet, rhoStar, mixKernel, phiSet, phiGap; 17 statements registered in status.json, plus 12 helper lemmas). lake build 18,335 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
+- Status checked-pending-approval; Table A1 rows 27–29 rendered. Not frozen. Not formalised: ρ*(0) lower half, sharp φ̄⁻¹ converse, cheapest-first formula and convexity of Φ.

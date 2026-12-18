@@ -45,3 +45,9 @@
 | `Info.capK`, `Info.cap` | Capacity.lean | `maxᵢ I(K;Mᵢ)`, `maxᵢ I(X;Mᵢ)` over a finite class (`Finset.sup'`) |
 | `Info.expLoss`, `Info.rLoss`, `Info.bayesLoss`, `Info.bayesLoss_eq_sum_min`, `Info.bayesLoss_le_rLoss` | Garbling.lean | expected loss of a deterministic / randomised rule under a structure; the best rule is signal-by-signal minimisation; randomising does not help |
 | `Info.garbleRule`, `Info.garble_expLoss` | Garbling.lean | a rule on `Z` run on `Y` through `γ` is a randomised rule with the same expected loss |
+| `Info.rhoStar`, `Info.regretSet`, `Info.regretSet_mem`, `Info.rhoStar_le_regret` | InfoRegret.lean | ρ*(R) as `sInf` over regulators on `Fin n`; any finite model set is admitted through `Fintype.equivFin` |
+| `Info.mutualInfo_const`, `Info.regret_const` | InfoRegret.lean | a one-state constant regulator has I = 0 and regret `E[L(a,X)] − R*` |
+| `Info.mixKernel`, `Info.mutualInfo_mix`, `Info.regret_mix` | InfoRegret.lean | time sharing on `M₁ ⊕ M₂`: I and ρ are the `a, b` mixtures |
+| `Info.sum_negMulLog_mul` | InfoRegret.lean | `∑ η(t fᵢ) = t ∑ η(fᵢ) + (∑ fᵢ) η(t)` |
+| `Info.phiGap`, `Info.regret_ge_phiGap`, `Info.phiGap_mono`, `Info.gap_mul_le_phiGap` | InfoRegret.lean | Φ as `sInf`; ρ ≥ Φ(Pr[E]); monotone; Φ(p) ≥ Δ_min p |
+| `Info.sum_lawK`, `Info.errProb_le_one`, `Info.logb_card_nonneg` | InfoRegret.lean | `∑ Pr[K=k] = ∑ pX`; `Pr[E] ≤ ∑ pX`; `0 ≤ log₂ n` |

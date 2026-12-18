@@ -1039,5 +1039,167 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_le_regret": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_nonneg": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_antitone": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_eq_zero": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_zero_le": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_converse": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.mutualInfo_mix": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.regret_mix": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.rhoStar_convex": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "rhoStar_le_regret, rhoStar_antitone, rhoStar_eq_zero, rhoStar_zero_le, rhoStar_converse, mutualInfo_mix, rhoStar_convex, rhoStar_chord",
+  "chapter": "Remark 1, the information–regret function ρ*: monotone, ρ* = 0 from H(K), ρ*(0) ≤ min over constant actions, Fano-line converse, convex (time sharing), chord",
+  "companion": "Definition 5, Theorem 2(i), (ii) (upper half at R = 0), (iii) readable and Φ forms, (iv), (v)"
+ },
+ "AshbyProofs.Info.rhoStar_chord": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.regret_ge_phiGap": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.phiGap_mono": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.gap_mul_le_phiGap": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.regret_ge_phiGap_converse": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "regret_ge_phiGap, phiGap_mono, gap_mul_le_phiGap, regret_ge_phiGap_converse, rhoStar_ge_phiGap",
+  "chapter": "Cheapest-classes-first bound: ρ ≥ Φ(p₀) ≥ Δ_min p₀",
+  "companion": "Definition 4, Proposition 1 (bound, monotonicity of Φ, Φ(p) ≥ Δ_min p)"
+ },
+ "AshbyProofs.Info.rhoStar_ge_phiGap": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.structure_regret_ge_rhoStar": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "structure_regret_ge_rhoStar, normRegret_ge_rhoStar",
+  "chapter": "Theorem 6, Eq. (34), and Proposition 3(iii), Eq. (32): the bounds through ρ*",
+  "companion": "Theorem 7, Proposition 4(iii)"
+ },
+ "AshbyProofs.Info.normRegret_ge_rhoStar": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }
