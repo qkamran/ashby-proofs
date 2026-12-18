@@ -4,10 +4,35 @@
   "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (entropy (lawK pX astar) - C - 1) / logb 2 (univ.image astar).card ≤ errProb pX κ astar pol"
  },
+ "AshbyProofs.Info.condEntropy_eq_sum": {
+  "file": "CondEntropy.lean",
+  "sha256": "affd613e573a2f7b055803d2a47ade2eff0523bc12ecc53191897d64426019c4",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) : condEntropy pUV = ∑ v, margV pUV v * entropy (fun u => pUV (u, v) / margV pUV v)"
+ },
+ "AshbyProofs.Info.condEntropy_le_logb_card": {
+  "file": "CondEntropy.lean",
+  "sha256": "a9f749d9821f7ae753d8a4c30f2056c7e1b6f5d1b1bef5ebca926f70a84d6a90",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (h1 : ∑ uv, pUV uv = 1) : condEntropy pUV ≤ logb 2 (Fintype.card U)"
+ },
+ "AshbyProofs.Info.condEntropy_nonneg": {
+  "file": "CondEntropy.lean",
+  "sha256": "5e0f0f8e18d6710005f1cd554b7ad9808960f5f9e0d5ba2155b249d5542879dd",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) : 0 ≤ condEntropy pUV"
+ },
+ "AshbyProofs.Info.condEntropy_row": {
+  "file": "CondEntropy.lean",
+  "sha256": "f6238059e86c252b2372d0a67fe45bf3698ed42e16ca042f7a3e3a3a5e76f779",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (v : V) : ∑ u, negMulLog (pUV (u, v)) - negMulLog (margV pUV v) = margV pUV v * ∑ u, negMulLog (pUV (u, v) / margV pUV v)"
+ },
  "AshbyProofs.Info.deficit_ge": {
   "file": "TheoremA.lean",
   "sha256": "0a7b77755544c7098db2b7e7e5c6f8548d49a7658b2c80d8326c46c03fe5581f",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (c : X → M → ℝ) (hc0 : ∀ x m, 0 ≤ c x m) (hcpos : ∀ x m, 0 < pX x * κ x m → 0 < c x m) (hcsum : ∑ x, ∑ m, pX x * lawM pX κ m / lawK pX astar (astar x) * c x m ≤ 1) : ∑ x, ∑ m, pX x * κ x m * log (c x m) ≤ (∑ x, negMulLog (pX x) + ∑ m, negMulLog (lawM pX κ m) - ∑ xm : X × M, negMulLog (pX xm.1 * κ xm.1 xm.2)) - ∑ a, negMulLog (lawK pX astar a)"
+ },
+ "AshbyProofs.Info.entropy_joint_eq": {
+  "file": "CondEntropy.lean",
+  "sha256": "8607193c0aa06af2c40c224f676bb77e4775517d891773ee0d9c475c67f5c1e6",
+  "text": "(pUV : U × V → ℝ) : entropy pUV = entropy (margV pUV) + condEntropy pUV"
  },
  "AshbyProofs.Info.entropy_le_logb_card": {
   "file": "InfoBounds.lean",

@@ -249,7 +249,7 @@
   "companion": "Proposition 6(v)"
  },
  "AshbyProofs.Info.entropy_joint_eq": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -258,7 +258,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_row": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -267,7 +267,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_eq_sum": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -276,7 +276,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -285,7 +285,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_le_logb_card": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",

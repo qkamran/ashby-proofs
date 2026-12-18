@@ -15,7 +15,9 @@ Companion §1 (notation). For a joint law `pUV` on `U × V` (finite types), with
 * `condEntropy_nonneg`: `0 ≤ H(U|V)`;
 * `condEntropy_le_logb_card`: `H(U|V) ≤ log₂ |U|`.
 
-Status: PROPOSED. Definitions and statements await Qeis's approval before they are frozen.
+Status: proved; definitions and statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `margV` and `condEntropy` are not
+locked by the script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info
