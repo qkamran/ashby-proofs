@@ -514,5 +514,80 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.entropy_equiv": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.condEntropy_le_dropW": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.condEntropy_dropW_sub_le": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.filter_condEntropy_le": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.filter_bound_le": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.jointKY_bypassY": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.bypass_condEntropy": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "filter_condEntropy_le, filter_bound_le, bypass_condEntropy, bypass_zero_error",
+  "chapter": "Proposition 4(i) filters, (ii) bypass, Eq. (37), bypass bits ≥ H(K|Y)",
+  "companion": "Proposition 5"
+ },
+ "AshbyProofs.Info.bypass_zero_error": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

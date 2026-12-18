@@ -67,6 +67,14 @@ open AshbyProofs
 #print axioms Info.hierarchy_bound
 #print axioms Info.hierarchy_bound_monotone
 #print axioms Info.hierarchy_zero_error_below
+#print axioms Info.entropy_equiv
+#print axioms Info.condEntropy_le_dropW
+#print axioms Info.condEntropy_dropW_sub_le
+#print axioms Info.filter_condEntropy_le
+#print axioms Info.filter_bound_le
+#print axioms Info.jointKY_bypassY
+#print axioms Info.bypass_condEntropy
+#print axioms Info.bypass_zero_error
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

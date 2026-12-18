@@ -39,3 +39,5 @@
 - freeze.py finds a statement by its `:= by` (or `:=` then newline). A declaration by pattern matching (`| 0 => …`) has neither, and the regex then runs on into the next declaration. Write every theorem or lemma as `:= by …` (use `induction … with` instead of equation compilation).
 - A `[Fintype A]` used only in the proof, not the statement, triggers `linter.unusedFintypeInType`; `set_option linter.unusedFintypeInType false in` before the theorem silences it.
 - Chains along ℕ: prove the one-step inequality, then `monotone_nat_of_le_succ` / `antitone_nat_of_succ_le`.
+- `H(U|V) − log₂|W| ≤ H(U|V,W)` needs no new inequality: relabel the joint law (`entropy_equiv`) so that `condEntropy_nonneg` gives `H(U,V) ≤ H(U,V,W)` and `condEntropy_le_logb_card` gives `H(V,W) − H(V) ≤ log₂|W|`.
+- A `[DecidableEq V]` needed only inside a proof: drop it from the statement and start the proof with `classical` (otherwise `linter.unusedDecidableInType`-style warnings).

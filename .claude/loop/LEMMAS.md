@@ -31,3 +31,6 @@
 | `Info.compKernel_nonneg`, `Info.compKernel_sum`, `Info.jointKY_nonneg` | StructureBound.lean | kernel and law facts |
 | `Info.levelKernel` | Hierarchy.lean | kernel `X → Y_ℓ` of a chain of report kernels; `levelKernel_nonneg`, `levelKernel_sum` |
 | `Info.hierarchy_condEntropy_monotone`, `Info.hierarchy_mutualInfo_antitone` | Hierarchy.lean | `H(K|Y_ℓ)` up, `I(X;Y_ℓ)` down along the chain |
+| `Info.entropy_equiv` | Bypass.lean | entropy invariant under relabelling by an `Equiv` |
+| `Info.dropW`, `Info.condEntropy_le_dropW`, `Info.condEntropy_dropW_sub_le` | Bypass.lean | `H(U|V) − log₂|W| ≤ H(U|V,W) ≤ H(U|V)` |
+| `Info.bypassY`, `Info.jointKY_bypassY` | Bypass.lean | `Y`-kernel of a pair kernel `τ : X → Y × Z`; its `(K, Y)` law is `dropW` of the `(K, (Y, Z))` law |
