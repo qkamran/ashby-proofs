@@ -58,3 +58,4 @@
 ## 2026-12-18 — backlog 12, Proposition 3 (normative attenuation)
 - New Attenuation.lean (def normRegret + 8 statements). lake build 18,329 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 24 rendered. Not frozen.
+- Approved by Qeis; 8 statements locked with freeze.py and set to checked.

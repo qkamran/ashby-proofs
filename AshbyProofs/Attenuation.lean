@@ -27,7 +27,9 @@ minimiser of `a ↦ E[L(a, X) | J = j]` is stated per state `x`, over the `J`-cl
 Not formalised here: the middle term `ρ_J ≥ ρ*(H(K̃))` of (32), which needs the
 information–regret function (backlog item 14).
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definition `normRegret` is not locked by the
+script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

@@ -1,4 +1,24 @@
 {
+ "AshbyProofs.Info.attenuation_entropy": {
+  "file": "Attenuation.lean",
+  "sha256": "fbf2cdbd86312164ce6d34731725a362fc591d471fd2a76c5f0d83ef91acf909",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (c : A → J) (atil : J → A) : entropy (lawK pX (fun x => atil (c (astar x)))) ≤ entropy (lawK pX (fun x => c (astar x))) ∧ entropy (lawK pX (fun x => c (astar x))) ≤ entropy (lawK pX astar)"
+ },
+ "AshbyProofs.Info.attenuation_eq_iff_partition": {
+  "file": "Attenuation.lean",
+  "sha256": "5a7d173fcd1029510e2cca00745a792539a04644a15a8a8a013435a999a94d7a",
+  "text": "(pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (c : A → J) (atil : J → A) (htil : ∀ x a, a ≠ atil (c (astar x)) → ∑ y ∈ univ.filter (fun y => c (astar y) = c (astar x)), pX y * L (atil (c (astar x))) y < ∑ y ∈ univ.filter (fun y => c (astar y) = c (astar x)), pX y * L a y) : (∀ x, atil (c (astar x)) = astar x) ↔ ∀ x y, (atil (c (astar x)) = atil (c (astar y)) ↔ astar x = astar y)"
+ },
+ "AshbyProofs.Info.attenuation_regret_bound": {
+  "file": "Attenuation.lean",
+  "sha256": "45cb6826c102271e92cc1e7d78d5284dd62abffc9754be4c9e467bace6ce0540",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (L : A → X → ℝ) (astar : X → A) (c : A → J) (atil : J → A) (Δ : ℝ) (hΔ : 0 ≤ Δ) (hgap : ∀ x a, a ≠ astar x → Δ ≤ L a x - L (astar x) x) : Δ * ((entropy (lawK pX astar) - entropy (lawK pX (fun x => atil (c (astar x)))) - 1) / logb 2 (univ.image astar).card) ≤ normRegret pX L astar (fun x => atil (c (astar x)))"
+ },
+ "AshbyProofs.Info.attenuation_regret_eq_zero_iff": {
+  "file": "Attenuation.lean",
+  "sha256": "5a97e7df87a4a3d096ad571a3e78658c23ce6cd574fa9a878ca9eaf40c631f8e",
+  "text": "(pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (anorm : X → A) : normRegret pX L astar anorm = 0 ↔ ∀ x, anorm x = astar x"
+ },
  "AshbyProofs.Info.bypass_condEntropy": {
   "file": "Bypass.lean",
   "sha256": "685ad6b48880f45eeea5bd70ceb79786dce5c229e1994be50026cf9e8b026a41",
@@ -113,6 +133,11 @@
   "file": "CondEntropy.lean",
   "sha256": "8607193c0aa06af2c40c224f676bb77e4775517d891773ee0d9c475c67f5c1e6",
   "text": "(pUV : U × V → ℝ) : entropy pUV = entropy (margV pUV) + condEntropy pUV"
+ },
+ "AshbyProofs.Info.entropy_lawK_comp_le": {
+  "file": "Attenuation.lean",
+  "sha256": "17c589a66695f8c924da24c6604a3b1514d1da29c337a1ae97bbadd454f3bdb6",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (f : X → A) (g : A → J) : entropy (lawK pX (fun x => g (f x))) ≤ entropy (lawK pX f)"
  },
  "AshbyProofs.Info.entropy_lawK_piMap": {
   "file": "Recursion.lean",
@@ -239,6 +264,11 @@
   "sha256": "9a1f9d634a99f42567132e45fad78d2e93cb847c1814b9b1e8302c1062a3c404",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ay : A × Y) : 0 ≤ jointKY pX astar σ ay"
  },
+ "AshbyProofs.Info.lawK_comp": {
+  "file": "Attenuation.lean",
+  "sha256": "ae270d828c0f02e69a46675468efd471c863e4ae05bb2e78d9822a796750f46b",
+  "text": "(pX : X → ℝ) (f : X → A) (g : A → J) (j : J) : lawK pX (fun x => g (f x)) j = ∑ a ∈ univ.filter (fun a => g a = j), lawK pX f a"
+ },
  "AshbyProofs.Info.lawK_piMap": {
   "file": "Recursion.lean",
   "sha256": "18ec7e09042c90017a890d307ef0f6908dbcd2b28a22530efad52376af67a6ce",
@@ -314,6 +344,11 @@
   "sha256": "847dcadf17adfc2fdaf034db0443f84fa74845de503e48e9aa1702e15103fddd",
   "text": ": negMulLog (4⁻¹ : ℝ) = 2⁻¹ * log 2"
  },
+ "AshbyProofs.Info.negMulLog_sum_le": {
+  "file": "Attenuation.lean",
+  "sha256": "6c35751f27a86a390f8bb005f02abdce7c45462dee216d03f9dfd874685d7135",
+  "text": "{α : Type*} (s : Finset α) (q : α → ℝ) (hq0 : ∀ a ∈ s, 0 ≤ q a) : negMulLog (∑ a ∈ s, q a) ≤ ∑ a ∈ s, negMulLog (q a)"
+ },
  "AshbyProofs.Info.norm_compliance_attained": {
   "file": "Normative.lean",
   "sha256": "2f95b053aa38ba45ff58ed18d633391c676ef67c9be10ae4248b3ad2c6193853",
@@ -353,6 +388,11 @@
   "file": "MinimalModel.lean",
   "sha256": "654b059676609fce777295571b861ba49ec9cf8fa3f7b85b08c541d08cc3a366",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (pol : M → A) : regret pX κ L astar pol = 0 ↔ errProb pX κ astar pol = 0"
+ },
+ "AshbyProofs.Info.regret_ge_gap_mul_errProb": {
+  "file": "Attenuation.lean",
+  "sha256": "8638ec04a84b931611e02326dceee4e2afa624c802ad241efeef79e894ea2377",
+  "text": "{M : Type*} [Fintype M] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (L : A → X → ℝ) (astar : X → A) (Δ : ℝ) (hgap : ∀ x a, a ≠ astar x → Δ ≤ L a x - L (astar x) x) (pol : M → A) : Δ * errProb pX κ astar pol ≤ regret pX κ L astar pol"
  },
  "AshbyProofs.Info.requisite_info_achievable": {
   "file": "TheoremA.lean",
