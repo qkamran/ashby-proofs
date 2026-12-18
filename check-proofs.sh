@@ -49,6 +49,17 @@ open AshbyProofs
 #print axioms Info.condEntropy_le_logb_card
 #print axioms Info.margV_jointUW
 #print axioms Info.condEntropy_data_processing
+#print axioms Info.condEntropy_fano
+#print axioms Info.condEntropy_eq_zero_of_det
+#print axioms Info.det_of_condEntropy_eq_zero
+#print axioms Info.jointKY_comp
+#print axioms Info.errProb_eq_jointKY
+#print axioms Info.mutualInfo_eq_sub_condEntropy
+#print axioms Info.structure_condEntropy_le
+#print axioms Info.structure_mutualInfo_le
+#print axioms Info.structure_bound
+#print axioms Info.structure_zero_error
+#print axioms Info.structure_zero_error_attained
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

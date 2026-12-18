@@ -33,3 +33,6 @@
 - Conditional entropy by rows: split `p(u,v) = (p(u,v)/p_V(v))·p_V(v)` and use `Real.negMulLog_mul`; the `p_V(v) = 0` rows vanish by `Finset.sum_eq_zero_iff_of_nonneg`. `Fintype.sum_prod_type_right` sums a `U × V` function by `v` first.
 - Data processing for conditional entropy is Jensen, not Gibbs: for each `w`, `p(u|w) = ∑ v λ_v p(u|v)` with `λ_v = p_V(v)κ(v,w)/q(w)`; apply `concaveOn_negMulLog.le_map_sum` per `u`, sum, multiply by `q(w)`, then swap sums and use `∑ w κ v w = 1`. Handle `q(w) = 0` and `p_V(v) = 0` by `sum_eq_zero_iff_of_nonneg`; Lean's `x/0 = 0` makes both sides vanish.
 - A `have … := lt_of_le_of_ne (by …; exact … fun v _ =>` broken across lines fails to parse; give the `≤` its own `have`.
+- The converse `requisite_info_converse` (with `I(X;M)`) is too weak once a structure sits in between: `H(K) − I(X;Y) ≤ H(K|Y)`. Prove Fano in the conditional form `H(K|M) ≤ 1 + Pe·log₂|K|` (Fano.lean) and combine with data processing.
+- A local `have h : ∀ {N : Type _} …` fixes one universe; for use at two types in different universes make it a top-level lemma.
+- `condEntropy` and `errProb` need `[Fintype A]`; an `omit [Fintype A] in` on a lemma that mentions them fails with "cannot omit referenced section variable".

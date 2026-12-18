@@ -8,3 +8,5 @@ import AshbyProofs.InfoBounds
 import AshbyProofs.Central
 import AshbyProofs.CondEntropy
 import AshbyProofs.DataProcessing
+import AshbyProofs.Fano
+import AshbyProofs.StructureBound

@@ -21,3 +21,11 @@
 | `Info.jointUW` | DataProcessing.lean | law of `(U, W)` for the Markov chain `U − V − W`: `∑ v, pUV (u, v) * κ v w` |
 | `Info.margV_jointUW` | DataProcessing.lean | law of `W` is `∑ v, p_V(v)·κ v w` |
 | `Info.condEntropy_data_processing` | DataProcessing.lean | `H(U|V) ≤ H(U|W)` for `U − V − W` (needs `pUV ≥ 0`, `κ` a kernel; no normalisation) |
+| `Info.condEntropy_fano` | Fano.lean | `H(U|V) ≤ 1 + Pr[g(V) ≠ U]·log₂|T|` when `U ∈ T` a.s. (Gibbs with weights `1/2`, `1/(2|T|)`) |
+| `Info.condEntropy_eq_zero_of_det`, `Info.det_of_condEntropy_eq_zero` | Fano.lean | `H(U|V) = 0` ⇔ `U = g(V)` a.s. |
+| `Info.le_margV` | Fano.lean | `p(u,v) ≤ p_V(v)` |
+| `Info.compKernel`, `Info.jointKY` | StructureBound.lean | kernel `X → Y → M`; joint law of `(K, Y)` with `K = a*(X)` |
+| `Info.jointKY_comp` | StructureBound.lean | `(K, M)` law = `jointUW (K, Y) μ`: the chain `K − Y − M` |
+| `Info.errProb_eq_jointKY` | StructureBound.lean | `Pr[E] = ∑ (a, m), p_KM(a, m)·1{pol m ≠ a}` |
+| `Info.mutualInfo_eq_sub_condEntropy` | StructureBound.lean | `I(X;M) = H(X) − H(X|M)` |
+| `Info.compKernel_nonneg`, `Info.compKernel_sum`, `Info.jointKY_nonneg` | StructureBound.lean | kernel and law facts |
