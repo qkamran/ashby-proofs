@@ -1,0 +1,167 @@
+{
+ "AshbyProofs.Info.deficit_ge": {
+  "file": "TheoremA.lean",
+  "sha256": "0a7b77755544c7098db2b7e7e5c6f8548d49a7658b2c80d8326c46c03fe5581f",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (c : X → M → ℝ) (hc0 : ∀ x m, 0 ≤ c x m) (hcpos : ∀ x m, 0 < pX x * κ x m → 0 < c x m) (hcsum : ∑ x, ∑ m, pX x * lawM pX κ m / lawK pX astar (astar x) * c x m ≤ 1) : ∑ x, ∑ m, pX x * κ x m * log (c x m) ≤ (∑ x, negMulLog (pX x) + ∑ m, negMulLog (lawM pX κ m) - ∑ xm : X × M, negMulLog (pX xm.1 * κ xm.1 xm.2)) - ∑ a, negMulLog (lawK pX astar a)"
+ },
+ "AshbyProofs.Info.errProb_nonneg": {
+  "file": "TheoremA.lean",
+  "sha256": "07cd3910980bdc142ec1588307c2e8ee6e9d2c4ae64cab95a4917a8450fc7658",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (astar : X → A) (pol : M → A) : 0 ≤ errProb pX κ astar pol"
+ },
+ "AshbyProofs.Info.example1_capacity_without_sufficiency": {
+  "file": "Addendum.lean",
+  "sha256": "e3f14797e0e368d39f15b19a22953fe0ca86331176c43fa1ee21e9dc987d00b1",
+  "text": ": entropy (lawK pX4 astar4) ≤ mutualInfo pX4 κ0 ∧ ∀ pol : Bool → Bool, errProb pX4 κ0 astar4 pol = 1 / 2"
+ },
+ "AshbyProofs.Info.example1_error": {
+  "file": "Addendum.lean",
+  "sha256": "a190493e3e578e38acc3111817da376519888c2f5d9502b7f2fcf6e3a42bfb79",
+  "text": "(pol : Bool → Bool) : errProb pX4 κ0 astar4 pol = 1 / 2"
+ },
+ "AshbyProofs.Info.example1_info": {
+  "file": "Addendum.lean",
+  "sha256": "c56fa7d4c5d3efd8ebddafd3315fa8375c7da971c373b761bd34334dbcae2fc0",
+  "text": ": mutualInfo pX4 κ0 = 1 ∧ entropy (lawK pX4 astar4) = 1"
+ },
+ "AshbyProofs.Info.fiber_sum": {
+  "file": "TheoremA.lean",
+  "sha256": "a8f643d8b11c48e3a4c7261df55558131135bee263065ef0e76f6309643338bc",
+  "text": "(pX : X → ℝ) (pM : M → ℝ) (astar : X → A) (h : A → M → ℝ) : ∑ x, ∑ m, pX x * pM m / lawK pX astar (astar x) * h (astar x) m = ∑ k, lawK pX astar k / lawK pX astar k * ∑ m, pM m * h k m"
+ },
+ "AshbyProofs.Info.gibbs_term": {
+  "file": "TheoremA.lean",
+  "sha256": "d5d09c2268bf38fe7cc5b4a414d67f1f442c2e8813bb31e8987b1d83a6c0bd8f",
+  "text": "{w q : ℝ} (hw : 0 < w) (hq : 0 < q) : w - q ≤ w * (log w - log q)"
+ },
+ "AshbyProofs.Info.lawM_sum": {
+  "file": "TheoremA.lean",
+  "sha256": "9156ce0b7930855e384b7da3eaa93ffd65b826d792f6fec91677fb205d5e45a6",
+  "text": "(pX : X → ℝ) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk1 : ∀ x, ∑ m, κ x m = 1) : ∑ m, lawM pX κ m = 1"
+ },
+ "AshbyProofs.Info.negMulLog_half": {
+  "file": "Addendum.lean",
+  "sha256": "1a565c9c4f774a73c403dc38e73c277717460bf59e76c76d003a3b37deabbc83",
+  "text": ": negMulLog (2⁻¹ : ℝ) = 2⁻¹ * log 2"
+ },
+ "AshbyProofs.Info.negMulLog_quarter": {
+  "file": "Addendum.lean",
+  "sha256": "847dcadf17adfc2fdaf034db0443f84fa74845de503e48e9aa1702e15103fddd",
+  "text": ": negMulLog (4⁻¹ : ℝ) = 2⁻¹ * log 2"
+ },
+ "AshbyProofs.Info.requisite_info_achievable": {
+  "file": "TheoremA.lean",
+  "sha256": "03f790bbfbdec2fde4c4efc5d3a7df7742bd77c0665d335722730fe856a4b8ee",
+  "text": "(pX : X → ℝ) (astar : X → A) : let κ : X → A → ℝ := fun x a => if a = astar x then 1 else 0 errProb pX κ astar id = 0 ∧ mutualInfo pX κ = entropy (lawK pX astar)"
+ },
+ "AshbyProofs.Info.requisite_info_converse": {
+  "file": "TheoremA.lean",
+  "sha256": "59f2467a9131dfb00e926f45f743ef24e69963f26fcd8e62f22c2a857e5104b3",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) : (entropy (lawK pX astar) - mutualInfo pX κ - 1) / logb 2 (univ.image astar).card ≤ errProb pX κ astar pol"
+ },
+ "AshbyProofs.Info.requisite_info_exact": {
+  "file": "TheoremA.lean",
+  "sha256": "8bc131c42eec0bb06ab88fb134460d390979a797af67af308e84792ef711523e",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (hE : errProb pX κ astar pol = 0) : entropy (lawK pX astar) ≤ mutualInfo pX κ"
+ },
+ "AshbyProofs.Info.sum_policy_mass": {
+  "file": "TheoremA.lean",
+  "sha256": "d9176b5c5407cc3e5ac0558c4b81c40f25287616cc6595273d7625ef0d665c4d",
+  "text": "(pM : M → ℝ) (hpM : ∑ m, pM m = 1) (pol : M → A) : ∑ k, ∑ m, pM m * (if pol m = k then (1 : ℝ) else 0) = 1"
+ },
+ "AshbyProofs.Info.sum_ratio_le_card": {
+  "file": "TheoremA.lean",
+  "sha256": "3c53716d3af7bff6e859182bd50fdd6744c03200ea81f368a1a7421793c83a95",
+  "text": "(pX : X → ℝ) (astar : X → A) : ∑ k, lawK pX astar k / lawK pX astar k ≤ ((univ.image astar).card : ℝ)"
+ },
+ "AshbyProofs.Structure.entBits_prod": {
+  "file": "Structure.lean",
+  "sha256": "19a35bab717c71016fc7f8622617d9e9413b09e9f0fe453523e70254ff356d56",
+  "text": "{α β : Type*} [Fintype α] [Fintype β] (p : α → ℝ) (q : β → ℝ) (hp : ∑ a, p a = 1) (hq : ∑ b, q b = 1) : entBits (fun ab : α × β => p ab.1 * q ab.2) = entBits p + entBits q"
+ },
+ "AshbyProofs.Structure.ex2_one_class": {
+  "file": "Structure.lean",
+  "sha256": "ffdce11e098b36e0291ff20e2bacc7efa2070d4c25f9d5f1d26711fb3400d643",
+  "text": ": (univ.image (fun _ : Fin 2 => Act.a)).card = 1"
+ },
+ "AshbyProofs.Structure.ex2_restricted_optimal": {
+  "file": "Structure.lean",
+  "sha256": "00e5429867e31175336e698f0e5319074ac6517af3dfb70d9f21cb25f53af540",
+  "text": ": ∀ x : Fin 2, ∀ a' : Act, a' ≠ .a → lossEx2 (normEx2 x) x ≤ lossEx2 a' x ∧ (lossEx2 a' x = lossEx2 (normEx2 x) x → a' = normEx2 x)"
+ },
+ "AshbyProofs.Structure.ex2_two_classes": {
+  "file": "Structure.lean",
+  "sha256": "54334f68ab804e1051bce614691220fd3f7facc21dd7e0a8a0f253400b19d471",
+  "text": ": (univ.image normEx2).card = 2"
+ },
+ "AshbyProofs.Structure.ex2_unrestricted": {
+  "file": "Structure.lean",
+  "sha256": "682a157b7ee4e9f186f1470f9d99fc883d54a5bf150775bab25ef3d3aacadc71",
+  "text": ": ∀ x : Fin 2, ∀ a' : Act, lossEx2 .a x ≤ lossEx2 a' x ∧ (lossEx2 a' x = lossEx2 .a x → a' = .a)"
+ },
+ "AshbyProofs.Structure.joint_class_iff": {
+  "file": "Structure.lean",
+  "sha256": "3549bcbd5e845be316ad3868527c2abcfcd2409630b6ead3af4352009426b373",
+  "text": "{X₁ X₂ A₁ A₂ : Type*} (a₁ : X₁ → A₁) (a₂ : X₂ → A₂) (x y : X₁ × X₂) : (a₁ x.1, a₂ x.2) = (a₁ y.1, a₂ y.2) ↔ a₁ x.1 = a₁ y.1 ∧ a₂ x.2 = a₂ y.2"
+ },
+ "AshbyProofs.Structure.norm_coarsening_card": {
+  "file": "Structure.lean",
+  "sha256": "3113b8df60388a8a4b70294011c74396b98ff17a6cea278a58f3391d5da3d1ba",
+  "text": "{X A B : Type*} [Fintype X] [DecidableEq A] [DecidableEq B] (aQ : X → A) (g : A → B) : (univ.image (g ∘ aQ)).card ≤ (univ.image aQ).card"
+ },
+ "AshbyProofs.Structure.norm_coarsening_fibres": {
+  "file": "Structure.lean",
+  "sha256": "45472a69d71435bc63ff8be719d40ed24d70ec3b7d764196adb257d953587d8b",
+  "text": "{X A B : Type*} (aQ : X → A) (g : A → B) {x y : X} (h : aQ x = aQ y) : (g ∘ aQ) x = (g ∘ aQ) y"
+ },
+ "AshbyProofs.Structure.separable_unique_min": {
+  "file": "Structure.lean",
+  "sha256": "17a9467549b01e1d82fad8127c6a98de0015334c5cbc1d699ccfe67531ac63b3",
+  "text": "{A₁ A₂ : Type*} (L₁ : A₁ → ℝ) (L₂ : A₂ → ℝ) (a₁ : A₁) (a₂ : A₂) (h₁ : ∀ b, L₁ a₁ ≤ L₁ b) (h₂ : ∀ b, L₂ a₂ ≤ L₂ b) (u₁ : ∀ b, L₁ b = L₁ a₁ → b = a₁) (u₂ : ∀ b, L₂ b = L₂ a₂ → b = a₂) : (∀ b₁ b₂, L₁ a₁ + L₂ a₂ ≤ L₁ b₁ + L₂ b₂) ∧ (∀ b₁ b₂, L₁ b₁ + L₂ b₂ = L₁ a₁ + L₂ a₂ → b₁ = a₁ ∧ b₂ = a₂)"
+ },
+ "AshbyProofs.Structure.zero_levels_initial_segment": {
+  "file": "Structure.lean",
+  "sha256": "970c09edcd19facc6441296a000f40454db46770b0bbf0c402edb5c93a43ba5c",
+  "text": "(h : ℕ → ℝ) (hmono : Monotone h) (hnn : ∀ l, 0 ≤ h l) {l l' : ℕ} (hl : h l = 0) (hle : l' ≤ l) : h l' = 0"
+ },
+ "AshbyProofs.ashby_requisite_variety": {
+  "file": "Deterministic.lean",
+  "sha256": "9ece60d471c74e69d952523a102e6556cda3c1b324abf20f14c32475ae763064",
+  "text": "(astar : X → A) (hinj : Function.Injective astar) (m : X → M) (π : M → A) (hopt : ∀ x, π (m x) = astar x) : Fintype.card X ≤ Fintype.card M"
+ },
+ "AshbyProofs.dense_variety": {
+  "file": "Deterministic.lean",
+  "sha256": "82d8a43c28b11dbb2d48b6e518cb2a38dcee874916496ab4e69d3510ac7b6acf",
+  "text": "(m : ℕ) : m + m.choose 2 = (m + 1).choose 2"
+ },
+ "AshbyProofs.minimal_model": {
+  "file": "Deterministic.lean",
+  "sha256": "468e6bcddcb46f247d610dc7df64841839b27ebf6acf4afff9f11b510752663d",
+  "text": "(astar : X → A) (m : X → M) (π : M → A) (hopt : ∀ x, π (m x) = astar x) : (univ.image astar).card ≤ Fintype.card M"
+ },
+ "AshbyProofs.minimal_model_attained": {
+  "file": "Deterministic.lean",
+  "sha256": "3cb890a90dd29f90ccfac4a1a7f1c98df5bebfa1c3aa429c1c992b2e59569d72",
+  "text": "(astar : X → A) : ∃ m : X → {a // a ∈ univ.image astar}, (∀ x, (m x : A) = astar x) ∧ (univ.image astar).attach.card = (univ.image astar).card"
+ },
+ "AshbyProofs.org_card_binary": {
+  "file": "Deterministic.lean",
+  "sha256": "98b20fe1f646975648e5ca96d64903c4b25e3ad860a9ff5519d8deeeac2ba601",
+  "text": "(m : ℕ) : Fintype.card (Fin m → Bool) = 2 ^ m"
+ },
+ "AshbyProofs.org_card_pi": {
+  "file": "Deterministic.lean",
+  "sha256": "cfc010730252d4fe37724795461ba5ebc55bc94cb983a6121a95afb1d01e3df9",
+  "text": "{m : ℕ} (k : Fin m → ℕ) : Fintype.card ((i : Fin m) → Fin (k i)) = ∏ i, k i"
+ },
+ "AshbyProofs.policy_class_mono": {
+  "file": "Deterministic.lean",
+  "sha256": "a2f3ebb54e8cf9ad8888ad490fccffbc2fb0f471a9f34f2dc63818c5597de06d",
+  "text": "{P : Type*} {cl aug : Finset P} (h : cl ⊆ aug) : cl.card ≤ aug.card"
+ },
+ "AshbyProofs.variety_gap_1000": {
+  "file": "Deterministic.lean",
+  "sha256": "f63c9522480115a4bf6db60e7a2c680b55c111ca5f891f2a09c3c49f52af7ff7",
+  "text": ": 1000 + (1000 : ℕ).choose 2 = 500500"
+ }
+}

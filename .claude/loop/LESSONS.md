@@ -1,0 +1,25 @@
+# Lessons (error → fix). Newest at the bottom. Toolchain v4.37.0-rc1, Mathlib as pinned.
+
+## Names and API
+- `Prod.mk.inj_iff` does not exist here. For `(a, b) = (c, d) ↔ a = c ∧ b = d` use `by simp`.
+- `div_add_div_same`, `div_sub_div_same` are gone. Use `← add_div`, `← sub_div`.
+- `if_neg`, `if_true`, `if_false` are deprecated. Use `ite_false`, `ite_true`, or `simp only [h, ite_false]`.
+- `Finset.sum_fiberwise s g f : ∑ j, ∑ i ∈ s with g i = j, f i = ∑ i ∈ s, f i` regroups a sum by fibres.
+- `Real.log_natCast_nonneg` gives `0 ≤ log (n : ℝ)` for natural casts, including 0.
+- `Real.logb 2 N` unfolds by `rfl` to `log N / log 2`.
+- `div_le_div_iff_of_pos_right`, `div_le_iff₀`, `div_self_le_one` all exist and are the right tools for /log 2.
+
+## Tactics
+- `Fin 2` literal patterns in `def` (`| .b, 0 => ...`) are risky; write `if x = 0 then ... else ...` and `decide` works.
+- `rw [mul_div_cancel₀]` after `mul_sub` failed on `w * (q / w - 1)`; prove `w * (q / w - 1) = q - w` by `field_simp` first.
+- `1 / (2 * N) * N = 1 / 2` by `field_simp` once `N ≠ 0` is in context; split on `N = 0` beforehand.
+- `deriving DecidableEq, Fintype` on a small inductive works, and `decide` then settles finite ∀-statements.
+- Unused section instance (e.g. `[Fintype A]`) triggers a linter warning: prefix the lemma with `omit [Fintype A] in`.
+
+## Strategy
+- Fano and data processing were not needed as separate lemmas for Theorem 1: Gibbs' inequality
+  `log t ≤ t - 1` on comparison weights `q = pX·pM·c/pK` gives both at once (`deficit_ge`). Try this
+  pattern before building a general conditional-entropy API.
+- Prove in a `.dev` scratch file importing the library, then move the proof into place.
+- The shell on the Mac has no `lake`; use the lean-lsp tools (`lean_diagnostic_messages`, `lean_build`,
+  `lean_run_code` with `#print axioms`) for all checks.

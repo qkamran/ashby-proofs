@@ -1,0 +1,40 @@
+#!/bin/zsh
+# Checks the Ashby proofs: build, no sorry, and which axioms each theorem uses.
+# Run:  zsh ~/Claude/lean/ashby_proofs/check-proofs.sh
+cd "$(dirname "$0")"
+source "$HOME/.elan/env" 2>/dev/null
+echo "== 1. lake build =="
+lake build 2>&1 | tail -40
+echo "== 2. sorry / admit / axiom in AshbyProofs =="
+grep -rnE '\bsorry\b|\badmit\b|^axiom ' AshbyProofs || echo "none found"
+echo "== 3. axioms used =="
+cat > /tmp/ashby_axioms.lean <<'LEAN'
+import AshbyProofs
+open AshbyProofs
+#print axioms minimal_model
+#print axioms minimal_model_attained
+#print axioms ashby_requisite_variety
+#print axioms org_card_pi
+#print axioms org_card_binary
+#print axioms dense_variety
+#print axioms variety_gap_1000
+#print axioms policy_class_mono
+#print axioms Info.requisite_info_achievable
+#print axioms Info.requisite_info_converse
+#print axioms Info.requisite_info_exact
+#print axioms Info.example1_error
+#print axioms Info.example1_info
+#print axioms Info.example1_capacity_without_sufficiency
+#print axioms Structure.norm_coarsening_fibres
+#print axioms Structure.norm_coarsening_card
+#print axioms Structure.ex2_unrestricted
+#print axioms Structure.ex2_restricted_optimal
+#print axioms Structure.ex2_two_classes
+#print axioms Structure.ex2_one_class
+#print axioms Structure.zero_levels_initial_segment
+#print axioms Structure.separable_unique_min
+#print axioms Structure.joint_class_iff
+#print axioms Structure.entBits_prod
+LEAN
+lake env lean /tmp/ashby_axioms.lean 2>&1
+echo "== done: paste everything above into the chat =="

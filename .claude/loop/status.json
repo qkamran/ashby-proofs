@@ -1,0 +1,182 @@
+{
+ "AshbyProofs.minimal_model": {
+  "lean": "minimal_model",
+  "chapter": "Theorem 2, deterministic form",
+  "companion": "Theorem 3",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.minimal_model_attained": {
+  "lean": "minimal_model_attained",
+  "chapter": "Theorem 2, attainment",
+  "companion": "Theorem 3",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.ashby_requisite_variety": {
+  "lean": "ashby_requisite_variety",
+  "chapter": "Corollary 1, counting form",
+  "companion": "Corollary 1",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.org_card_pi": {
+  "lean": "org_card_pi, org_card_binary",
+  "chapter": "Theorem 3(a)",
+  "companion": "Theorem 4(a)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.dense_variety": {
+  "lean": "dense_variety",
+  "chapter": "Theorem 3(b)",
+  "companion": "Theorem 4(b)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.variety_gap_1000": {
+  "lean": "variety_gap_1000",
+  "chapter": "Corollary 2",
+  "companion": "Corollary 2",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.policy_class_mono": {
+  "lean": "policy_class_mono",
+  "chapter": "Theorem 5(i)",
+  "companion": "Theorem 6(i)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Info.requisite_info_achievable": {
+  "lean": "requisite_info_achievable",
+  "chapter": "Theorem 1(ii)",
+  "companion": "Theorem 1(ii)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Info.example1_capacity_without_sufficiency": {
+  "lean": "example1_capacity_without_sufficiency",
+  "chapter": "Example 1",
+  "companion": "§6, Example 1",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Info.requisite_info_converse": {
+  "lean": "requisite_info_converse",
+  "chapter": "Theorem 1(i), converse, I(X;M) form",
+  "companion": "Theorem 1(i)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Info.requisite_info_exact": {
+  "lean": "requisite_info_exact",
+  "chapter": "Theorem 1(i), exact case",
+  "companion": "Theorem 1(i)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Structure.norm_coarsening_card": {
+  "lean": "norm_coarsening_card",
+  "chapter": "Proposition 2(ii), counting form",
+  "companion": "Proposition 3(ii)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Structure.ex2_two_classes": {
+  "lean": "ex2_unrestricted, ex2_restricted_optimal, ex2_two_classes",
+  "chapter": "Example 2",
+  "companion": "Example 2",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Structure.zero_levels_initial_segment": {
+  "lean": "zero_levels_initial_segment",
+  "chapter": "Theorem 8, step to the initial segment",
+  "companion": "Theorem 9(iii)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ },
+ "AshbyProofs.Structure.entBits_prod": {
+  "lean": "separable_unique_min, joint_class_iff, entBits_prod",
+  "chapter": "Proposition 5, two units",
+  "companion": "Proposition 6(i)–(iii)",
+  "status": "checked",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-02"
+ }
+}

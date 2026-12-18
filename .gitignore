@@ -1,1 +1,6 @@
+/.lake
 .lake/
+*.dev
+*.bak
+__pycache__/
+.DS_Store

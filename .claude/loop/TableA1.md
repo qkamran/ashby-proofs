@@ -1,0 +1,17 @@
+| Lean name | Chapter | Companion (3rd ed.) | Status |
+|---|---|---|---|
+| minimal_model | Theorem 2, deterministic form | Theorem 3 | Checked |
+| minimal_model_attained | Theorem 2, attainment | Theorem 3 | Checked |
+| ashby_requisite_variety | Corollary 1, counting form | Corollary 1 | Checked |
+| org_card_pi, org_card_binary | Theorem 3(a) | Theorem 4(a) | Checked |
+| dense_variety | Theorem 3(b) | Theorem 4(b) | Checked |
+| variety_gap_1000 | Corollary 2 | Corollary 2 | Checked |
+| policy_class_mono | Theorem 5(i) | Theorem 6(i) | Checked |
+| requisite_info_achievable | Theorem 1(ii) | Theorem 1(ii) | Checked |
+| example1_capacity_without_sufficiency | Example 1 | §6, Example 1 | Checked |
+| requisite_info_converse | Theorem 1(i), converse, I(X;M) form | Theorem 1(i) | Checked |
+| requisite_info_exact | Theorem 1(i), exact case | Theorem 1(i) | Checked |
+| norm_coarsening_card | Proposition 2(ii), counting form | Proposition 3(ii) | Checked |
+| ex2_unrestricted, ex2_restricted_optimal, ex2_two_classes | Example 2 | Example 2 | Checked |
+| zero_levels_initial_segment | Theorem 8, step to the initial segment | Theorem 9(iii) | Checked |
+| separable_unique_min, joint_class_iff, entBits_prod | Proposition 5, two units | Proposition 6(i)–(iii) | Checked |

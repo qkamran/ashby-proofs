@@ -1,0 +1,21 @@
+# Backlog (dependency order). Status: todo · proposed · in progress · checked · blocked · not planned
+# Paper refs: chapter (c) / companion 3rd ed. (C). Take the first `todo` whose deps are checked.
+
+| # | Item | Paper | Deps | Status | Next step |
+|---|---|---|---|---|---|
+| 1 | Norm converse as a corollary of `requisite_info_converse` (the Lean theorem never uses optimality of `astar`) | c Prop 2(i); C Lemma 7, Prop 3(i) | — | todo | State `norm_converse` for arbitrary `a° : X → A`; proof is `requisite_info_converse` applied to `a°`. |
+| 2 | `I(X;M) ≤ H(M) ≤ log₂ |M|` | C Lemma for Prop 6(v) | — | todo | Use `deficit_ge`-style Gibbs argument with uniform comparison law. |
+| 3 | Central-regulator bound | c Prop 5(ii); C Prop 6(v) | 2 | todo | Combine item 2 with `requisite_info_converse`. |
+| 4 | Conditional entropy `H(U|V)` for a joint law on finite types; `H(U|V) = H(U,V) − H(V)`; non-negativity | C §1 notation | — | todo | Define on `U × V → ℝ`; reuse `entropy`. Statement needs Qeis's approval (new definition). |
+| 5 | Data processing for conditional entropy: `U − V − W` Markov ⇒ `H(U|V) ≤ H(U|W)` | C Lemma 8 | 4 | todo | Gibbs on comparison weights, as in `deficit_ge`. Define Markov by kernel factorisation. |
+| 6 | Theorem 6 (structure bound) | c Thm 6; C Thm 7 | 5, converse | todo | Fano via `deficit_ge` with `Y_S` in place of `X`. |
+| 7 | Theorem 8 (i)–(ii) hierarchy | c Thm 8; C Thm 9 | 5 | todo | Iterate item 5 along the chain; (iii) already checked. |
+| 8 | Proposition 4 (filters, bypass) | c Prop 4; C Prop 5 | 4, 5, 2 | todo | (i) is item 5; (ii) `I(K;Z|Y) ≤ log|Z|`. |
+| 9 | Proposition 6 hysteresis | c Prop 6; C Prop 7 | 5, 6, 8 | todo | Theorem 6 with `K_old` as the structure. |
+| 10 | Proposition 5 n units, entropy additivity by induction | c Prop 5; C Prop 6(iii) | — | todo | Induct with `entBits_prod`. |
+| 11 | Theorem 2 stochastic (sufficiency ⇔ zero regret) | c Thm 2; C Thm 3 | 4 | todo | Kernel form of `minimal_model`. |
+| 12 | Proposition 3 normative attenuation (entropy order, regret iff) | c Prop 3; C Prop 4 | 4, 11 | todo | (i) from `H(f U) ≤ H(U)`; (iv) combinatorial. |
+| 13 | Capacity theorem | c Thm 4; C Thm 5 | 11 | todo | Sup over a finite class first. |
+| 14 | Information–regret function ρ*, Φ | c Remark 1; C Thm 2, Prop 1 | 11 | todo | Hardest; defer. |
+| 15 | Theorem 7 easy direction (garbling ⇒ no worse) | c Thm 7; C Thm 8 | — | todo | Matrix composition; the converse is Blackwell's theorem, not planned. |
+| — | Holevo, Nayak bounds | C Lemmas 5–6 | — | not planned | Mathlib lacks the quantum theory. |

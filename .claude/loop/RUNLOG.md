@@ -1,0 +1,5 @@
+# Run log
+
+- 2026-12-02 22:20–22:45 (interactive): Theorem 1 converse and exact case proved via deficit_ge; Structure module built; 24 declarations checked, standard axioms only.
+- 2026-12-02 22:55: loop set up; nightly scheduled task created (01:47 Berlin).
+- 2026-12-18 (cloud session, no code changes): re-checked the 2 Dec snapshot from Drive (AshbyProofs_Lean_final_2026-12-02.zip) with Lean and Mathlib v4.37.0-rc1. lake build passed (18,303 jobs); no sorry/admit/axiom; all 24 declarations in check-proofs.sh use only standard axioms (four use propext alone); freeze.py check: 33 frozen, 0 drifted. Pushed to github.com/qkamran/ashby-proofs.
