@@ -68,3 +68,4 @@
 - New Capacity.lean (defs infoK, capK, cap + 8 statements). lake build 18,331 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 25 rendered. Not frozen.
 - Approved by Qeis; 8 statements locked with freeze.py and set to checked.
+- Chapter updated for Theorem 4 (Remark 4, the Lean summary, the scope note; Theorem 4 removed from the not-yet list; "Sixteen" results). Old Drive copies renamed SUPERSEDED_…_before-Thm4; new docx 1jl2DFKN4WV40nO1AsZKrsn2u1AbWkKtB, tracked 1VwFm2rN0qGWZBY_soc1p7emdCMLQTJDJ, pdf 1xubF9Z4hxQx13YfszCL6q5QJ29keKNSN (50 pages).
