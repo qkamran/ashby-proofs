@@ -4,6 +4,16 @@
   "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (entropy (lawK pX astar) - C - 1) / logb 2 (univ.image astar).card ≤ errProb pX κ astar pol"
  },
+ "AshbyProofs.Info.compKernel_nonneg": {
+  "file": "StructureBound.lean",
+  "sha256": "ae3c818134db8a4ad3264f0e2320e2faf424aef5c52b607199fda9d5842bac4d",
+  "text": "(σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (x : X) (m : M) : 0 ≤ compKernel σ μ x m"
+ },
+ "AshbyProofs.Info.compKernel_sum": {
+  "file": "StructureBound.lean",
+  "sha256": "e2e5a6c667d7a4789359e80032d950d1ecbb579b2a430cb742a91b568dc472c9",
+  "text": "(σ : X → Y → ℝ) (hs1 : ∀ x, ∑ y, σ x y = 1) (μ : Y → M → ℝ) (hm1 : ∀ y, ∑ m, μ y m = 1) (x : X) : ∑ m, compKernel σ μ x m = 1"
+ },
  "AshbyProofs.Info.condEntropy_data_processing": {
   "file": "DataProcessing.lean",
   "sha256": "4a965fd869e4c26e8f53dd87b515ec28cbeeda6ac5d81743deb7ed5819c77b61",
@@ -13,6 +23,16 @@
   "file": "CondEntropy.lean",
   "sha256": "affd613e573a2f7b055803d2a47ade2eff0523bc12ecc53191897d64426019c4",
   "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) : condEntropy pUV = ∑ v, margV pUV v * entropy (fun u => pUV (u, v) / margV pUV v)"
+ },
+ "AshbyProofs.Info.condEntropy_eq_zero_of_det": {
+  "file": "Fano.lean",
+  "sha256": "00d66f1dc5963e0d9005260c72cf51e81f3b14c879250daca859c8d541999c7c",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (g : V → U) (hg : ∀ u v, u ≠ g v → pUV (u, v) = 0) : condEntropy pUV = 0"
+ },
+ "AshbyProofs.Info.condEntropy_fano": {
+  "file": "Fano.lean",
+  "sha256": "929d79937a2695a34f41c9e784a3e0a3dfcd4d3b5e7fdd5d483828addf726e30",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (h1 : ∑ uv, pUV uv = 1) (T : Finset U) (hT : ∀ u v, u ∉ T → pUV (u, v) = 0) (g : V → U) : condEntropy pUV ≤ 1 + (∑ uv, pUV uv * (if g uv.2 = uv.1 then 0 else 1)) * logb 2 T.card"
  },
  "AshbyProofs.Info.condEntropy_le_logb_card": {
   "file": "CondEntropy.lean",
@@ -34,6 +54,11 @@
   "sha256": "0a7b77755544c7098db2b7e7e5c6f8548d49a7658b2c80d8326c46c03fe5581f",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (c : X → M → ℝ) (hc0 : ∀ x m, 0 ≤ c x m) (hcpos : ∀ x m, 0 < pX x * κ x m → 0 < c x m) (hcsum : ∑ x, ∑ m, pX x * lawM pX κ m / lawK pX astar (astar x) * c x m ≤ 1) : ∑ x, ∑ m, pX x * κ x m * log (c x m) ≤ (∑ x, negMulLog (pX x) + ∑ m, negMulLog (lawM pX κ m) - ∑ xm : X × M, negMulLog (pX xm.1 * κ xm.1 xm.2)) - ∑ a, negMulLog (lawK pX astar a)"
  },
+ "AshbyProofs.Info.det_of_condEntropy_eq_zero": {
+  "file": "Fano.lean",
+  "sha256": "b5f7ffb2f1c3dbc89c4eb6d13c43469df69d97d21bbc80e6725735b9d57899ea",
+  "text": "[Nonempty U] (pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (hH : condEntropy pUV = 0) : ∃ g : V → U, ∀ u v, u ≠ g v → pUV (u, v) = 0"
+ },
  "AshbyProofs.Info.entropy_joint_eq": {
   "file": "CondEntropy.lean",
   "sha256": "8607193c0aa06af2c40c224f676bb77e4775517d891773ee0d9c475c67f5c1e6",
@@ -43,6 +68,11 @@
   "file": "InfoBounds.lean",
   "sha256": "f161180b06b352cf5cdb7895957ab789a3cb6fa906db15046a239ca64346a070",
   "text": "{α : Type*} [Fintype α] (p : α → ℝ) (hp0 : ∀ a, 0 ≤ p a) (hp1 : ∑ a, p a = 1) : entropy p ≤ logb 2 (Fintype.card α)"
+ },
+ "AshbyProofs.Info.errProb_eq_jointKY": {
+  "file": "StructureBound.lean",
+  "sha256": "8f263ae3c850269eda30002dcaac42fd75870a005e7991f3b6f0487f5296fb7f",
+  "text": "(pX : X → ℝ) (κ : X → M → ℝ) (astar : X → A) (pol : M → A) : errProb pX κ astar pol = ∑ am : A × M, jointKY pX astar κ am * (if pol am.2 = am.1 then 0 else 1)"
  },
  "AshbyProofs.Info.errProb_nonneg": {
   "file": "TheoremA.lean",
@@ -74,15 +104,35 @@
   "sha256": "d5d09c2268bf38fe7cc5b4a414d67f1f442c2e8813bb31e8987b1d83a6c0bd8f",
   "text": "{w q : ℝ} (hw : 0 < w) (hq : 0 < q) : w - q ≤ w * (log w - log q)"
  },
+ "AshbyProofs.Info.jointKY_comp": {
+  "file": "StructureBound.lean",
+  "sha256": "afcd19d869b90b729a823a2b4e127cbbcf5d6de4b3d89b44be2122e653b08f90",
+  "text": "(pX : X → ℝ) (astar : X → A) (σ : X → Y → ℝ) (μ : Y → M → ℝ) : jointKY pX astar (compKernel σ μ) = jointUW (jointKY pX astar σ) μ"
+ },
+ "AshbyProofs.Info.jointKY_nonneg": {
+  "file": "StructureBound.lean",
+  "sha256": "9a1f9d634a99f42567132e45fad78d2e93cb847c1814b9b1e8302c1062a3c404",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ay : A × Y) : 0 ≤ jointKY pX astar σ ay"
+ },
  "AshbyProofs.Info.lawM_sum": {
   "file": "TheoremA.lean",
   "sha256": "9156ce0b7930855e384b7da3eaa93ffd65b826d792f6fec91677fb205d5e45a6",
   "text": "(pX : X → ℝ) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk1 : ∀ x, ∑ m, κ x m = 1) : ∑ m, lawM pX κ m = 1"
  },
+ "AshbyProofs.Info.le_margV": {
+  "file": "Fano.lean",
+  "sha256": "6a2988377cc405b09b130058759ae127c8289f5de785ebb0316ee9f0ca990640",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (u : U) (v : V) : pUV (u, v) ≤ margV pUV v"
+ },
  "AshbyProofs.Info.margV_jointUW": {
   "file": "DataProcessing.lean",
   "sha256": "4aea5d56db7021c948781ef358cce236352f8bfa6bd0e2a1e614c21544ae1601",
   "text": "(pUV : U × V → ℝ) (κ : V → W → ℝ) (w : W) : margV (jointUW pUV κ) w = ∑ v, margV pUV v * κ v w"
+ },
+ "AshbyProofs.Info.mutualInfo_eq_sub_condEntropy": {
+  "file": "StructureBound.lean",
+  "sha256": "9dba03a4a6023b32ad7b122d36d782af07124f0711b276af40337c3dfad4656b",
+  "text": "{N : Type*} [Fintype N] (pX : X → ℝ) (κ : X → N → ℝ) : mutualInfo pX κ = entropy pX - condEntropy (fun xn : X × N => pX xn.1 * κ xn.1 xn.2)"
  },
  "AshbyProofs.Info.mutualInfo_le_entropy_lawM": {
   "file": "InfoBounds.lean",
@@ -133,6 +183,31 @@
   "file": "TheoremA.lean",
   "sha256": "8bc131c42eec0bb06ab88fb134460d390979a797af67af308e84792ef711523e",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (hE : errProb pX κ astar pol = 0) : entropy (lawK pX astar) ≤ mutualInfo pX κ"
+ },
+ "AshbyProofs.Info.structure_bound": {
+  "file": "StructureBound.lean",
+  "sha256": "03c3cd0033310cb2f9775c3878a09d9f1376fa1cea9572088dcbaf65ca397eb1",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (hs1 : ∀ x, ∑ y, σ x y = 1) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (astar : X → A) (pol : M → A) : (condEntropy (jointKY pX astar σ) - 1) / logb 2 (univ.image astar).card ≤ errProb pX (compKernel σ μ) astar pol"
+ },
+ "AshbyProofs.Info.structure_condEntropy_le": {
+  "file": "StructureBound.lean",
+  "sha256": "108fdbc8c4b471cdf3c7a3e448602814f8f1f1ea9723c325192b20eb6639e580",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (astar : X → A) : condEntropy (jointKY pX astar σ) ≤ condEntropy (jointKY pX astar (compKernel σ μ))"
+ },
+ "AshbyProofs.Info.structure_mutualInfo_le": {
+  "file": "StructureBound.lean",
+  "sha256": "ec8a2b5ca47c9b63bd74c21222196b1049920f9fad2e73975e19b531efb3b685",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) : mutualInfo pX (compKernel σ μ) ≤ mutualInfo pX σ"
+ },
+ "AshbyProofs.Info.structure_zero_error": {
+  "file": "StructureBound.lean",
+  "sha256": "9507a70d5039f202254c50bcb8f7d626e226ad3cb051a0ed92a22891a64204af",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (astar : X → A) (pol : M → A) (hE : errProb pX (compKernel σ μ) astar pol = 0) : condEntropy (jointKY pX astar σ) = 0"
+ },
+ "AshbyProofs.Info.structure_zero_error_attained": {
+  "file": "StructureBound.lean",
+  "sha256": "3f7c99cb49b5ae567e4906201133ade58d47be3a57880a4994503d9d189b278a",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (astar : X → A) (hH : condEntropy (jointKY pX astar σ) = 0) : ∃ pol : Y → A, errProb pX σ astar pol = 0"
  },
  "AshbyProofs.Info.sum_policy_mass": {
   "file": "TheoremA.lean",

@@ -23,7 +23,9 @@ Not formalised here: the second part of (34), `ρ ≥ ρ*(I(X;Y_S))`, which need
 information–regret function (backlog item 14). Zero regret is taken as `Pr[E] = 0`, which is
 equivalent under the chapter's unique-minimiser assumption.
 
-Status: PROPOSED. Definitions and statements await Qeis's approval before they are frozen.
+Status: proved; definitions and statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `compKernel` and `jointKY` are not locked by the
+script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

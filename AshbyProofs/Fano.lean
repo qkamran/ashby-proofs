@@ -16,7 +16,7 @@ Helpers for Theorem 6 (companion Theorem 7). For a joint law `pUV` on `U × V`, 
 * `det_of_condEntropy_eq_zero`: conversely, `H(U|V) = 0` gives a `g` with `U = g(V)` almost
   surely.
 
-Status: PROPOSED. Statements await Qeis's approval before they are frozen.
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
 -/
 
 namespace AshbyProofs.Info

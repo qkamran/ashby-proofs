@@ -312,7 +312,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.le_margV": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -321,7 +321,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_fano": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -330,7 +330,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_eq_zero_of_det": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -339,7 +339,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.det_of_condEntropy_eq_zero": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -348,7 +348,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.jointKY_comp": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -357,7 +357,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.errProb_eq_jointKY": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -366,7 +366,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.jointKY_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -375,7 +375,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.compKernel_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -384,7 +384,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.compKernel_sum": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -393,7 +393,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.structure_condEntropy_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -402,7 +402,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.mutualInfo_eq_sub_condEntropy": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -411,7 +411,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.structure_mutualInfo_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -420,7 +420,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.structure_bound": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -432,7 +432,7 @@
   "companion": "Theorem 7"
  },
  "AshbyProofs.Info.structure_zero_error": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -441,7 +441,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.structure_zero_error_attained": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
