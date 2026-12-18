@@ -208,5 +208,32 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.entropy_le_logb_card": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.mutualInfo_le_entropy_lawM": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.mutualInfo_le_logb_card": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

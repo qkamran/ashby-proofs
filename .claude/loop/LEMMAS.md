@@ -11,3 +11,6 @@
 | `Info.sum_policy_mass` | TheoremA.lean | `∑ k ∑ m pM m·1{pol m = k} = 1` |
 | `Structure.entBits_prod` | Structure.lean | entropy of a product law adds |
 | `Structure.zero_levels_initial_segment` | Structure.lean | monotone non-negative sequence: zero at ℓ ⇒ zero below |
+| `Info.entropy_le_logb_card` | InfoBounds.lean | `H(p) ≤ log₂ |α|` for any law on a finite type |
+| `Info.mutualInfo_le_entropy_lawM` | InfoBounds.lean | `I(X;M) ≤ H(M)` (needs only `pX ≥ 0`, `κ` a kernel) |
+| `Info.mutualInfo_le_logb_card` | InfoBounds.lean | `I(X;M) ≤ log₂ |M|` |

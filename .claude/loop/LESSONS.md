@@ -26,3 +26,6 @@
 - A result whose proof is "the same argument with a different map" becomes a one-line term-mode
   corollary when the original Lean theorem already takes the map as an arbitrary argument
   (`norm_converse := requisite_info_converse … anorm pol`). Check this before restating.
+- Entropy bounds: Mathlib has `Real.negMulLog_mul` (chain rule termwise), `Real.negMulLog_nonneg`
+  on `[0,1]`, and `Real.concaveOn_negMulLog`; Jensen is `ConcaveOn.le_map_sum`. With uniform
+  weights `1/n` it gives `∑ negMulLog p ≤ log n` directly, so no Gibbs argument is needed.
