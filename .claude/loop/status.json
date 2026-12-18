@@ -245,7 +245,7 @@
   ],
   "date": "2026-12-18",
   "lean": "central_regulator_bound",
-  "chapter": "Proposition 5(ii), Eq. (39), general form (H(K), log2|K|)",
+  "chapter": "Proposition 5(ii), Eq. (39), general form (H(K), log₂|K|)",
   "companion": "Proposition 6(v)"
  },
  "AshbyProofs.Info.entropy_joint_eq": {

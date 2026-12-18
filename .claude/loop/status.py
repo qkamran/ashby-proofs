@@ -30,7 +30,8 @@ def main(a):
         for r in rows:
             st = {"checked": "Checked", "checked-pending-approval": "Checked (statement pending approval)",
                   "stated": "Stated, not proved", "not-started": "Not started"}.get(r["status"], r["status"])
-            md.append(f"| {r['lean']} | {r['chapter']} | {r['companion']} | {st} |")
+            esc = lambda c: str(c).replace("|", "\\|")
+            md.append(f"| {esc(r['lean'])} | {esc(r['chapter'])} | {esc(r['companion'])} | {st} |")
             tex.append(f"{r['companion']} & \\texttt{{{r['lean'].replace('_', chr(92)+'_')}}} & {st} \\\\")
         (HERE / "TableA1.md").write_text("\n".join(md) + "\n")
         (HERE / "table_s11.tex").write_text("\n".join(tex) + "\n")
