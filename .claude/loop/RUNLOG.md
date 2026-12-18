@@ -74,3 +74,4 @@
 - New Garbling.lean (defs expLoss, rLoss, bayesLoss, structRegret, garbleRule + 7 statements). lake build 18,333 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 26 rendered. Not frozen.
 - Approved by Qeis; 7 statements locked with freeze.py and set to checked.
+- Documents updated for Theorem 7's easy direction (all 125 statements frozen). Chapter: "Seventeen" results; Theorem 7 status remark, Section on structure, formalisation paragraph, summary paragraph (was "eleven ... four more") and Appendix scope note; Table A1 row added. Teaching notes, slides (265) and the 479-page package rebuilt. Old Drive copies renamed SUPERSEDED_…_before-Thm7. New chapter docx 1rELOUniNmZTIy6-DlsFbB1HCtfvTzVAd, tracked 14u60eHmM-2_4wt-emMkdwHnrz_5Lygnn, pdf 1VgRAENEVone3ZwjEQEV2YkxhvfECoy1f; package folder 1J21p5AEUn-ZLp3BLO7YmsXYfHYxv3NnD.
