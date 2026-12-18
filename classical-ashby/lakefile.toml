@@ -1,0 +1,10 @@
+name = "AshbyClassical"
+defaultTargets = ["AshbyClassical"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "66a94f0c5e4690f4bad5992adfbdb2f45fc59a09"
+
+[[lean_lib]]
+name = "AshbyClassical"
