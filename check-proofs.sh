@@ -104,6 +104,15 @@ open AshbyProofs
 #print axioms Info.minimal_model_kernel_card
 #print axioms Info.minimal_model_kernel_attained
 #print axioms Info.condEntropy_eq_zero_iff_sufficient
+#print axioms Info.negMulLog_sum_le
+#print axioms Info.lawK_comp
+#print axioms Info.entropy_lawK_comp_le
+#print axioms Info.attenuation_entropy
+#print axioms Info.normRegret
+#print axioms Info.regret_ge_gap_mul_errProb
+#print axioms Info.attenuation_regret_bound
+#print axioms Info.attenuation_regret_eq_zero_iff
+#print axioms Info.attenuation_eq_iff_partition
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

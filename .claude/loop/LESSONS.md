@@ -49,3 +49,6 @@
 - `if_pos`/`if_neg` are deprecated in this Mathlib; use `simp only [h, ite_true]` / `simp [hi]`. `push_neg` → `push Not`.
 - A sum of nonnegative terms is zero iff each term is: `Finset.sum_eq_zero_iff_of_nonneg` twice (outer, then inner via `simp only`) turns `ρ = 0` or `Pr[E] = 0` into a pointwise statement.
 - `Fintype.card {a // a ∈ s} = s.card`: `Fintype.card_coe` has a different instance than the one elaborated; use `by convert Fintype.card_coe s`.
+- `H(g(U)) ≤ H(U)` needs no conditional entropy: `negMulLog (∑ q) ≤ ∑ negMulLog q` termwise from `log qᵢ ≤ log ∑ q`, then `Finset.sum_fiberwise`.
+- Bounds that the paper routes through ρ* can often be proved with `ρ ≥ Δ_min · Pr[E]` and the Fano converse at the compliant regulator, leaving only the ρ* step for item 14.
+- Reindexing a double filter sum with `Finset.sum_comm'`: close the membership side goal with `constructor <;> rintro ⟨h1, h2⟩ <;> subst_vars <;> simp_all`.

@@ -39,3 +39,5 @@
 | `Info.entropy_prodLaw`, `Info.lawK_piMap`, `Info.lawK_sum` | Recursion.lean | `H(∏ pᵢ) = ∑ H(pᵢ)`; class law of a joint map is the product of unit class laws; a class law sums to 1 |
 | `Info.regret`, `Info.regret_eq_zero_iff_errProb`, `Info.errProb_eq_zero_iff` | MinimalModel.lean | regret from a loss; under unique minimisers ρ = 0 ⇔ Pr[E] = 0 ⇔ pol(M) = a*(X) a.s. |
 | `Info.condEntropy_eq_zero_iff_sufficient`, `Info.sufficient_card` | MinimalModel.lean | `H(K|M) = 0` ⇔ `h(M) = K` a.s.; a sufficient model has `|M| ≥ |K|` under full support |
+| `Info.negMulLog_sum_le`, `Info.lawK_comp`, `Info.entropy_lawK_comp_le` | Attenuation.lean | η subadditive on nonnegatives; `H(g(f X)) ≤ H(f X)` |
+| `Info.normRegret`, `Info.regret_ge_gap_mul_errProb` | Attenuation.lean | regret of a deterministic norm; `ρ ≥ Δ_min · Pr[E]` |
