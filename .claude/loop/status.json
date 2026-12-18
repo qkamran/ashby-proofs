@@ -591,7 +591,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.compKernel_classKernel": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -600,7 +600,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.classKernel_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -609,7 +609,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.classKernel_sum": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -618,7 +618,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hysteresis_condEntropy_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -627,7 +627,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hysteresis_bound": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -639,7 +639,7 @@
   "companion": "Proposition 7"
  },
  "AshbyProofs.Info.hysteresis_zero_error": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -648,7 +648,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hysteresis_correction": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",

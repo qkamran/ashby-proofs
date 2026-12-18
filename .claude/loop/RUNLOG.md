@@ -31,3 +31,4 @@
 - New Hysteresis.lean: classKernel, compKernel_classKernel, classKernel_nonneg, classKernel_sum, hysteresis_condEntropy_le, hysteresis_bound, hysteresis_zero_error, hysteresis_correction.
 - lake build 18,323 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 21 rendered. Not frozen.
+- Approved by Qeis; 7 statements locked with freeze.py and set to checked.

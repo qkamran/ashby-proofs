@@ -25,7 +25,9 @@ entropy is `H(K_new|K_old)`.
 Zero regret is taken as `Pr[E_new] = 0`, as in Theorem 6. Strategies may be randomised: a model
 kernel followed by a deterministic policy.
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definition `classKernel` is not locked by the
+script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

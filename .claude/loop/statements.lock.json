@@ -14,6 +14,21 @@
   "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (entropy (lawK pX astar) - C - 1) / logb 2 (univ.image astar).card ≤ errProb pX κ astar pol"
  },
+ "AshbyProofs.Info.classKernel_nonneg": {
+  "file": "Hysteresis.lean",
+  "sha256": "81ecab928ac476f103b36bb18ee56f00ef80289987485c2a85f4c03028f933b9",
+  "text": "[DecidableEq B] (aold : X → B) (x : X) (b : B) : 0 ≤ classKernel aold x b"
+ },
+ "AshbyProofs.Info.classKernel_sum": {
+  "file": "Hysteresis.lean",
+  "sha256": "15975bfbfc584a844d0a010d02e25cc23774e2d161018911044b158549407a1f",
+  "text": "(aold : X → B) (x : X) : ∑ b, classKernel aold x b = 1"
+ },
+ "AshbyProofs.Info.compKernel_classKernel": {
+  "file": "Hysteresis.lean",
+  "sha256": "b802e00714554aabf017d1f00653a23c9f765bca48e719827cbf210b7f52cf53",
+  "text": "(aold : X → B) (ν : B → M → ℝ) : compKernel (classKernel aold) ν = fun x => ν (aold x)"
+ },
  "AshbyProofs.Info.compKernel_nonneg": {
   "file": "StructureBound.lean",
   "sha256": "ae3c818134db8a4ad3264f0e2320e2faf424aef5c52b607199fda9d5842bac4d",
@@ -163,6 +178,26 @@
   "file": "Hierarchy.lean",
   "sha256": "23d9e41e2aedd315fe30afc4f1e8f3d849ccc2d744e630b742c73f145a324fe6",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) (astar : X → A) (ℓ : ℕ) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (pol : M → A) (hE : errProb pX (compKernel (levelKernel σ ρ ℓ) μ) astar pol = 0) {ℓ' : ℕ} (hle : ℓ' ≤ ℓ) : ∃ pol' : Y → A, errProb pX (levelKernel σ ρ ℓ') astar pol' = 0"
+ },
+ "AshbyProofs.Info.hysteresis_bound": {
+  "file": "Hysteresis.lean",
+  "sha256": "7f44a047a1b444bf87cc3ec089b3e40303b962c046e2d61fb7266717f871b956",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (aold : X → B) (ν : B → M → ℝ) (hn0 : ∀ b m, 0 ≤ ν b m) (hn1 : ∀ b, ∑ m, ν b m = 1) (anew : X → A) (pol : M → A) : (condEntropy (jointKY pX anew (classKernel aold)) - 1) / logb 2 (univ.image anew).card ≤ errProb pX (fun x => ν (aold x)) anew pol"
+ },
+ "AshbyProofs.Info.hysteresis_condEntropy_le": {
+  "file": "Hysteresis.lean",
+  "sha256": "3e7f4b6bc0535cbb291a09e6bdc93232a935be6c662bac51b9c882d9529a2e94",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (aold : X → B) (ν : B → M → ℝ) (hn0 : ∀ b m, 0 ≤ ν b m) (hn1 : ∀ b, ∑ m, ν b m = 1) (anew : X → A) : condEntropy (jointKY pX anew (classKernel aold)) ≤ condEntropy (jointKY pX anew (fun x => ν (aold x)))"
+ },
+ "AshbyProofs.Info.hysteresis_correction": {
+  "file": "Hysteresis.lean",
+  "sha256": "2947451f2ff57971ce28c2b7b0fdbc500ced9fcb8f718c64d78b4986fe0bcf77",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (aold : X → B) (ν : B → M → ℝ) (hn0 : ∀ b m, 0 ≤ ν b m) (hn1 : ∀ b, ∑ m, ν b m = 1) (τ : X → M × Z → ℝ) (ht0 : ∀ x mz, 0 ≤ τ x mz) (ht1 : ∀ x, ∑ mz, τ x mz = 1) (hτ : ∀ x m, ∑ z, τ x (m, z) = ν (aold x) m) (anew : X → A) (μ : M × Z → N → ℝ) (hm0 : ∀ mz n, 0 ≤ μ mz n) (hm1 : ∀ mz, ∑ n, μ mz n = 1) (pol : N → A) (hE : errProb pX (compKernel τ μ) anew pol = 0) : condEntropy (jointKY pX anew (classKernel aold)) ≤ logb 2 (Fintype.card Z)"
+ },
+ "AshbyProofs.Info.hysteresis_zero_error": {
+  "file": "Hysteresis.lean",
+  "sha256": "aa4c5e287f36ad495b979759a3a19bde2ce0cd23b1ef20bb40336810b731d7e3",
+  "text": "(pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (hp1 : ∑ x, pX x = 1) (aold : X → B) (ν : B → M → ℝ) (hn0 : ∀ b m, 0 ≤ ν b m) (hn1 : ∀ b, ∑ m, ν b m = 1) (anew : X → A) (pol : M → A) (hE : errProb pX (fun x => ν (aold x)) anew pol = 0) : ∃ f : B → A, ∀ x, anew x = f (aold x)"
  },
  "AshbyProofs.Info.jointKY_bypassY": {
   "file": "Bypass.lean",
