@@ -1,4 +1,14 @@
 {
+ "AshbyProofs.Info.bypass_condEntropy": {
+  "file": "Bypass.lean",
+  "sha256": "685ad6b48880f45eeea5bd70ceb79786dce5c229e1994be50026cf9e8b026a41",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (τ : X → Y × Z → ℝ) (ht0 : ∀ x yz, 0 ≤ τ x yz) (ht1 : ∀ x, ∑ yz, τ x yz = 1) (astar : X → A) : condEntropy (jointKY pX astar (bypassY τ)) - logb 2 (Fintype.card Z) ≤ condEntropy (jointKY pX astar τ) ∧ condEntropy (jointKY pX astar τ) ≤ condEntropy (jointKY pX astar (bypassY τ))"
+ },
+ "AshbyProofs.Info.bypass_zero_error": {
+  "file": "Bypass.lean",
+  "sha256": "5d7219c0163a540e6db6911a138887b9d053ef80bdbd36984cc7411687b39593",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (τ : X → Y × Z → ℝ) (ht0 : ∀ x yz, 0 ≤ τ x yz) (ht1 : ∀ x, ∑ yz, τ x yz = 1) (astar : X → A) (μ : Y × Z → M → ℝ) (hm0 : ∀ yz m, 0 ≤ μ yz m) (hm1 : ∀ yz, ∑ m, μ yz m = 1) (pol : M → A) (hE : errProb pX (compKernel τ μ) astar pol = 0) : condEntropy (jointKY pX astar (bypassY τ)) ≤ logb 2 (Fintype.card Z)"
+ },
  "AshbyProofs.Info.central_regulator_bound": {
   "file": "Central.lean",
   "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
@@ -19,6 +29,11 @@
   "sha256": "4a965fd869e4c26e8f53dd87b515ec28cbeeda6ac5d81743deb7ed5819c77b61",
   "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (κ : V → W → ℝ) (hk0 : ∀ v w, 0 ≤ κ v w) (hk1 : ∀ v, ∑ w, κ v w = 1) : condEntropy pUV ≤ condEntropy (jointUW pUV κ)"
  },
+ "AshbyProofs.Info.condEntropy_dropW_sub_le": {
+  "file": "Bypass.lean",
+  "sha256": "76bd4f95039054f121fe48a19bdc8da502edf52b47595d2513f6310991f323dd",
+  "text": "(q : U × (V × W) → ℝ) (h0 : ∀ x, 0 ≤ q x) (h1 : ∑ x, q x = 1) : condEntropy (dropW q) - logb 2 (Fintype.card W) ≤ condEntropy q"
+ },
  "AshbyProofs.Info.condEntropy_eq_sum": {
   "file": "CondEntropy.lean",
   "sha256": "affd613e573a2f7b055803d2a47ade2eff0523bc12ecc53191897d64426019c4",
@@ -33,6 +48,11 @@
   "file": "Fano.lean",
   "sha256": "929d79937a2695a34f41c9e784a3e0a3dfcd4d3b5e7fdd5d483828addf726e30",
   "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (h1 : ∑ uv, pUV uv = 1) (T : Finset U) (hT : ∀ u v, u ∉ T → pUV (u, v) = 0) (g : V → U) : condEntropy pUV ≤ 1 + (∑ uv, pUV uv * (if g uv.2 = uv.1 then 0 else 1)) * logb 2 T.card"
+ },
+ "AshbyProofs.Info.condEntropy_le_dropW": {
+  "file": "Bypass.lean",
+  "sha256": "8a25e93d1e1a64a5586578d7afb85fe81c2a6face539857c51473e27d4e2c901",
+  "text": "(q : U × (V × W) → ℝ) (h0 : ∀ x, 0 ≤ q x) : condEntropy q ≤ condEntropy (dropW q)"
  },
  "AshbyProofs.Info.condEntropy_le_logb_card": {
   "file": "CondEntropy.lean",
@@ -58,6 +78,11 @@
   "file": "Fano.lean",
   "sha256": "b5f7ffb2f1c3dbc89c4eb6d13c43469df69d97d21bbc80e6725735b9d57899ea",
   "text": "[Nonempty U] (pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (hH : condEntropy pUV = 0) : ∃ g : V → U, ∀ u v, u ≠ g v → pUV (u, v) = 0"
+ },
+ "AshbyProofs.Info.entropy_equiv": {
+  "file": "Bypass.lean",
+  "sha256": "63ffc2c94ff9d9ca4a66b70f7c7fdbbe231988234c76d2021f986955159127c0",
+  "text": "{α β : Type*} [Fintype α] [Fintype β] (e : α ≃ β) (p : β → ℝ) : entropy (fun a => p (e a)) = entropy p"
  },
  "AshbyProofs.Info.entropy_joint_eq": {
   "file": "CondEntropy.lean",
@@ -99,6 +124,16 @@
   "sha256": "a8f643d8b11c48e3a4c7261df55558131135bee263065ef0e76f6309643338bc",
   "text": "(pX : X → ℝ) (pM : M → ℝ) (astar : X → A) (h : A → M → ℝ) : ∑ x, ∑ m, pX x * pM m / lawK pX astar (astar x) * h (astar x) m = ∑ k, lawK pX astar k / lawK pX astar k * ∑ m, pM m * h k m"
  },
+ "AshbyProofs.Info.filter_bound_le": {
+  "file": "Bypass.lean",
+  "sha256": "a4c704776a5971dfd2a81222f24366e45e59489f3b15263222a61456a0645fe8",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (φ : Y → M → ℝ) (hf0 : ∀ y m, 0 ≤ φ y m) (hf1 : ∀ y, ∑ m, φ y m = 1) (astar : X → A) : (condEntropy (jointKY pX astar σ) - 1) / logb 2 (univ.image astar).card ≤ (condEntropy (jointKY pX astar (compKernel σ φ)) - 1) / logb 2 (univ.image astar).card"
+ },
+ "AshbyProofs.Info.filter_condEntropy_le": {
+  "file": "Bypass.lean",
+  "sha256": "4b006f22bb6487669351a06617526690eb2b7c7749084262064dbcf26bd7de4b",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (φ : Y → M → ℝ) (hf0 : ∀ y m, 0 ≤ φ y m) (hf1 : ∀ y, ∑ m, φ y m = 1) (astar : X → A) : condEntropy (jointKY pX astar σ) ≤ condEntropy (jointKY pX astar (compKernel σ φ))"
+ },
  "AshbyProofs.Info.gibbs_term": {
   "file": "TheoremA.lean",
   "sha256": "d5d09c2268bf38fe7cc5b4a414d67f1f442c2e8813bb31e8987b1d83a6c0bd8f",
@@ -128,6 +163,11 @@
   "file": "Hierarchy.lean",
   "sha256": "23d9e41e2aedd315fe30afc4f1e8f3d849ccc2d744e630b742c73f145a324fe6",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) (astar : X → A) (ℓ : ℕ) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (pol : M → A) (hE : errProb pX (compKernel (levelKernel σ ρ ℓ) μ) astar pol = 0) {ℓ' : ℕ} (hle : ℓ' ≤ ℓ) : ∃ pol' : Y → A, errProb pX (levelKernel σ ρ ℓ') astar pol' = 0"
+ },
+ "AshbyProofs.Info.jointKY_bypassY": {
+  "file": "Bypass.lean",
+  "sha256": "dd3a167a1f869d72387ed0f9aea2a73318cbea7c383978e699b3d67025b965b6",
+  "text": "(pX : X → ℝ) (astar : X → A) (τ : X → Y × Z → ℝ) : jointKY pX astar (bypassY τ) = dropW (jointKY pX astar τ)"
  },
  "AshbyProofs.Info.jointKY_comp": {
   "file": "StructureBound.lean",

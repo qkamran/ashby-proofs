@@ -21,3 +21,4 @@
 - 2026-12-18 (cloud session): Qeis approved the item-7 definition and statements; frozen with freeze.py lock; status set to checked.
 - 2026-12-18 (cloud session): chapter re-issued with the Theorem 8 row (19 rows); status passage and §1.5.1 now name Theorem 8 as checked; Appendix drops 'information part of Theorem 8' from the not-yet list. Previous Drive copies renamed SUPERSEDED_…_before-Thm8.
 - 2026-12-18 (cloud session): backlog item 8 done. New file AshbyProofs/Bypass.lean: entropy_equiv, dropW (def) and its two bounds, filter_condEntropy_le, filter_bound_le, bypassY (def), jointKY_bypassY, bypass_condEntropy (Eq. 37), bypass_zero_error. lake build passed (18,321 jobs, no warnings); no sorry; standard axioms only; freeze.py captures all 77 statements cleanly. Status checked-pending-approval; not frozen.
+- 2026-12-18 (cloud session): Qeis approved the item-8 definitions and statements; frozen with freeze.py lock; status set to checked.

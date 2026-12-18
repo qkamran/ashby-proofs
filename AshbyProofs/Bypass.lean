@@ -21,7 +21,9 @@ Proposition 4, with a structure `σ` delivering `Y` and `K = a*(X)`:
 
 Zero regret is read as `Pr[E] = 0`, as for Theorem 6.
 
-Status: PROPOSED. Definitions and statements await Qeis's approval before they are frozen.
+Status: proved; definitions and statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `dropW` and `bypassY` are not locked
+by the script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

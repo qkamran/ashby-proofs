@@ -516,7 +516,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.entropy_equiv": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -525,7 +525,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_le_dropW": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -534,7 +534,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_dropW_sub_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -543,7 +543,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.filter_condEntropy_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -552,7 +552,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.filter_bound_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -561,7 +561,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.jointKY_bypassY": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -570,7 +570,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.bypass_condEntropy": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -582,7 +582,7 @@
   "companion": "Proposition 5"
  },
  "AshbyProofs.Info.bypass_zero_error": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
