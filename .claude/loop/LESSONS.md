@@ -41,3 +41,6 @@
 - Chains along ℕ: prove the one-step inequality, then `monotone_nat_of_le_succ` / `antitone_nat_of_succ_le`.
 - `H(U|V) − log₂|W| ≤ H(U|V,W)` needs no new inequality: relabel the joint law (`entropy_equiv`) so that `condEntropy_nonneg` gives `H(U,V) ≤ H(U,V,W)` and `condEntropy_le_logb_card` gives `H(V,W) − H(V) ≤ log₂|W|`.
 - A `[DecidableEq V]` needed only inside a proof: drop it from the statement and start the proof with `classical` (otherwise `linter.unusedDecidableInType`-style warnings).
+- A model that depends on `X` only through a class map `aold` is `compKernel (classKernel aold) ν`: every structure theorem then applies with `K_old` as the structure, with no new inequality.
+- `∃ f : B → A, …` needs `Nonempty A` when `B` may be nonempty and `X` empty: take `∑ pX = 1` to get `Nonempty X`, then `A` is inhabited by `anew`.
+- `set_option … in` must come before `omit … in`, not after.

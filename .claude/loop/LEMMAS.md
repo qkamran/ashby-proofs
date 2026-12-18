@@ -34,3 +34,4 @@
 | `Info.entropy_equiv` | Bypass.lean | entropy invariant under relabelling by an `Equiv` |
 | `Info.dropW`, `Info.condEntropy_le_dropW`, `Info.condEntropy_dropW_sub_le` | Bypass.lean | `H(U|V) − log₂|W| ≤ H(U|V,W) ≤ H(U|V)` |
 | `Info.bypassY`, `Info.jointKY_bypassY` | Bypass.lean | `Y`-kernel of a pair kernel `τ : X → Y × Z`; its `(K, Y)` law is `dropW` of the `(K, (Y, Z))` law |
+| `Info.classKernel`, `Info.compKernel_classKernel` | Hysteresis.lean | deterministic kernel of a class map; a model kernel `x ↦ ν (aold x)` is `compKernel (classKernel aold) ν` |

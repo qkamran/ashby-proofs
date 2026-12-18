@@ -12,3 +12,4 @@ import AshbyProofs.Fano
 import AshbyProofs.StructureBound
 import AshbyProofs.Hierarchy
 import AshbyProofs.Bypass
+import AshbyProofs.Hysteresis

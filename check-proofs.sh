@@ -75,6 +75,14 @@ open AshbyProofs
 #print axioms Info.jointKY_bypassY
 #print axioms Info.bypass_condEntropy
 #print axioms Info.bypass_zero_error
+#print axioms Info.classKernel
+#print axioms Info.compKernel_classKernel
+#print axioms Info.classKernel_nonneg
+#print axioms Info.classKernel_sum
+#print axioms Info.hysteresis_condEntropy_le
+#print axioms Info.hysteresis_bound
+#print axioms Info.hysteresis_zero_error
+#print axioms Info.hysteresis_correction
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

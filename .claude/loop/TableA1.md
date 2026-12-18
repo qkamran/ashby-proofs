@@ -20,3 +20,4 @@
 | structure_condEntropy_le, structure_mutualInfo_le, structure_bound, structure_zero_error, structure_zero_error_attained | Theorem 6, Eq. (33), Eq. (34) error bound, zero-regret iff H(K\|Y_S) = 0 | Theorem 7 | Checked |
 | hierarchy_mutualInfo_antitone, hierarchy_condEntropy_monotone, hierarchy_bound, hierarchy_bound_monotone, hierarchy_zero_error_below | Theorem 8, Eq. (36), error bound by level, zero-regret levels an initial segment | Theorem 9(i)–(iii) | Checked |
 | filter_condEntropy_le, filter_bound_le, bypass_condEntropy, bypass_zero_error | Proposition 4(i) filters, (ii) bypass, Eq. (37), bypass bits ≥ H(K\|Y) | Proposition 5 | Checked |
+| hysteresis_condEntropy_le, hysteresis_bound, hysteresis_zero_error, hysteresis_correction | Proposition 6(i) Eq. (40), (ii) zero regret only if K_new = f(K_old), (iii) correction bits ≥ H(K_new\|K_old) | Proposition 7 | Checked (statement pending approval) |
