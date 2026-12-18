@@ -67,3 +67,4 @@
 ## 2026-12-18 — backlog 13, Theorem 4 (capacity-limited regulation)
 - New Capacity.lean (defs infoK, capK, cap + 8 statements). lake build 18,331 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 25 rendered. Not frozen.
+- Approved by Qeis; 8 statements locked with freeze.py and set to checked.

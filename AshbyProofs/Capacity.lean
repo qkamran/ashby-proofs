@@ -22,7 +22,9 @@ class the suprema are maxima and are attained). `infoK pX astar κ = H(K) − H(
 * `capacity_converse`: part (iii), `Pr[E] ≥ (H(K) − C_K − 1)/log₂|K| ≥ (H(K) − C − 1)/log₂|K|`.
 * `capacity_closure`: part (iv), under sufficiency-closure `C_K = min{C, H(K)}`.
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `infoK`, `capK` and `cap` are not
+locked by the script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

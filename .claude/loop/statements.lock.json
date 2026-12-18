@@ -29,6 +29,31 @@
   "sha256": "5d7219c0163a540e6db6911a138887b9d053ef80bdbd36984cc7411687b39593",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (τ : X → Y × Z → ℝ) (ht0 : ∀ x yz, 0 ≤ τ x yz) (ht1 : ∀ x, ∑ yz, τ x yz = 1) (astar : X → A) (μ : Y × Z → M → ℝ) (hm0 : ∀ yz m, 0 ≤ μ yz m) (hm1 : ∀ yz, ∑ m, μ yz m = 1) (pol : M → A) (hE : errProb pX (compKernel τ μ) astar pol = 0) : condEntropy (jointKY pX astar (bypassY τ)) ≤ logb 2 (Fintype.card Z)"
  },
+ "AshbyProofs.Info.capK_le_min": {
+  "file": "Capacity.lean",
+  "sha256": "48dbe3c0056a10bef088edaa7357d4815fc2c8948fecc8a15820ecac95669b79",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (κ : ι → X → M → ℝ) (hk0 : ∀ i x m, 0 ≤ κ i x m) (hk1 : ∀ i x, ∑ m, κ i x m = 1) : capK pX astar κ ≤ min (cap pX κ) (entropy (lawK pX astar))"
+ },
+ "AshbyProofs.Info.capacity_closure": {
+  "file": "Capacity.lean",
+  "sha256": "5c027f43a535620ffb5c8652d770e12ae0b10c9bf01c987ec0c9bff357b83fe1",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (κ : ι → X → M → ℝ) (hk0 : ∀ i x m, 0 ≤ κ i x m) (hk1 : ∀ i x, ∑ m, κ i x m = 1) (hclosed : ∀ i, ∃ j, min (mutualInfo pX (κ i)) (entropy (lawK pX astar)) ≤ infoK pX astar (κ j)) : capK pX astar κ = min (cap pX κ) (entropy (lawK pX astar))"
+ },
+ "AshbyProofs.Info.capacity_converse": {
+  "file": "Capacity.lean",
+  "sha256": "58d442333286afd342a90744cbf544da9764da9e219bf631e20d88bd2b8c51d8",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (astar : X → A) (κ : ι → X → M → ℝ) (hk0 : ∀ i x m, 0 ≤ κ i x m) (hk1 : ∀ i x, ∑ m, κ i x m = 1) (i : ι) (pol : M → A) : (entropy (lawK pX astar) - cap pX κ - 1) / logb 2 (univ.image astar).card ≤ (entropy (lawK pX astar) - capK pX astar κ - 1) / logb 2 (univ.image astar).card ∧ (entropy (lawK pX astar) - capK pX astar κ - 1) / logb 2 (univ.image astar).card ≤ errProb pX (κ i) astar pol"
+ },
+ "AshbyProofs.Info.capacity_iff": {
+  "file": "Capacity.lean",
+  "sha256": "97f15056f3125a6782e68e13cae18076fb7a4b52e439fe0cf13334579343d9a1",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (astar : X → A) (L : A → X → ℝ) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (κ : ι → X → M → ℝ) (hk0 : ∀ i x m, 0 ≤ κ i x m) (hk1 : ∀ i x, ∑ m, κ i x m = 1) : (∃ i, ∃ pol : M → A, regret pX (κ i) L astar pol = 0) ↔ ∃ i, infoK pX astar (κ i) = entropy (lawK pX astar)"
+ },
+ "AshbyProofs.Info.capacity_necessity": {
+  "file": "Capacity.lean",
+  "sha256": "7f7ef9e8cac1184650d41deb57a7ba1740d335d55b15962e6c60db392e922987",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (astar : X → A) (L : A → X → ℝ) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (κ : ι → X → M → ℝ) (hk0 : ∀ i x m, 0 ≤ κ i x m) (hk1 : ∀ i x, ∑ m, κ i x m = 1) (i : ι) (pol : M → A) (hρ : regret pX (κ i) L astar pol = 0) : infoK pX astar (κ i) = entropy (lawK pX astar) ∧ capK pX astar κ = entropy (lawK pX astar) ∧ entropy (lawK pX astar) ≤ cap pX κ"
+ },
  "AshbyProofs.Info.card_image_piMap": {
   "file": "Recursion.lean",
   "sha256": "9842fd96286d6627e149e78b82842af593595302a9d0be072edadd6cb85575d5",
@@ -249,6 +274,16 @@
   "sha256": "aa4c5e287f36ad495b979759a3a19bde2ce0cd23b1ef20bb40336810b731d7e3",
   "text": "(pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (hp1 : ∑ x, pX x = 1) (aold : X → B) (ν : B → M → ℝ) (hn0 : ∀ b m, 0 ≤ ν b m) (hn1 : ∀ b, ∑ m, ν b m = 1) (anew : X → A) (pol : M → A) (hE : errProb pX (fun x => ν (aold x)) anew pol = 0) : ∃ f : B → A, ∀ x, anew x = f (aold x)"
  },
+ "AshbyProofs.Info.infoK_le_entropy": {
+  "file": "Capacity.lean",
+  "sha256": "b7c1f8de05ae5d20374dea91e0651ea3412e422c8a5f3f337711daa89469cbc5",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) : infoK pX astar κ ≤ entropy (lawK pX astar)"
+ },
+ "AshbyProofs.Info.infoK_le_mutualInfo": {
+  "file": "Capacity.lean",
+  "sha256": "c1f597815f732fc5f06a54a305019cd1d30d2462106a0116981b985eb57f6d52",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) : infoK pX astar κ ≤ mutualInfo pX κ"
+ },
  "AshbyProofs.Info.jointKY_bypassY": {
   "file": "Bypass.lean",
   "sha256": "dd3a167a1f869d72387ed0f9aea2a73318cbea7c383978e699b3d67025b965b6",
@@ -298,6 +333,11 @@
   "file": "Hierarchy.lean",
   "sha256": "21fbc696abf8bd21e806e053386763b96a3f749d4fb076a79abe950e91264522",
   "text": "(σ : X → Y → ℝ) (hs1 : ∀ x, ∑ y, σ x y = 1) (ρ : ℕ → Y → Y → ℝ) (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) : ∀ ℓ x, ∑ y, levelKernel σ ρ ℓ x y = 1"
+ },
+ "AshbyProofs.Info.margV_jointKY": {
+  "file": "Capacity.lean",
+  "sha256": "ac57615dc1736ac3a8f8f3b9822c0fbb02eaaeb72668687f41f7c4bcabc2c5fb",
+  "text": "(pX : X → ℝ) (astar : X → A) (κ : X → M → ℝ) : margV (jointKY pX astar κ) = lawM pX κ"
  },
  "AshbyProofs.Info.margV_jointUW": {
   "file": "DataProcessing.lean",
