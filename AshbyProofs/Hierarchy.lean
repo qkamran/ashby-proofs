@@ -23,7 +23,9 @@ a report of level `ℓ`, through `ρ ℓ y y' = Pr[Y_{ℓ+1} = y' | Y_ℓ = y]`,
 Levels are counted from 0 (the chapter's level 1). All levels share one finite signal type
 `Y`; level-specific alphabets embed in a common finite type, so this loses no generality.
 
-Status: PROPOSED. Definition and statements await Qeis's approval before they are frozen.
+Status: proved; definition and statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definition `levelKernel` is not locked by the
+script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

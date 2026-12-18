@@ -104,6 +104,31 @@
   "sha256": "d5d09c2268bf38fe7cc5b4a414d67f1f442c2e8813bb31e8987b1d83a6c0bd8f",
   "text": "{w q : ℝ} (hw : 0 < w) (hq : 0 < q) : w - q ≤ w * (log w - log q)"
  },
+ "AshbyProofs.Info.hierarchy_bound": {
+  "file": "Hierarchy.lean",
+  "sha256": "cbfd3eb39a18e7d366eb2b67f2ea9dc953ea1c70d9274be7b81350dc6821b3a7",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (hs1 : ∀ x, ∑ y, σ x y = 1) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) (astar : X → A) (ℓ : ℕ) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (pol : M → A) : (condEntropy (jointKY pX astar (levelKernel σ ρ ℓ)) - 1) / logb 2 (univ.image astar).card ≤ errProb pX (compKernel (levelKernel σ ρ ℓ) μ) astar pol"
+ },
+ "AshbyProofs.Info.hierarchy_bound_monotone": {
+  "file": "Hierarchy.lean",
+  "sha256": "eae1e62f884606c95fc20efdd2f1b2a62823463c58df6c8ec582e72a6a0bc3b4",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) (astar : X → A) : Monotone (fun ℓ => (condEntropy (jointKY pX astar (levelKernel σ ρ ℓ)) - 1) / logb 2 (univ.image astar).card)"
+ },
+ "AshbyProofs.Info.hierarchy_condEntropy_monotone": {
+  "file": "Hierarchy.lean",
+  "sha256": "358031c1600698173578ec0c895986bd9a1bf2fc06207327d63f7e0862c2d2b3",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) (astar : X → A) : Monotone (fun ℓ => condEntropy (jointKY pX astar (levelKernel σ ρ ℓ)))"
+ },
+ "AshbyProofs.Info.hierarchy_mutualInfo_antitone": {
+  "file": "Hierarchy.lean",
+  "sha256": "f16bff0045cde78918ef0fa584a59a8c041b1e86ad3b0f8ce296bc2f24259457",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) : Antitone (fun ℓ => mutualInfo pX (levelKernel σ ρ ℓ))"
+ },
+ "AshbyProofs.Info.hierarchy_zero_error_below": {
+  "file": "Hierarchy.lean",
+  "sha256": "23d9e41e2aedd315fe30afc4f1e8f3d849ccc2d744e630b742c73f145a324fe6",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) (astar : X → A) (ℓ : ℕ) (μ : Y → M → ℝ) (hm0 : ∀ y m, 0 ≤ μ y m) (hm1 : ∀ y, ∑ m, μ y m = 1) (pol : M → A) (hE : errProb pX (compKernel (levelKernel σ ρ ℓ) μ) astar pol = 0) {ℓ' : ℕ} (hle : ℓ' ≤ ℓ) : ∃ pol' : Y → A, errProb pX (levelKernel σ ρ ℓ') astar pol' = 0"
+ },
  "AshbyProofs.Info.jointKY_comp": {
   "file": "StructureBound.lean",
   "sha256": "afcd19d869b90b729a823a2b4e127cbbcf5d6de4b3d89b44be2122e653b08f90",
@@ -123,6 +148,16 @@
   "file": "Fano.lean",
   "sha256": "6a2988377cc405b09b130058759ae127c8289f5de785ebb0316ee9f0ca990640",
   "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (u : U) (v : V) : pUV (u, v) ≤ margV pUV v"
+ },
+ "AshbyProofs.Info.levelKernel_nonneg": {
+  "file": "Hierarchy.lean",
+  "sha256": "20881fb0bf6779c9ec5272cc309014bc4a807af14d2aea8279428956807ac886",
+  "text": "(σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ρ : ℕ → Y → Y → ℝ) (hr0 : ∀ ℓ y y', 0 ≤ ρ ℓ y y') : ∀ ℓ x y, 0 ≤ levelKernel σ ρ ℓ x y"
+ },
+ "AshbyProofs.Info.levelKernel_sum": {
+  "file": "Hierarchy.lean",
+  "sha256": "21fbc696abf8bd21e806e053386763b96a3f749d4fb076a79abe950e91264522",
+  "text": "(σ : X → Y → ℝ) (hs1 : ∀ x, ∑ y, σ x y = 1) (ρ : ℕ → Y → Y → ℝ) (hr1 : ∀ ℓ y, ∑ y', ρ ℓ y y' = 1) : ∀ ℓ x, ∑ y, levelKernel σ ρ ℓ x y = 1"
  },
  "AshbyProofs.Info.margV_jointUW": {
   "file": "DataProcessing.lean",

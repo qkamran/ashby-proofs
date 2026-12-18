@@ -450,7 +450,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.levelKernel_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -459,7 +459,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.levelKernel_sum": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -468,7 +468,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hierarchy_mutualInfo_antitone": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -477,7 +477,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hierarchy_condEntropy_monotone": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -489,7 +489,7 @@
   "companion": "Theorem 9(i)–(iii)"
  },
  "AshbyProofs.Info.hierarchy_bound": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -498,7 +498,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hierarchy_bound_monotone": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -507,7 +507,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.hierarchy_zero_error_below": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
