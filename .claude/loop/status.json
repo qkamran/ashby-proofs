@@ -235,5 +235,17 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.central_regulator_bound": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "central_regulator_bound",
+  "chapter": "Proposition 5(ii), Eq. (39), general form (H(K), log2|K|)",
+  "companion": "Proposition 6(v)"
  }
 }

@@ -7,3 +7,4 @@
 - 2026-12-18 (cloud session): Qeis approved the three Normative.lean statements; frozen with freeze.py lock; status set to checked.
 - 2026-12-18 (cloud session): backlog item 2 done. New file AshbyProofs/InfoBounds.lean: entropy_le_logb_card, mutualInfo_le_entropy_lawM, mutualInfo_le_logb_card (Jensen + negMulLog chain rule). lake build passed (18,307 jobs); no sorry; standard axioms only. Status checked-pending-approval; not frozen.
 - 2026-12-18 (cloud session): Qeis approved the three InfoBounds.lean statements; frozen with freeze.py lock; status set to checked.
+- 2026-12-18 (cloud session): backlog item 3 done. New file AshbyProofs/Central.lean: central_regulator_bound (Prop 5(ii) general form; hypothesis |M| ≤ 2^C). lake build passed (18,309 jobs); no sorry; standard axioms only. Status checked-pending-approval; not frozen.
