@@ -10,3 +10,4 @@ import AshbyProofs.CondEntropy
 import AshbyProofs.DataProcessing
 import AshbyProofs.Fano
 import AshbyProofs.StructureBound
+import AshbyProofs.Hierarchy

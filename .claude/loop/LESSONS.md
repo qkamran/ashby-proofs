@@ -36,3 +36,6 @@
 - The converse `requisite_info_converse` (with `I(X;M)`) is too weak once a structure sits in between: `H(K) − I(X;Y) ≤ H(K|Y)`. Prove Fano in the conditional form `H(K|M) ≤ 1 + Pe·log₂|K|` (Fano.lean) and combine with data processing.
 - A local `have h : ∀ {N : Type _} …` fixes one universe; for use at two types in different universes make it a top-level lemma.
 - `condEntropy` and `errProb` need `[Fintype A]`; an `omit [Fintype A] in` on a lemma that mentions them fails with "cannot omit referenced section variable".
+- freeze.py finds a statement by its `:= by` (or `:=` then newline). A declaration by pattern matching (`| 0 => …`) has neither, and the regex then runs on into the next declaration. Write every theorem or lemma as `:= by …` (use `induction … with` instead of equation compilation).
+- A `[Fintype A]` used only in the proof, not the statement, triggers `linter.unusedFintypeInType`; `set_option linter.unusedFintypeInType false in` before the theorem silences it.
+- Chains along ℕ: prove the one-step inequality, then `monotone_nat_of_le_succ` / `antitone_nat_of_succ_le`.

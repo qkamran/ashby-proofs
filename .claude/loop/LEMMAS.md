@@ -29,3 +29,5 @@
 | `Info.errProb_eq_jointKY` | StructureBound.lean | `Pr[E] = ∑ (a, m), p_KM(a, m)·1{pol m ≠ a}` |
 | `Info.mutualInfo_eq_sub_condEntropy` | StructureBound.lean | `I(X;M) = H(X) − H(X|M)` |
 | `Info.compKernel_nonneg`, `Info.compKernel_sum`, `Info.jointKY_nonneg` | StructureBound.lean | kernel and law facts |
+| `Info.levelKernel` | Hierarchy.lean | kernel `X → Y_ℓ` of a chain of report kernels; `levelKernel_nonneg`, `levelKernel_sum` |
+| `Info.hierarchy_condEntropy_monotone`, `Info.hierarchy_mutualInfo_antitone` | Hierarchy.lean | `H(K|Y_ℓ)` up, `I(X;Y_ℓ)` down along the chain |

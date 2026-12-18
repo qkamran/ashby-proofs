@@ -60,6 +60,13 @@ open AshbyProofs
 #print axioms Info.structure_bound
 #print axioms Info.structure_zero_error
 #print axioms Info.structure_zero_error_attained
+#print axioms Info.levelKernel_nonneg
+#print axioms Info.levelKernel_sum
+#print axioms Info.hierarchy_mutualInfo_antitone
+#print axioms Info.hierarchy_condEntropy_monotone
+#print axioms Info.hierarchy_bound
+#print axioms Info.hierarchy_bound_monotone
+#print axioms Info.hierarchy_zero_error_below
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="
