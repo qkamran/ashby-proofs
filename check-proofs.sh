@@ -42,6 +42,11 @@ open AshbyProofs
 #print axioms Info.mutualInfo_le_entropy_lawM
 #print axioms Info.mutualInfo_le_logb_card
 #print axioms Info.central_regulator_bound
+#print axioms Info.entropy_joint_eq
+#print axioms Info.condEntropy_row
+#print axioms Info.condEntropy_eq_sum
+#print axioms Info.condEntropy_nonneg
+#print axioms Info.condEntropy_le_logb_card
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

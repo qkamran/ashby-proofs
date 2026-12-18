@@ -14,3 +14,7 @@
 | `Info.entropy_le_logb_card` | InfoBounds.lean | `H(p) ≤ log₂ |α|` for any law on a finite type |
 | `Info.mutualInfo_le_entropy_lawM` | InfoBounds.lean | `I(X;M) ≤ H(M)` (needs only `pX ≥ 0`, `κ` a kernel) |
 | `Info.mutualInfo_le_logb_card` | InfoBounds.lean | `I(X;M) ≤ log₂ |M|` |
+| `Info.margV`, `Info.condEntropy` | CondEntropy.lean | marginal `p_V` and `H(U|V) = H(U,V) − H(V)` on `U × V → ℝ` |
+| `Info.condEntropy_eq_sum` | CondEntropy.lean | `H(U|V) = ∑ v, p_V(v)·H(U | V = v)` (needs only `pUV ≥ 0`) |
+| `Info.condEntropy_row` | CondEntropy.lean | per-`v`: `∑ u nml p(u,v) − nml p_V(v) = p_V(v)·∑ u nml (p(u,v)/p_V(v))` |
+| `Info.condEntropy_nonneg`, `Info.condEntropy_le_logb_card` | CondEntropy.lean | `0 ≤ H(U|V) ≤ log₂ |U|` |

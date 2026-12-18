@@ -29,3 +29,5 @@
 - Entropy bounds: Mathlib has `Real.negMulLog_mul` (chain rule termwise), `Real.negMulLog_nonneg`
   on `[0,1]`, and `Real.concaveOn_negMulLog`; Jensen is `ConcaveOn.le_map_sum`. With uniform
   weights `1/n` it gives `∑ negMulLog p ≤ log n` directly, so no Gibbs argument is needed.
+- `omit [Fintype V] in` must come before the docstring, not between docstring and `theorem`.
+- Conditional entropy by rows: split `p(u,v) = (p(u,v)/p_V(v))·p_V(v)` and use `Real.negMulLog_mul`; the `p_V(v) = 0` rows vanish by `Finset.sum_eq_zero_iff_of_nonneg`. `Fintype.sum_prod_type_right` sums a `U × V` function by `v` first.

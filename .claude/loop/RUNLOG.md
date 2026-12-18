@@ -9,3 +9,4 @@
 - 2026-12-18 (cloud session): Qeis approved the three InfoBounds.lean statements; frozen with freeze.py lock; status set to checked.
 - 2026-12-18 (cloud session): backlog item 3 done. New file AshbyProofs/Central.lean: central_regulator_bound (Prop 5(ii) general form; hypothesis |M| ≤ 2^C). lake build passed (18,309 jobs); no sorry; standard axioms only. Status checked-pending-approval; not frozen.
 - 2026-12-18 (cloud session): Qeis approved central_regulator_bound; frozen with freeze.py lock; status set to checked.
+- 2026-12-18 (cloud session): backlog item 4 done. New file AshbyProofs/CondEntropy.lean: margV, condEntropy (defs), entropy_joint_eq, condEntropy_row, condEntropy_eq_sum, condEntropy_nonneg, condEntropy_le_logb_card. lake build passed (18,311 jobs); no sorry; standard axioms only. Status checked-pending-approval; not frozen. Note: freeze.py locks theorems only, not the two definitions.
