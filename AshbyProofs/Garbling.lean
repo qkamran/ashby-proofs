@@ -27,7 +27,9 @@ Not formalised: the converse (Blackwell's theorem) and the strict-separation sta
 non-comparable structures. The results need no full-support or nonnegativity assumption on
 `pX` or `σ₁`.
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `expLoss`, `rLoss`, `bayesLoss`,
+`structRegret` and `garbleRule` are not locked by the script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

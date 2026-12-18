@@ -73,3 +73,4 @@
 ## 2026-12-18 — backlog 15, Theorem 7 easy direction (garbling)
 - New Garbling.lean (defs expLoss, rLoss, bayesLoss, structRegret, garbleRule + 7 statements). lake build 18,333 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 26 rendered. Not frozen.
+- Approved by Qeis; 7 statements locked with freeze.py and set to checked.
