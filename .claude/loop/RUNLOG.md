@@ -50,3 +50,7 @@
 - New MinimalModel.lean (def regret + 7 statements). lake build 18,327 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 23 rendered. Not frozen.
 - Approved by Qeis; 7 statements locked with freeze.py and set to checked.
+
+## 2026-12-18 — chapter update for Theorem 2 (stochastic form)
+- Chapter re-issued on Drive with Table A1 row 23 (Theorem 2 stochastic form, Checked); Remark 2 now states the full stochastic statement is checked; §1.5.1 says Theorem 2 is checked in deterministic and stochastic form; scope note says zero regret ⇔ Pr[E] = 0 is now itself checked.
+- New files: docx 1GDg_OJih50YgkgN6NH1YzbSPmDCfknxS, tracked 1a_B9cJR0YKod0aWKdab1-geKAxEZvM12, pdf 1z_yEl2t7buFF78UcsgiAs_eB3-fmPt7d. Previous copies renamed SUPERSEDED_…_before-Thm2s.
