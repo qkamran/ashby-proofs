@@ -40,3 +40,4 @@
 ## 2026-12-18 — backlog 10, Proposition 5 for n units
 - New Recursion.lean (11 statements + defs prodLaw, piMap). lake build 18,325 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 22 rendered. Not frozen.
+- Approved by Qeis; 11 statements locked with freeze.py and set to checked.

@@ -22,7 +22,9 @@ Chapter Proposition 5; companion Proposition 6. The environment has independent 
 Independence is the product form of the joint law. Part (iv) (each unit reading its own class
 decides without error) is `requisite_info_achievable` applied to the joint decision map.
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `prodLaw` and `piMap` are not
+locked by the script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

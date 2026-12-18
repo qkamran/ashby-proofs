@@ -9,6 +9,11 @@
   "sha256": "5d7219c0163a540e6db6911a138887b9d053ef80bdbd36984cc7411687b39593",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (τ : X → Y × Z → ℝ) (ht0 : ∀ x yz, 0 ≤ τ x yz) (ht1 : ∀ x, ∑ yz, τ x yz = 1) (astar : X → A) (μ : Y × Z → M → ℝ) (hm0 : ∀ yz m, 0 ≤ μ yz m) (hm1 : ∀ yz, ∑ m, μ yz m = 1) (pol : M → A) (hE : errProb pX (compKernel τ μ) astar pol = 0) : condEntropy (jointKY pX astar (bypassY τ)) ≤ logb 2 (Fintype.card Z)"
  },
+ "AshbyProofs.Info.card_image_piMap": {
+  "file": "Recursion.lean",
+  "sha256": "9842fd96286d6627e149e78b82842af593595302a9d0be072edadd6cb85575d5",
+  "text": "[∀ i, Fintype (X i)] [∀ i, DecidableEq (A i)] (astar : ∀ i, X i → A i) : (univ.image (piMap astar)).card = ∏ i, (univ.image (astar i)).card"
+ },
  "AshbyProofs.Info.central_regulator_bound": {
   "file": "Central.lean",
   "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
@@ -104,10 +109,20 @@
   "sha256": "8607193c0aa06af2c40c224f676bb77e4775517d891773ee0d9c475c67f5c1e6",
   "text": "(pUV : U × V → ℝ) : entropy pUV = entropy (margV pUV) + condEntropy pUV"
  },
+ "AshbyProofs.Info.entropy_lawK_piMap": {
+  "file": "Recursion.lean",
+  "sha256": "055c57284a318ad1755329de459aec407c1c695c4c8995c2fc755a6a87d4da9d",
+  "text": "[∀ i, Fintype (X i)] [∀ i, Fintype (A i)] [∀ i, DecidableEq (A i)] (p : ∀ i, X i → ℝ) (hp1 : ∀ i, ∑ y, p i y = 1) (astar : ∀ i, X i → A i) : entropy (lawK (prodLaw p) (piMap astar)) = ∑ i, entropy (lawK (p i) (astar i))"
+ },
  "AshbyProofs.Info.entropy_le_logb_card": {
   "file": "InfoBounds.lean",
   "sha256": "f161180b06b352cf5cdb7895957ab789a3cb6fa906db15046a239ca64346a070",
   "text": "{α : Type*} [Fintype α] (p : α → ℝ) (hp0 : ∀ a, 0 ≤ p a) (hp1 : ∑ a, p a = 1) : entropy p ≤ logb 2 (Fintype.card α)"
+ },
+ "AshbyProofs.Info.entropy_prodLaw": {
+  "file": "Recursion.lean",
+  "sha256": "22e142ca2f68f89af7aea25961c7b295c06e745aadf70961786dbe9f8ef53c80",
+  "text": "[∀ i, Fintype (X i)] (p : ∀ i, X i → ℝ) (hp1 : ∀ i, ∑ y, p i y = 1) : entropy (prodLaw p) = ∑ i, entropy (p i)"
  },
  "AshbyProofs.Info.errProb_eq_jointKY": {
   "file": "StructureBound.lean",
@@ -214,6 +229,16 @@
   "sha256": "9a1f9d634a99f42567132e45fad78d2e93cb847c1814b9b1e8302c1062a3c404",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (astar : X → A) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (ay : A × Y) : 0 ≤ jointKY pX astar σ ay"
  },
+ "AshbyProofs.Info.lawK_piMap": {
+  "file": "Recursion.lean",
+  "sha256": "18ec7e09042c90017a890d307ef0f6908dbcd2b28a22530efad52376af67a6ce",
+  "text": "[∀ i, Fintype (X i)] [∀ i, DecidableEq (A i)] (p : ∀ i, X i → ℝ) (astar : ∀ i, X i → A i) : lawK (prodLaw p) (piMap astar) = fun k => ∏ i, lawK (p i) (astar i) (k i)"
+ },
+ "AshbyProofs.Info.lawK_sum": {
+  "file": "Recursion.lean",
+  "sha256": "ca11dda4ccfc1ef9cb6408ea7b82c0944a6b77811585f03c6f1e3338aae69f0a",
+  "text": "{Y B : Type*} [Fintype Y] [Fintype B] [DecidableEq B] (q : Y → ℝ) (hq1 : ∑ y, q y = 1) (a : Y → B) : ∑ b, lawK q a b = 1"
+ },
  "AshbyProofs.Info.lawM_sum": {
   "file": "TheoremA.lean",
   "sha256": "9156ce0b7930855e384b7da3eaa93ffd65b826d792f6fec91677fb205d5e45a6",
@@ -279,6 +304,26 @@
   "sha256": "7dbe9dc04d4ded4721ab6cf69369e88edfa0a79d1037c05db440e82216292165",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (anorm : X → A) (pol : M → A) : (entropy (lawK pX anorm) - mutualInfo pX κ - 1) / logb 2 (univ.image anorm).card ≤ errProb pX κ anorm pol"
  },
+ "AshbyProofs.Info.piMap_eq_iff": {
+  "file": "Recursion.lean",
+  "sha256": "870ab99a40f725f4fe530a32af7b7e01b674137bda9ce6af90d10c8f978e5c57",
+  "text": "(astar : ∀ i, X i → A i) (x y : ∀ i, X i) : piMap astar x = piMap astar y ↔ ∀ i, astar i (x i) = astar i (y i)"
+ },
+ "AshbyProofs.Info.prodLaw_nonneg": {
+  "file": "Recursion.lean",
+  "sha256": "2a6968254c25428084c91aae5da0ebc37ed8183ead70bceef0aac2a0de43a848",
+  "text": "(p : ∀ i, X i → ℝ) (hp0 : ∀ i y, 0 ≤ p i y) (x : ∀ i, X i) : 0 ≤ prodLaw p x"
+ },
+ "AshbyProofs.Info.prodLaw_sum": {
+  "file": "Recursion.lean",
+  "sha256": "2b8dfb75b208396071f63dca861d6b27b11534ee8374fc3800766f9cd60c9ad2",
+  "text": "[∀ i, Fintype (X i)] (p : ∀ i, X i → ℝ) (hp1 : ∀ i, ∑ y, p i y = 1) : ∑ x, prodLaw p x = 1"
+ },
+ "AshbyProofs.Info.recursion_bound": {
+  "file": "Recursion.lean",
+  "sha256": "677c703ca8b127a06fdf9a58978a2377f5e344d1dbcc97f0a408200353e09ccc",
+  "text": "[∀ i, Fintype (X i)] [∀ i, Fintype (A i)] [∀ i, DecidableEq (A i)] {M : Type*} [Fintype M] (p : ∀ i, X i → ℝ) (hp0 : ∀ i y, 0 ≤ p i y) (hp1 : ∀ i, ∑ y, p i y = 1) (astar : ∀ i, X i → A i) (κ : (∀ i, X i) → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (pol : M → (∀ i, A i)) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (∑ i, entropy (lawK (p i) (astar i)) - C - 1) / ∑ i, logb 2 (univ.image (astar i)).card ≤ errProb (prodLaw p) κ (piMap astar) pol"
+ },
  "AshbyProofs.Info.requisite_info_achievable": {
   "file": "TheoremA.lean",
   "sha256": "03f790bbfbdec2fde4c4efc5d3a7df7742bd77c0665d335722730fe856a4b8ee",
@@ -324,10 +369,20 @@
   "sha256": "d9176b5c5407cc3e5ac0558c4b81c40f25287616cc6595273d7625ef0d665c4d",
   "text": "(pM : M → ℝ) (hpM : ∑ m, pM m = 1) (pol : M → A) : ∑ k, ∑ m, pM m * (if pol m = k then (1 : ℝ) else 0) = 1"
  },
+ "AshbyProofs.Info.sum_prodLaw_mul_apply": {
+  "file": "Recursion.lean",
+  "sha256": "6cb0eabf1b2af8458f79a4c838b9f30ad12d76137dc6bedef453150332049eb2",
+  "text": "[∀ i, Fintype (X i)] (p : ∀ i, X i → ℝ) (hp1 : ∀ i, ∑ y, p i y = 1) (i : ι) (g : X i → ℝ) : ∑ x : (∀ j, X j), prodLaw p x * g (x i) = ∑ y, p i y * g y"
+ },
  "AshbyProofs.Info.sum_ratio_le_card": {
   "file": "TheoremA.lean",
   "sha256": "3c53716d3af7bff6e859182bd50fdd6744c03200ea81f368a1a7421793c83a95",
   "text": "(pX : X → ℝ) (astar : X → A) : ∑ k, lawK pX astar k / lawK pX astar k ≤ ((univ.image astar).card : ℝ)"
+ },
+ "AshbyProofs.Info.sum_unique_min": {
+  "file": "Recursion.lean",
+  "sha256": "ca4963ed3ecb086c84bedb2e449bb761d3bef477eb299305e45f2c92846eea7f",
+  "text": "{B : ι → Type*} (L : ∀ i, B i → ℝ) (a : ∀ i, B i) (hmin : ∀ i b, L i (a i) ≤ L i b) (huniq : ∀ i b, L i b = L i (a i) → b = a i) : (∀ b : ∀ i, B i, ∑ i, L i (a i) ≤ ∑ i, L i (b i)) ∧ (∀ b : ∀ i, B i, ∑ i, L i (b i) = ∑ i, L i (a i) → b = a)"
  },
  "AshbyProofs.Structure.entBits_prod": {
   "file": "Structure.lean",
