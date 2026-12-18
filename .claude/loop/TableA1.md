@@ -15,3 +15,4 @@
 | ex2_unrestricted, ex2_restricted_optimal, ex2_two_classes | Example 2 | Example 2 | Checked |
 | zero_levels_initial_segment | Theorem 8, step to the initial segment | Theorem 9(iii) | Checked |
 | separable_unique_min, joint_class_iff, entBits_prod | Proposition 5, two units | Proposition 6(i)–(iii) | Checked |
+| norm_converse, norm_compliance_requires, norm_compliance_attained | Proposition 2(i), Eq. (30), exact case and attainment | Proposition 3(i) | Checked (statement pending approval) |

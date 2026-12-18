@@ -35,6 +35,9 @@ open AshbyProofs
 #print axioms Structure.separable_unique_min
 #print axioms Structure.joint_class_iff
 #print axioms Structure.entBits_prod
+#print axioms Info.norm_converse
+#print axioms Info.norm_compliance_requires
+#print axioms Info.norm_compliance_attained
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

@@ -178,5 +178,35 @@
    "propext"
   ],
   "date": "2026-12-02"
+ },
+ "AshbyProofs.Info.norm_converse": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "norm_converse, norm_compliance_requires, norm_compliance_attained",
+  "chapter": "Proposition 2(i), Eq. (30), exact case and attainment",
+  "companion": "Proposition 3(i)"
+ },
+ "AshbyProofs.Info.norm_compliance_requires": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.norm_compliance_attained": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

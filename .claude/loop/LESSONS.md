@@ -23,3 +23,6 @@
 - Prove in a `.dev` scratch file importing the library, then move the proof into place.
 - The shell on the Mac has no `lake`; use the lean-lsp tools (`lean_diagnostic_messages`, `lean_build`,
   `lean_run_code` with `#print axioms`) for all checks.
+- A result whose proof is "the same argument with a different map" becomes a one-line term-mode
+  corollary when the original Lean theorem already takes the map as an arbitrary argument
+  (`norm_converse := requisite_info_converse … anorm pol`). Check this before restating.
