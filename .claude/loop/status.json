@@ -1041,7 +1041,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_le_regret": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1050,7 +1050,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_nonneg": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1059,7 +1059,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_antitone": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1068,7 +1068,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_eq_zero": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1077,7 +1077,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_zero_le": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1086,7 +1086,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_converse": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1095,7 +1095,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.mutualInfo_mix": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1104,7 +1104,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.regret_mix": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1113,7 +1113,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.rhoStar_convex": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1125,7 +1125,7 @@
   "companion": "Definition 5, Theorem 2(i), (ii) (upper half at R = 0), (iii) readable and Φ forms, (iv), (v)"
  },
  "AshbyProofs.Info.rhoStar_chord": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1134,7 +1134,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.regret_ge_phiGap": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1143,7 +1143,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.phiGap_mono": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1152,7 +1152,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.gap_mul_le_phiGap": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1161,7 +1161,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.regret_ge_phiGap_converse": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1173,7 +1173,7 @@
   "companion": "Definition 4, Proposition 1 (bound, monotonicity of Φ, Φ(p) ≥ Δ_min p)"
  },
  "AshbyProofs.Info.rhoStar_ge_phiGap": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1182,7 +1182,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.structure_regret_ge_rhoStar": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -1194,7 +1194,7 @@
   "companion": "Theorem 7, Proposition 4(iii)"
  },
  "AshbyProofs.Info.normRegret_ge_rhoStar": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",

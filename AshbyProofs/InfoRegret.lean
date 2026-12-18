@@ -22,7 +22,9 @@ Not formalised here: the lower half of Theorem 2(ii) at R = 0 (it needs I(X;M) =
 the sharp converse through φ̄⁻¹ in Theorem 2(iii), and the cheapest-first formula and convexity
 of Φ in Proposition 1 (only the bound, monotonicity and Φ(p) ≥ Δ_min·p are checked).
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definitions `regretSet`, `rhoStar`, `mixKernel`,
+`phiSet` and `phiGap` are not locked by the script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info
