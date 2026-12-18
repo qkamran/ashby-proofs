@@ -21,7 +21,9 @@ laws of `U` given `V = v`, with weights `Pr[V = v | W = w]`; entropy is concave 
 `negMulLog`), so the mixture has at least the average entropy. Averaging over `w` gives the
 result. No normalisation `∑ pUV = 1` is needed.
 
-Status: PROPOSED. Definition and statements await Qeis's approval before they are frozen.
+Status: proved; definition and statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definition `jointUW` is not locked by the script
+and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

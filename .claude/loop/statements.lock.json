@@ -4,6 +4,11 @@
   "sha256": "095c2bb1c3e9aa913dcf7bafe8505f71ecfc028a42b1c1ae26f309a20a256b13",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (pol : M → A) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (entropy (lawK pX astar) - C - 1) / logb 2 (univ.image astar).card ≤ errProb pX κ astar pol"
  },
+ "AshbyProofs.Info.condEntropy_data_processing": {
+  "file": "DataProcessing.lean",
+  "sha256": "4a965fd869e4c26e8f53dd87b515ec28cbeeda6ac5d81743deb7ed5819c77b61",
+  "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) (κ : V → W → ℝ) (hk0 : ∀ v w, 0 ≤ κ v w) (hk1 : ∀ v, ∑ w, κ v w = 1) : condEntropy pUV ≤ condEntropy (jointUW pUV κ)"
+ },
  "AshbyProofs.Info.condEntropy_eq_sum": {
   "file": "CondEntropy.lean",
   "sha256": "affd613e573a2f7b055803d2a47ade2eff0523bc12ecc53191897d64426019c4",
@@ -73,6 +78,11 @@
   "file": "TheoremA.lean",
   "sha256": "9156ce0b7930855e384b7da3eaa93ffd65b826d792f6fec91677fb205d5e45a6",
   "text": "(pX : X → ℝ) (hp1 : ∑ x, pX x = 1) (κ : X → M → ℝ) (hk1 : ∀ x, ∑ m, κ x m = 1) : ∑ m, lawM pX κ m = 1"
+ },
+ "AshbyProofs.Info.margV_jointUW": {
+  "file": "DataProcessing.lean",
+  "sha256": "4aea5d56db7021c948781ef358cce236352f8bfa6bd0e2a1e614c21544ae1601",
+  "text": "(pUV : U × V → ℝ) (κ : V → W → ℝ) (w : W) : margV (jointUW pUV κ) w = ∑ v, margV pUV v * κ v w"
  },
  "AshbyProofs.Info.mutualInfo_le_entropy_lawM": {
   "file": "InfoBounds.lean",
