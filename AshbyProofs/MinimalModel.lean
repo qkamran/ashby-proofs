@@ -21,7 +21,9 @@ is a sufficient statistic for `K` when `h(M) = K` almost surely for some `h : M 
 * `minimal_model_kernel_attained`: `M = K` read directly has `ρ = 0` and `|M| = |K|`.
 * `condEntropy_eq_zero_iff_sufficient`: `M` is sufficient for `K` iff `H(K|M) = 0`.
 
-Status: checked-pending-approval (statements proposed, not yet frozen).
+Status: proved; statements approved by Qeis and frozen on 18 December 2026.
+(freeze.py locks the theorem statements; the definition `regret` is not locked by the
+script and must not be changed.)
 -/
 
 namespace AshbyProofs.Info

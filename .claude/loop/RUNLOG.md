@@ -49,3 +49,4 @@
 ## 2026-12-18 — backlog 11, Theorem 2 stochastic form
 - New MinimalModel.lean (def regret + 7 statements). lake build 18,327 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 23 rendered. Not frozen.
+- Approved by Qeis; 7 statements locked with freeze.py and set to checked.

@@ -759,7 +759,7 @@
   "companion": "Proposition 6(i)–(iii), (v)"
  },
  "AshbyProofs.Info.errProb_eq_zero_iff": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -768,7 +768,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.regret_eq_zero_iff_errProb": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -777,7 +777,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.minimal_model_kernel": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -789,7 +789,7 @@
   "companion": "Theorem 3"
  },
  "AshbyProofs.Info.sufficient_card": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -798,7 +798,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.minimal_model_kernel_card": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -807,7 +807,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.minimal_model_kernel_attained": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -816,7 +816,7 @@
   "date": "2026-12-18"
  },
  "AshbyProofs.Info.condEntropy_eq_zero_iff_sufficient": {
-  "status": "checked-pending-approval",
+  "status": "checked",
   "axioms": [
    "Classical.choice",
    "Quot.sound",

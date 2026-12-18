@@ -59,6 +59,11 @@
   "sha256": "affd613e573a2f7b055803d2a47ade2eff0523bc12ecc53191897d64426019c4",
   "text": "(pUV : U × V → ℝ) (h0 : ∀ uv, 0 ≤ pUV uv) : condEntropy pUV = ∑ v, margV pUV v * entropy (fun u => pUV (u, v) / margV pUV v)"
  },
+ "AshbyProofs.Info.condEntropy_eq_zero_iff_sufficient": {
+  "file": "MinimalModel.lean",
+  "sha256": "ec06e1e985e36e05a35c8ec6b2a316508729df597b7bfb427a4c3eb2bb9e47a6",
+  "text": "[Nonempty A] (pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (astar : X → A) : condEntropy (jointKY pX astar κ) = 0 ↔ ∃ h : M → A, ∀ x m, 0 < pX x * κ x m → h m = astar x"
+ },
  "AshbyProofs.Info.condEntropy_eq_zero_of_det": {
   "file": "Fano.lean",
   "sha256": "00d66f1dc5963e0d9005260c72cf51e81f3b14c879250daca859c8d541999c7c",
@@ -128,6 +133,11 @@
   "file": "StructureBound.lean",
   "sha256": "8f263ae3c850269eda30002dcaac42fd75870a005e7991f3b6f0487f5296fb7f",
   "text": "(pX : X → ℝ) (κ : X → M → ℝ) (astar : X → A) (pol : M → A) : errProb pX κ astar pol = ∑ am : A × M, jointKY pX astar κ am * (if pol am.2 = am.1 then 0 else 1)"
+ },
+ "AshbyProofs.Info.errProb_eq_zero_iff": {
+  "file": "MinimalModel.lean",
+  "sha256": "991cdffbc1c351b9bee2d53cd5f3c6e70a154fc84c5b24169672f4c7895d088c",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (astar : X → A) (pol : M → A) : errProb pX κ astar pol = 0 ↔ ∀ x m, 0 < pX x * κ x m → pol m = astar x"
  },
  "AshbyProofs.Info.errProb_nonneg": {
   "file": "TheoremA.lean",
@@ -264,6 +274,21 @@
   "sha256": "4aea5d56db7021c948781ef358cce236352f8bfa6bd0e2a1e614c21544ae1601",
   "text": "(pUV : U × V → ℝ) (κ : V → W → ℝ) (w : W) : margV (jointUW pUV κ) w = ∑ v, margV pUV v * κ v w"
  },
+ "AshbyProofs.Info.minimal_model_kernel": {
+  "file": "MinimalModel.lean",
+  "sha256": "28afe0b56a0025e64000d2d2c63bbe70ef4ac498e93eed9d3d0419965795d8c8",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) : (∃ pol : M → A, regret pX κ L astar pol = 0) ↔ ∃ h : M → A, ∀ x m, 0 < pX x * κ x m → h m = astar x"
+ },
+ "AshbyProofs.Info.minimal_model_kernel_attained": {
+  "file": "MinimalModel.lean",
+  "sha256": "1e8151e43a5b488334731e54f58c80fa1f3d49b0d9129d0657efb64db1de7df1",
+  "text": "(pX : X → ℝ) (L : A → X → ℝ) (astar : X → A) : ∃ κ : X → {a // a ∈ univ.image astar} → ℝ, (∀ x m, 0 ≤ κ x m) ∧ (∀ x, ∑ m, κ x m = 1) ∧ regret pX κ L astar Subtype.val = 0 ∧ Fintype.card {a // a ∈ univ.image astar} = (univ.image astar).card"
+ },
+ "AshbyProofs.Info.minimal_model_kernel_card": {
+  "file": "MinimalModel.lean",
+  "sha256": "9f3c2fc7c3f203eab6fed6cc57a6a9a95ed0201e7a822b7a89a308288716b1f0",
+  "text": "(pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (pol : M → A) (hρ : regret pX κ L astar pol = 0) : (univ.image astar).card ≤ Fintype.card M"
+ },
  "AshbyProofs.Info.mutualInfo_eq_sub_condEntropy": {
   "file": "StructureBound.lean",
   "sha256": "9dba03a4a6023b32ad7b122d36d782af07124f0711b276af40337c3dfad4656b",
@@ -324,6 +349,11 @@
   "sha256": "677c703ca8b127a06fdf9a58978a2377f5e344d1dbcc97f0a408200353e09ccc",
   "text": "[∀ i, Fintype (X i)] [∀ i, Fintype (A i)] [∀ i, DecidableEq (A i)] {M : Type*} [Fintype M] (p : ∀ i, X i → ℝ) (hp0 : ∀ i y, 0 ≤ p i y) (hp1 : ∀ i, ∑ y, p i y = 1) (astar : ∀ i, X i → A i) (κ : (∀ i, X i) → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (pol : M → (∀ i, A i)) (C : ℝ) (hC : (Fintype.card M : ℝ) ≤ (2 : ℝ) ^ C) : (∑ i, entropy (lawK (p i) (astar i)) - C - 1) / ∑ i, logb 2 (univ.image (astar i)).card ≤ errProb (prodLaw p) κ (piMap astar) pol"
  },
+ "AshbyProofs.Info.regret_eq_zero_iff_errProb": {
+  "file": "MinimalModel.lean",
+  "sha256": "654b059676609fce777295571b861ba49ec9cf8fa3f7b85b08c541d08cc3a366",
+  "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (L : A → X → ℝ) (astar : X → A) (hmin : ∀ x a, a ≠ astar x → L (astar x) x < L a x) (pol : M → A) : regret pX κ L astar pol = 0 ↔ errProb pX κ astar pol = 0"
+ },
  "AshbyProofs.Info.requisite_info_achievable": {
   "file": "TheoremA.lean",
   "sha256": "03f790bbfbdec2fde4c4efc5d3a7df7742bd77c0665d335722730fe856a4b8ee",
@@ -363,6 +393,11 @@
   "file": "StructureBound.lean",
   "sha256": "3f7c99cb49b5ae567e4906201133ade58d47be3a57880a4994503d9d189b278a",
   "text": "(pX : X → ℝ) (hp0 : ∀ x, 0 ≤ pX x) (hp1 : ∑ x, pX x = 1) (σ : X → Y → ℝ) (hs0 : ∀ x y, 0 ≤ σ x y) (astar : X → A) (hH : condEntropy (jointKY pX astar σ) = 0) : ∃ pol : Y → A, errProb pX σ astar pol = 0"
+ },
+ "AshbyProofs.Info.sufficient_card": {
+  "file": "MinimalModel.lean",
+  "sha256": "aafafccb6c550c928785d3d8eb7f0474df7cd673f3f8d5cf0f90835be65fbf8a",
+  "text": "[DecidableEq A] (pX : X → ℝ) (hpos : ∀ x, 0 < pX x) (κ : X → M → ℝ) (hk0 : ∀ x m, 0 ≤ κ x m) (hk1 : ∀ x, ∑ m, κ x m = 1) (astar : X → A) (h : M → A) (hh : ∀ x m, 0 < pX x * κ x m → h m = astar x) : (univ.image astar).card ≤ Fintype.card M"
  },
  "AshbyProofs.Info.sum_policy_mass": {
   "file": "TheoremA.lean",
