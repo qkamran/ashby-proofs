@@ -13,3 +13,4 @@ import AshbyProofs.StructureBound
 import AshbyProofs.Hierarchy
 import AshbyProofs.Bypass
 import AshbyProofs.Hysteresis
+import AshbyProofs.Recursion

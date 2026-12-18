@@ -44,3 +44,6 @@
 - A model that depends on `X` only through a class map `aold` is `compKernel (classKernel aold) ν`: every structure theorem then applies with `K_old` as the structure, with no new inequality.
 - `∃ f : B → A, …` needs `Nonempty A` when `B` may be nonempty and `X` empty: take `∑ pX = 1` to get `Nonempty X`, then `A` is inhabited by `anew`.
 - `set_option … in` must come before `omit … in`, not after.
+- Entropy of a product law needs no induction: `negMulLog (∏ pᵢ) = ∑ᵢ (∏ pⱼ)·(−log pᵢ)` (case on `∏ = 0`, else `Real.log_prod`), then `Fintype.prod_sum` with `Function.update` at `i` factorises the sum. Nonnegativity is not needed.
+- `Fintype (∀ i, X i)` needs `[DecidableEq ι]` in the statement; a `classical` in the proof gives a different instance and `rw [← Fintype.prod_sum]` then fails to match.
+- `if_pos`/`if_neg` are deprecated in this Mathlib; use `simp only [h, ite_true]` / `simp [hi]`. `push_neg` → `push Not`.

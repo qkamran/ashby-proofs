@@ -83,6 +83,19 @@ open AshbyProofs
 #print axioms Info.hysteresis_bound
 #print axioms Info.hysteresis_zero_error
 #print axioms Info.hysteresis_correction
+#print axioms Info.prodLaw
+#print axioms Info.piMap
+#print axioms Info.sum_unique_min
+#print axioms Info.piMap_eq_iff
+#print axioms Info.card_image_piMap
+#print axioms Info.sum_prodLaw_mul_apply
+#print axioms Info.prodLaw_nonneg
+#print axioms Info.prodLaw_sum
+#print axioms Info.entropy_prodLaw
+#print axioms Info.lawK_piMap
+#print axioms Info.lawK_sum
+#print axioms Info.entropy_lawK_piMap
+#print axioms Info.recursion_bound
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="
