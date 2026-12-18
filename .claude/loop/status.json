@@ -973,5 +973,71 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.expLoss_eq_sum": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.bayesLoss_eq_sum_min": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.bayesLoss_le_rLoss": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.garble_expLoss": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.garble_strategy": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.garbling_dominates": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "bayesLoss_le_rLoss, garble_expLoss, garble_strategy, garbling_dominates, garbling_regret",
+  "chapter": "Theorem 7, easy direction: a garbling (35) is never better, for every finite action set and loss",
+  "companion": "Theorem 8 (easy direction)"
+ },
+ "AshbyProofs.Info.garbling_regret": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

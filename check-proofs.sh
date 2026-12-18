@@ -124,6 +124,13 @@ open AshbyProofs
 #print axioms Info.capacity_iff
 #print axioms Info.capacity_converse
 #print axioms Info.capacity_closure
+#print axioms Info.expLoss_eq_sum
+#print axioms Info.bayesLoss_eq_sum_min
+#print axioms Info.bayesLoss_le_rLoss
+#print axioms Info.garble_expLoss
+#print axioms Info.garble_strategy
+#print axioms Info.garbling_dominates
+#print axioms Info.garbling_regret
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

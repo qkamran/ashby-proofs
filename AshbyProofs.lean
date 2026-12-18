@@ -17,3 +17,4 @@ import AshbyProofs.Recursion
 import AshbyProofs.MinimalModel
 import AshbyProofs.Attenuation
 import AshbyProofs.Capacity
+import AshbyProofs.Garbling

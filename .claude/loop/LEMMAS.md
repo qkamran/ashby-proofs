@@ -43,3 +43,5 @@
 | `Info.normRegret`, `Info.regret_ge_gap_mul_errProb` | Attenuation.lean | regret of a deterministic norm; `ρ ≥ Δ_min · Pr[E]` |
 | `Info.infoK`, `Info.infoK_le_entropy`, `Info.infoK_le_mutualInfo`, `Info.margV_jointKY` | Capacity.lean | `I(K;M) = H(K) − H(K\|M)`; `I(K;M) ≤ H(K)`; Lemma 1 `I(K;M) ≤ I(X;M)`; the `M`-marginal of `(K,M)` is `lawM` |
 | `Info.capK`, `Info.cap` | Capacity.lean | `maxᵢ I(K;Mᵢ)`, `maxᵢ I(X;Mᵢ)` over a finite class (`Finset.sup'`) |
+| `Info.expLoss`, `Info.rLoss`, `Info.bayesLoss`, `Info.bayesLoss_eq_sum_min`, `Info.bayesLoss_le_rLoss` | Garbling.lean | expected loss of a deterministic / randomised rule under a structure; the best rule is signal-by-signal minimisation; randomising does not help |
+| `Info.garbleRule`, `Info.garble_expLoss` | Garbling.lean | a rule on `Z` run on `Y` through `γ` is a randomised rule with the same expected loss |
