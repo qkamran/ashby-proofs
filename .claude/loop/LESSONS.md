@@ -52,3 +52,6 @@
 - `H(g(U)) ≤ H(U)` needs no conditional entropy: `negMulLog (∑ q) ≤ ∑ negMulLog q` termwise from `log qᵢ ≤ log ∑ q`, then `Finset.sum_fiberwise`.
 - Bounds that the paper routes through ρ* can often be proved with `ρ ≥ Δ_min · Pr[E]` and the Fano converse at the compliant regulator, leaving only the ρ* step for item 14.
 - Reindexing a double filter sum with `Finset.sum_comm'`: close the membership side goal with `constructor <;> rintro ⟨h1, h2⟩ <;> subst_vars <;> simp_all`.
+- `I(K;M) ≤ I(X;M)` for `K = a*(X)`: write both as `H(M) − H(M|·)`, get `H(M|X) ≤ H(M|K)` from `condEntropy_data_processing` with `classKernel astar`, and swap pair orders with `entropy_equiv (Equiv.prodComm _ _)` (its first argument is the swap *from* the shape on the left).
+- Fano for a plain kernel `κ` without restating it: `structure_bound` with the identity strategy `δ y m = [y = m]` and `compKernel κ δ = κ` by `simp`.
+- Finite classes: `Finset.sup'` with `univ_nonempty`, `Finset.le_sup'`, `Finset.exists_mem_eq_sup'`.

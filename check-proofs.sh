@@ -113,6 +113,17 @@ open AshbyProofs
 #print axioms Info.attenuation_regret_bound
 #print axioms Info.attenuation_regret_eq_zero_iff
 #print axioms Info.attenuation_eq_iff_partition
+#print axioms Info.infoK
+#print axioms Info.infoK_le_entropy
+#print axioms Info.margV_jointKY
+#print axioms Info.infoK_le_mutualInfo
+#print axioms Info.capK
+#print axioms Info.cap
+#print axioms Info.capK_le_min
+#print axioms Info.capacity_necessity
+#print axioms Info.capacity_iff
+#print axioms Info.capacity_converse
+#print axioms Info.capacity_closure
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

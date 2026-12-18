@@ -898,5 +898,80 @@
    "propext"
   ],
   "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.infoK_le_entropy": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.margV_jointKY": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.infoK_le_mutualInfo": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.capK_le_min": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.capacity_necessity": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.capacity_iff": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "infoK_le_mutualInfo, capK_le_min, capacity_necessity, capacity_iff, capacity_converse, capacity_closure",
+  "chapter": "Theorem 4(i)–(iv) for a finite admissible class, Eq. (25), I(K;M) ≤ I(X;M)",
+  "companion": "Theorem 5, Lemma 1"
+ },
+ "AshbyProofs.Info.capacity_converse": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.capacity_closure": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

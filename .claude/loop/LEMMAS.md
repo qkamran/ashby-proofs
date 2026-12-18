@@ -41,3 +41,5 @@
 | `Info.condEntropy_eq_zero_iff_sufficient`, `Info.sufficient_card` | MinimalModel.lean | `H(K|M) = 0` ⇔ `h(M) = K` a.s.; a sufficient model has `|M| ≥ |K|` under full support |
 | `Info.negMulLog_sum_le`, `Info.lawK_comp`, `Info.entropy_lawK_comp_le` | Attenuation.lean | η subadditive on nonnegatives; `H(g(f X)) ≤ H(f X)` |
 | `Info.normRegret`, `Info.regret_ge_gap_mul_errProb` | Attenuation.lean | regret of a deterministic norm; `ρ ≥ Δ_min · Pr[E]` |
+| `Info.infoK`, `Info.infoK_le_entropy`, `Info.infoK_le_mutualInfo`, `Info.margV_jointKY` | Capacity.lean | `I(K;M) = H(K) − H(K\|M)`; `I(K;M) ≤ H(K)`; Lemma 1 `I(K;M) ≤ I(X;M)`; the `M`-marginal of `(K,M)` is `lawM` |
+| `Info.capK`, `Info.cap` | Capacity.lean | `maxᵢ I(K;Mᵢ)`, `maxᵢ I(X;Mᵢ)` over a finite class (`Finset.sup'`) |

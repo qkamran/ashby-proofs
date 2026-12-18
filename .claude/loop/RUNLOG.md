@@ -63,3 +63,7 @@
 ## 2026-12-18 — chapter update for Proposition 3
 - Chapter re-issued on Drive with Table A1 row 24 (Proposition 3, Checked); "Fifteen of the results"; Remark 6 and §1.5.1 list Proposition 3 apart from its ρ* bound as checked; "Not yet formalised" now names only the ρ* bound of Proposition 3; scope note on how (32) and the uniqueness assumption are stated.
 - New files: docx 1zZ4CA3BFSzaI3JE-02e5iC09v75r9c5h, tracked 1F2DgAOXi7JEMqXYsFwXBpoHaPC27aFek, pdf 1pqcYwHRwFfLsqkia7kNMoXaRkSGtP3Yw. Previous copies renamed SUPERSEDED_…_before-Prop3.
+
+## 2026-12-18 — backlog 13, Theorem 4 (capacity-limited regulation)
+- New Capacity.lean (defs infoK, capK, cap + 8 statements). lake build 18,331 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
+- Status checked-pending-approval; Table A1 row 25 rendered. Not frozen.
