@@ -14,3 +14,4 @@ import AshbyProofs.Hierarchy
 import AshbyProofs.Bypass
 import AshbyProofs.Hysteresis
 import AshbyProofs.Recursion
+import AshbyProofs.MinimalModel

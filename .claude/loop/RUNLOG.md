@@ -45,3 +45,7 @@
 ## 2026-12-18 — chapter update for Proposition 5 (n units)
 - Chapter re-issued on Drive with Table A1 row 22 (Proposition 5 for n units, Checked); Proposition 5 now listed as checked in full; "the sum form (39)" removed from "Not yet formalised" and "the information part of Proposition 2(ii)" listed there instead; scope note on the n-unit model.
 - New files: docx 1sRbSi5cBaiAMvOw_ssVDn8peEaWn1psl, tracked 1Z3FXizLHo6lnHbm7Bw06oOYET--8wdAK, pdf 1asEQhp0nvM1vkiCwIl0SgkCAqUnPcNwT. Previous copies renamed SUPERSEDED_…_before-Prop5n.
+
+## 2026-12-18 — backlog 11, Theorem 2 stochastic form
+- New MinimalModel.lean (def regret + 7 statements). lake build 18,327 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
+- Status checked-pending-approval; Table A1 row 23 rendered. Not frozen.

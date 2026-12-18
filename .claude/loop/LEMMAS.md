@@ -37,3 +37,5 @@
 | `Info.classKernel`, `Info.compKernel_classKernel` | Hysteresis.lean | deterministic kernel of a class map; a model kernel `x ↦ ν (aold x)` is `compKernel (classKernel aold) ν` |
 | `Info.prodLaw`, `Info.piMap`, `Info.prodLaw_sum`, `Info.sum_prodLaw_mul_apply` | Recursion.lean | product law of independent parts; `∑ₓ P(x)·g(xᵢ) = ∑ pᵢ·g` |
 | `Info.entropy_prodLaw`, `Info.lawK_piMap`, `Info.lawK_sum` | Recursion.lean | `H(∏ pᵢ) = ∑ H(pᵢ)`; class law of a joint map is the product of unit class laws; a class law sums to 1 |
+| `Info.regret`, `Info.regret_eq_zero_iff_errProb`, `Info.errProb_eq_zero_iff` | MinimalModel.lean | regret from a loss; under unique minimisers ρ = 0 ⇔ Pr[E] = 0 ⇔ pol(M) = a*(X) a.s. |
+| `Info.condEntropy_eq_zero_iff_sufficient`, `Info.sufficient_card` | MinimalModel.lean | `H(K|M) = 0` ⇔ `h(M) = K` a.s.; a sufficient model has `|M| ≥ |K|` under full support |

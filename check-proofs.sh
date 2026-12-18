@@ -96,6 +96,14 @@ open AshbyProofs
 #print axioms Info.lawK_sum
 #print axioms Info.entropy_lawK_piMap
 #print axioms Info.recursion_bound
+#print axioms Info.regret
+#print axioms Info.errProb_eq_zero_iff
+#print axioms Info.regret_eq_zero_iff_errProb
+#print axioms Info.minimal_model_kernel
+#print axioms Info.sufficient_card
+#print axioms Info.minimal_model_kernel_card
+#print axioms Info.minimal_model_kernel_attained
+#print axioms Info.condEntropy_eq_zero_iff_sufficient
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

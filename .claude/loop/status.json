@@ -757,5 +757,71 @@
   "lean": "sum_unique_min, piMap_eq_iff, card_image_piMap, entropy_prodLaw, entropy_lawK_piMap, recursion_bound",
   "chapter": "Proposition 5 for n units: (i) unique minimiser, (ii) |K| = ∏ᵢ |Kᵢ|, (iii) H(K) = Σᵢ H(Kᵢ), Eq. (39) sum form",
   "companion": "Proposition 6(i)–(iii), (v)"
+ },
+ "AshbyProofs.Info.errProb_eq_zero_iff": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.regret_eq_zero_iff_errProb": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.minimal_model_kernel": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18",
+  "lean": "regret_eq_zero_iff_errProb, minimal_model_kernel, minimal_model_kernel_card, minimal_model_kernel_attained, condEntropy_eq_zero_iff_sufficient",
+  "chapter": "Theorem 2, stochastic form: ρ = 0 iff M is sufficient for K, Eq. (18), attainment, sufficiency iff H(K|M) = 0",
+  "companion": "Theorem 3"
+ },
+ "AshbyProofs.Info.sufficient_card": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.minimal_model_kernel_card": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.minimal_model_kernel_attained": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
+ },
+ "AshbyProofs.Info.condEntropy_eq_zero_iff_sufficient": {
+  "status": "checked-pending-approval",
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "date": "2026-12-18"
  }
 }

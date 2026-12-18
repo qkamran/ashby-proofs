@@ -47,3 +47,5 @@
 - Entropy of a product law needs no induction: `negMulLog (∏ pᵢ) = ∑ᵢ (∏ pⱼ)·(−log pᵢ)` (case on `∏ = 0`, else `Real.log_prod`), then `Fintype.prod_sum` with `Function.update` at `i` factorises the sum. Nonnegativity is not needed.
 - `Fintype (∀ i, X i)` needs `[DecidableEq ι]` in the statement; a `classical` in the proof gives a different instance and `rw [← Fintype.prod_sum]` then fails to match.
 - `if_pos`/`if_neg` are deprecated in this Mathlib; use `simp only [h, ite_true]` / `simp [hi]`. `push_neg` → `push Not`.
+- A sum of nonnegative terms is zero iff each term is: `Finset.sum_eq_zero_iff_of_nonneg` twice (outer, then inner via `simp only`) turns `ρ = 0` or `Pr[E] = 0` into a pointwise statement.
+- `Fintype.card {a // a ∈ s} = s.card`: `Fintype.card_coe` has a different instance than the one elaborated; use `by convert Fintype.card_coe s`.
