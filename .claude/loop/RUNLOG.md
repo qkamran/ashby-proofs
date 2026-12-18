@@ -80,3 +80,4 @@
 - New InfoRegret.lean (defs regretSet, rhoStar, mixKernel, phiSet, phiGap; 17 statements registered in status.json, plus 12 helper lemmas). lake build 18,335 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 rows 27–29 rendered. Not frozen. Not formalised: ρ*(0) lower half, sharp φ̄⁻¹ converse, cheapest-first formula and convexity of Φ.
 - Approved by Qeis; 29 statements locked with freeze.py and set to checked.
+- 18 Dec 2026, documents updated for item 14: chapter (Remark 1, Proposition 3, Theorem 6, scope note, 3 new Table A1 rows), teaching notes (154 statements; ρ* steps checked), 265 slides (19 slides edited), complete package rebuilt (486 pages, 5.8 MB, Lean appendix at commit 4c1fb53). Old Drive copies renamed SUPERSEDED_…_before-rhostar; new copies uploaded.
