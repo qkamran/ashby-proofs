@@ -755,7 +755,7 @@
   ],
   "date": "2026-12-18",
   "lean": "sum_unique_min, piMap_eq_iff, card_image_piMap, entropy_prodLaw, entropy_lawK_piMap, recursion_bound",
-  "chapter": "Proposition 5 for n units: (i) unique minimiser, (ii) |K| = ∏ᵢ |Kᵢ|, H(K) = Σᵢ H(Kᵢ), Eq. (39) sum form",
+  "chapter": "Proposition 5 for n units: (i) unique minimiser, (ii) |K| = ∏ᵢ |Kᵢ|, (iii) H(K) = Σᵢ H(Kᵢ), Eq. (39) sum form",
   "companion": "Proposition 6(i)–(iii), (v)"
  }
 }
