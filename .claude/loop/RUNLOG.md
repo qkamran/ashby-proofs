@@ -32,3 +32,7 @@
 - lake build 18,323 jobs, no errors or warnings; no sorry/admit/axiom; all #print axioms within propext, Classical.choice, Quot.sound.
 - Status checked-pending-approval; Table A1 row 21 rendered. Not frozen.
 - Approved by Qeis; 7 statements locked with freeze.py and set to checked.
+
+## 2026-12-18 — chapter update for Proposition 6
+- Chapter re-issued on Drive with Table A1 row 21 (Proposition 6, Checked; the table now runs onto page 40); "Fourteen of the results"; Proposition 6 added to the Lean-checked lists and removed from "Not yet formalised"; scope note on how Proposition 6 is modelled.
+- New files: docx 1XMotn6yViCbP7bqGMyejx-iNFyTULxRM, tracked 1eRDKjPhjKfAvS4t0GvdummS32T_7m07D, pdf 1CZOFK60fzS49o44H7Nq6qy5o2ZO2bIfB. Previous copies renamed SUPERSEDED_…_before-Prop6.
