@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statement freeze for AshbyProofs. Usage:
+"""Statement freeze for AshbyProofs and CareProofs. Usage:
   freeze.py check          report frozen statements that changed or vanished (exit 1 on drift)
   freeze.py lock NAME...   freeze the current statement of NAME (only after Qeis approves)
   freeze.py lockall        freeze every current statement (first run only)
@@ -12,7 +12,7 @@ DECL = re.compile(r'^(?:theorem|lemma)\s+([\w\'.₀-₉]+)(.*?)(?::=\s*by\b|:=\s
 
 def statements():
     out = {}
-    for f in sorted((ROOT / "AshbyProofs").glob("*.lean")):
+    for f in sorted((ROOT / "AshbyProofs").glob("*.lean")) + sorted((ROOT / "CareProofs").glob("*.lean")):
         text = f.read_text(encoding="utf8")
         ns = re.findall(r'^namespace\s+([\w.]+)', text, re.M)
         prefix = (ns[0] + ".") if ns else ""

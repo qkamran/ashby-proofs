@@ -155,4 +155,15 @@ open AshbyProofs
 #print axioms Info.rhoStar_zero_eq
 LEAN
 lake env lean /tmp/ashby_axioms.lean 2>&1
+echo "== 4. CareProofs: sorry / admit / axiom =="
+grep -rnE '\bsorry\b|\badmit\b|^axiom ' CareProofs || echo "none found"
+cat > /tmp/care_axioms.lean <<'LEAN'
+import CareProofs
+open CareProofs
+#print axioms nat_isLittleO_mul_log
+#print axioms nat_mul_log_isLittleO_rpow
+#print axioms theta_linear_add_theta_nlogn
+#print axioms not_theta_rpow_three_halves
+LEAN
+lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

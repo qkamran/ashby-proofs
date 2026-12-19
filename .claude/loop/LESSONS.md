@@ -65,3 +65,6 @@
 - Equality in Gibbs: write the quantity as a sum of gaps `w(log w − log q) − (w − q) ≥ 0`; a sum ≤ 0 of non-negative terms makes each zero (`sum_eq_zero_iff_of_nonneg` twice), and `Real.log_lt_sub_one_of_pos` (t ≠ 1) turns a zero gap into `w = q`.
 - `I(X;M)·ln 2` as `∑ p(x,m)(log p(x,m) − log p(x)p(m))`: split `log(p(x)·p(m))` only where `p(x,m) ≠ 0` (then both factors are positive); elsewhere the term is 0.
 - `linter.unusedFintypeInType` also fires for `[Fintype M]` on a lemma about `lawM` alone (only `Fintype X` is used); drop it.
+- Asymptotics on ℕ: transfer real-variable facts with `.comp_tendsto tendsto_natCast_atTop_atTop`;
+  `IsTheta.add_isLittleO` absorbs a smaller term; `isLittleO_irrefl` (needs `∃ᶠ x, f x ≠ 0`) refutes
+  a claimed Θ against a strictly larger order.

@@ -54,3 +54,7 @@
 | `Info.gibbs_eq_of_le` | RhoZero.lean | equality case: `w(log w − log q) − (w − q) ≤ 0` ⇒ `w = q` |
 | `Info.mutualInfo_gap_sum` | RhoZero.lean | `I(X;M)·ln 2 = ∑ₓ∑ₘ` of non-negative Gibbs gaps; gives `I ≥ 0` and `I = 0 ⇒` independence |
 | `Info.lawM_nonneg`, `Info.joint_pos_imp` | RhoZero.lean | `p_M ≥ 0`; `p(x,m) > 0 ⇒ p(x)p(m) > 0` |
+
+## CareProofs
+- `CareProofs.nat_isLittleO_mul_log`: `N = o(N log N)` on ℕ (via `isLittleO_one_left_iff`, log → ∞).
+- `CareProofs.nat_mul_log_isLittleO_rpow`: `N log N = o(N^{3/2})` (via `isLittleO_log_rpow_atTop`, `rpow_add`).
