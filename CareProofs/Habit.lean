@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C4: habit as the KL-nearest policy (chapter Thm 2.4, Eq. (12))
 
-Status: proved; statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; definitions and statements approved by Qeis and frozen on 19 December 2026.
 
 Chapter Theorem 2.4 solves `π* = argmin KL(π ‖ π^hab)` subject to `E_π[V] ≥ V*` (Eq. (12)) by a
 Lagrange multiplier `λ`, giving the Gibbs policy `π*(a) = π^hab(a)·e^{λ V(a)} / Z(λ)`, and says

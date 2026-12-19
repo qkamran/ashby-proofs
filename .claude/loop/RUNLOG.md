@@ -91,3 +91,4 @@
 - 2026-12-19: Item C3 (log-ratio repair, Mitsein in solitude) proved in LogRatio.lean: build OK (18,347 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. Five statements proposed, not frozen. Finding: positivity needs μ(T \ S) > 0, not just strict inclusion.
 - 2026-12-19: Item C3 statements approved by Qeis and frozen (5 statements). Freeze now 177.
 - 2026-12-19: Item C4 (habit as KL-nearest Gibbs policy, chapter Thm 2.4/Eq. (12)) proved in Habit.lean: build OK (18,349 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 16 statements and 5 definitions proposed, not frozen.
+- 2026-12-19: Item C4 definitions and statements approved by Qeis; 16 statements frozen. Freeze now 193.

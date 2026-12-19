@@ -824,6 +824,21 @@
   "sha256": "f63c9522480115a4bf6db60e7a2c680b55c111ca5f891f2a09c3c49f52af7ff7",
   "text": ": 1000 + (1000 : ℕ).choose 2 = 500500"
  },
+ "CareProofs.careLagrangian_eq": {
+  "file": "Habit.lean",
+  "sha256": "4892d6e6b11e7babb5ce52e3712766e30620ac2398b66282cb7860e074ab4749",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (hlam : 0 < lam) {pol : A → ℝ} (hpol : IsProb pol) : careLagrangian h V lam pol = (log (partition h V lam) - kl pol (gibbs h V lam)) / lam"
+ },
+ "CareProofs.careLagrangian_eq_gibbs_iff": {
+  "file": "Habit.lean",
+  "sha256": "dab46e7aca3dd3de56fc0cabd7048771184266f9f52960f140d9b7348f8c9a25",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (hlam : 0 < lam) {pol : A → ℝ} (hpol : IsProb pol) : careLagrangian h V lam pol = careLagrangian h V lam (gibbs h V lam) ↔ pol = gibbs h V lam"
+ },
+ "CareProofs.careLagrangian_le_gibbs": {
+  "file": "Habit.lean",
+  "sha256": "a5095c63dcde052763dba22cae02ae8899bb5f20ab463c9c51f40e732a06462f",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (hlam : 0 < lam) {pol : A → ℝ} (hpol : IsProb pol) : careLagrangian h V lam pol ≤ careLagrangian h V lam (gibbs h V lam)"
+ },
  "CareProofs.gap_not_theta_rpow_three_halves": {
   "file": "Regimes.lean",
   "sha256": "940c14af2e9a94f8978b92a1972b76373a24d2a9c88e47dfdafbe50bbfdf9360",
@@ -838,6 +853,46 @@
   "file": "Regimes.lean",
   "sha256": "083f7a801db7b18d8a342b675523af960d26f1723a5774bfc02566f428f3f533",
   "text": "{G δ : ℕ → ℝ} {ε₀ ε₁ d D C : ℝ} (hε₀ : 0 < ε₀) (hε : ε₀ ≤ ε₁) (hd : 0 < d) (hδ : ∀ᶠ N : ℕ in atTop, d * N ≤ δ N ∧ δ N ≤ D * N) (hlow : ∀ᶠ N : ℕ in atTop, (N : ℝ) * log (1 + ε₀ * δ N) ≤ G N) (hup : ∀ᶠ N : ℕ in atTop, G N ≤ (N : ℝ) * log (1 + ε₁ * δ N) + C * N) : G =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)"
+ },
+ "CareProofs.gibbs_kl_nearest": {
+  "file": "Habit.lean",
+  "sha256": "8874e421ba12871299b4cac11cda46472c64a1cfb79ef49e2c52afc149292917",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (hlam : 0 < lam) {pol : A → ℝ} (hpol : IsProb pol) (hV : ∑ a, gibbs h V lam a * V a ≤ ∑ a, pol a * V a) : kl (gibbs h V lam) h ≤ kl pol h"
+ },
+ "CareProofs.gibbs_kl_nearest_unique": {
+  "file": "Habit.lean",
+  "sha256": "fa84ac897af20e07556b940fdc0c7e89410fdfa6dd269fcbd61ae265da8dd21f",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (hlam : 0 < lam) {pol : A → ℝ} (hpol : IsProb pol) (hV : ∑ a, gibbs h V lam a * V a ≤ ∑ a, pol a * V a) (hkl : kl pol h ≤ kl (gibbs h V lam) h) : pol = gibbs h V lam"
+ },
+ "CareProofs.gibbs_pos": {
+  "file": "Habit.lean",
+  "sha256": "8e0fe7ed9149cf7e4b79b916117b06a790bef92860d5e608906dee0da986d418",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (a : A) : 0 < gibbs h V lam a"
+ },
+ "CareProofs.gibbs_zero": {
+  "file": "Habit.lean",
+  "sha256": "ab14edb7d6a61e0416f7b4000ef6d8eed2bb98288e704b9f2f7edd7d429bed88",
+  "text": "(hh1 : ∑ a, h a = 1) : gibbs h V 0 = h"
+ },
+ "CareProofs.isProb_gibbs": {
+  "file": "Habit.lean",
+  "sha256": "6f487f89c0937944b6962156930b222de4216f3c2063cd0f858127feef70763a",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) : IsProb (gibbs h V lam)"
+ },
+ "CareProofs.kl_eq_zero_iff": {
+  "file": "Habit.lean",
+  "sha256": "955f587170038957cd806b8f22ffa1aafaeb2cae56b68e4fd0fff0d4e1fde583",
+  "text": "{p q : A → ℝ} (hp : IsProb p) (hq0 : ∀ a, 0 < q a) (hq1 : ∑ a, q a = 1) : kl p q = 0 ↔ p = q"
+ },
+ "CareProofs.kl_habit_eq": {
+  "file": "Habit.lean",
+  "sha256": "64f23b75b231a152b61cde76638685a92eefa012ec45c81e4be8073b3bea3088",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) {pol : A → ℝ} (hpol : IsProb pol) : kl pol h = kl pol (gibbs h V lam) + lam * ∑ a, pol a * V a - log (partition h V lam)"
+ },
+ "CareProofs.kl_nonneg": {
+  "file": "Habit.lean",
+  "sha256": "c1cfe1c046fc84ccc683e8532289164c6cbb80edb4a2de7692a06c60c3c9c82b",
+  "text": "{p q : A → ℝ} (hp : IsProb p) (hq0 : ∀ a, 0 < q a) (hq1 : ∑ a, q a = 1) : 0 ≤ kl p q"
  },
  "CareProofs.log_not_unit_free": {
   "file": "LogRatio.lean",
@@ -878,6 +933,31 @@
   "file": "Orders.lean",
   "sha256": "59027b5a697a3b34c3e52861b4ca38b573c4532faf8d1393d9c79086e79e7b04",
   "text": "{f g : ℕ → ℝ} (hf : f =Θ[atTop] (fun N : ℕ => (N : ℝ))) (hg : g =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)) : ¬ (f + g) =Θ[atTop] (fun N : ℕ => (N : ℝ) ^ ((3 : ℝ) / 2))"
+ },
+ "CareProofs.partition_pos": {
+  "file": "Habit.lean",
+  "sha256": "4de8c4919ce994f44532491fc6267f6234f4e9f84d9986f68b769c3cf26a42bc",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) : 0 < partition h V lam"
+ },
+ "CareProofs.sum_gibbs": {
+  "file": "Habit.lean",
+  "sha256": "41aa042188b0438d169d2b52928a7199f3227f0e962829dfccaa2c5eea6ba595",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) : ∑ a, gibbs h V lam a = 1"
+ },
+ "CareProofs.tendsto_gibbs_zero": {
+  "file": "Habit.lean",
+  "sha256": "35ad76c8a5667e241d6bf08222f865be59876df3b25215804dbd2bfd97009f0b",
+  "text": "[Nonempty A] (hh : ∀ a, 0 < h a) (hh1 : ∑ a, h a = 1) (a : A) : Tendsto (fun lam => gibbs h V lam a) (𝓝 0) (𝓝 (h a))"
+ },
+ "CareProofs.term_ge": {
+  "file": "Habit.lean",
+  "sha256": "3de11ae2e20cfa067d216722f3620cf898348760186afc439074658d056635fd",
+  "text": "{p q : ℝ} (hp : 0 ≤ p) (hq : 0 < q) : p - q ≤ p * log (p / q)"
+ },
+ "CareProofs.term_gt": {
+  "file": "Habit.lean",
+  "sha256": "ecc1920c75ffde8d7d1b13046539d951fa8f09c464a04a88c605a124006f131f",
+  "text": "{p q : ℝ} (hp : 0 ≤ p) (hq : 0 < q) (hne : p ≠ q) : p - q < p * log (p / q)"
  },
  "CareProofs.theta_linear_add_theta_nlogn": {
   "file": "Orders.lean",
