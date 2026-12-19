@@ -92,3 +92,4 @@
 - 2026-12-19: Item C3 statements approved by Qeis and frozen (5 statements). Freeze now 177.
 - 2026-12-19: Item C4 (habit as KL-nearest Gibbs policy, chapter Thm 2.4/Eq. (12)) proved in Habit.lean: build OK (18,349 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 16 statements and 5 definitions proposed, not frozen.
 - 2026-12-19: Item C4 definitions and statements approved by Qeis; 16 statements frozen. Freeze now 193.
+- 2026-12-19: Item C5 (Theorem R(i), Corollary 0: First Welfare Theorem at depth 0) proved in Recovery.lean: build OK (18,351 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 8 statements and 6 definitions proposed, not frozen.

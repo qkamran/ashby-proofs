@@ -182,6 +182,14 @@ open CareProofs
 #print axioms gibbs_kl_nearest_unique
 #print axioms gibbs_zero
 #print axioms tendsto_gibbs_zero
+#print axioms isMaxOn_affine_iff
+#print axioms depth0_recovery
+#print axioms continuous_value
+#print axioms value_sum
+#print axioms budget_le_of_utility_ge
+#print axioms first_welfare
+#print axioms careParetoDominates_iff
+#print axioms first_welfare_care
 LEAN
 lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

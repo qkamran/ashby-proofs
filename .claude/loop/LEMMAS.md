@@ -62,3 +62,6 @@
 - `CareProofs.log_ratio_pos_iff`: S ⊆ T, μ T < ∞, μ S ≠ 0 ⇒ (0 < log(μT/μS) ↔ μ(T \ S) ≠ 0); private `toReal_split` gives μT = μS + μ(T\S) in ℝ.
 - `CareProofs.kl_nonneg`, `kl_eq_zero_iff`: Gibbs' inequality on a finite type with equality case, from per-term `term_ge`/`term_gt` (`p − q ≤ p log(p/q)`, strict unless p = q).
 - `CareProofs.kl_habit_eq`: tilting identity KL(π‖h) = KL(π‖gibbs λ) + λ E_π[V] − log Z(λ).
+- `CareProofs.isMaxOn_affine_iff`, `depth0_recovery`: positive affine maps preserve maximisers; argmax over S of a·u∘π₀ + b ↔ argmax of u over π₀ '' S (`Set.forall_mem_image`).
+- `CareProofs.budget_le_of_utility_ge`: local non-satiation + budget-optimal x + u x ≤ u y ⇒ w ≤ p·y (open strict budget set, `Metric.isOpen_iff`).
+- `CareProofs.first_welfare`: sum the per-agent value inequalities (`Finset.sum_lt_sum`), `value_sum` turns Σ p·xᵢ into p·Σxᵢ, feasibility gives a contradiction.

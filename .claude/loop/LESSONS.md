@@ -75,3 +75,5 @@
 - `continuous_finset_sum` is `continuous_finsetSum` here; `div_left_inj'` → `div_left_inj₀`.
 - `rw [lemma hh hpol]` with an implicit parameter absent from the rewritten LHS can unify it wrongly later; pass it explicitly `(lam := lam)`.
 - Avoid `unfold` on defs over ℝ before `fun_prop`: it can expose `Real.ofCauchy`; build continuity from `Continuous.mul`, `Real.continuous_exp.comp`, `continuous_finsetSum`.
+- `push_neg` is deprecated in this Mathlib: write `push Not at h`.
+- `omit [Fintype I] [Fintype L] in` must come before the doc comment, not between the doc comment and `theorem` ("unexpected token 'omit'; expected 'lemma'").
