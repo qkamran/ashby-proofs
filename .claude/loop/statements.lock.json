@@ -839,6 +839,31 @@
   "sha256": "083f7a801db7b18d8a342b675523af960d26f1723a5774bfc02566f428f3f533",
   "text": "{G δ : ℕ → ℝ} {ε₀ ε₁ d D C : ℝ} (hε₀ : 0 < ε₀) (hε : ε₀ ≤ ε₁) (hd : 0 < d) (hδ : ∀ᶠ N : ℕ in atTop, d * N ≤ δ N ∧ δ N ≤ D * N) (hlow : ∀ᶠ N : ℕ in atTop, (N : ℝ) * log (1 + ε₀ * δ N) ≤ G N) (hup : ∀ᶠ N : ℕ in atTop, G N ≤ (N : ℝ) * log (1 + ε₁ * δ N) + C * N) : G =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)"
  },
+ "CareProofs.log_not_unit_free": {
+  "file": "LogRatio.lean",
+  "sha256": "62c45215801e3b7b605b5a0dda07f002802c32bed6bcb4149efc41d8d7279f7a",
+  "text": "{a c : ℝ} (ha : 0 < a) (hc : 0 < c) (hc1 : c ≠ 1) : log (c * a) ≠ log a"
+ },
+ "CareProofs.log_ratio_nonneg": {
+  "file": "LogRatio.lean",
+  "sha256": "ae3087ac794163e493f69effad9893481d60d3c90d34ad1935fcdbb74dc032bb",
+  "text": "{α : Type*} [MeasurableSpace α] (μ : Measure α) {S T : Set α} (hST : S ⊆ T) (hS : MeasurableSet S) (hT : μ T ≠ ∞) (hS0 : μ S ≠ 0) : 0 ≤ log ((μ T).toReal / (μ S).toReal)"
+ },
+ "CareProofs.log_ratio_pos_iff": {
+  "file": "LogRatio.lean",
+  "sha256": "72fbdf1a08639ea2dcdd3eeba365397afe55821288ec80f0d00b0cf1bf047df6",
+  "text": "{α : Type*} [MeasurableSpace α] (μ : Measure α) {S T : Set α} (hST : S ⊆ T) (hS : MeasurableSet S) (hT : μ T ≠ ∞) (hS0 : μ S ≠ 0) : 0 < log ((μ T).toReal / (μ S).toReal) ↔ μ (T \\ S) ≠ 0"
+ },
+ "CareProofs.log_ratio_unit_free": {
+  "file": "LogRatio.lean",
+  "sha256": "8418b73e227e5f1dd5f09b419d60134a8d9984e2b1b682135a30c97f93afce7b",
+  "text": "(a ρ : ℝ) {c : ℝ} (hc : 0 < c) : log ((c * a) / (c * ρ)) = log (a / ρ)"
+ },
+ "CareProofs.log_scale_shift": {
+  "file": "LogRatio.lean",
+  "sha256": "da37558d2dee6eb0dccfc577e9da92e35884fd35480da24c7a29a4daee0b00c3",
+  "text": "{a c : ℝ} (ha : 0 < a) (hc : 0 < c) : log (c * a) = log a + log c"
+ },
  "CareProofs.nat_isLittleO_mul_log": {
   "file": "Orders.lean",
   "sha256": "8ea16eedaf82089482062dde5ced7f301aa1d7afa3ba8e7fb75cecf596305695",

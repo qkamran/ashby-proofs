@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C3: the log-ratio repair (poster repair C3)
 
-Status: proved; statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; statements approved by Qeis and frozen on 19 December 2026.
 
 Chapter Defs 2.8–2.9 write `Mᵢ = ∫ log |Pᵢ| dβ` and `Ψ^Vor = log |Pⱼ|`, the logarithm of a
 dimensioned measure. The Oxford poster (Sept 2026), repair C3, says this is ill-typed: rescaling

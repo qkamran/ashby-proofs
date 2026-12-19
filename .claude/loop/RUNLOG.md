@@ -89,3 +89,4 @@
 - 2026-12-19: Item C2 (regimes of Theorem R(ii)) proved in Regimes.lean: build OK (18,345 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. Three statements proposed, not frozen.
 - 2026-12-19: Item C2 statements approved by Qeis and frozen (3 statements). Freeze now 172.
 - 2026-12-19: Item C3 (log-ratio repair, Mitsein in solitude) proved in LogRatio.lean: build OK (18,347 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. Five statements proposed, not frozen. Finding: positivity needs μ(T \ S) > 0, not just strict inclusion.
+- 2026-12-19: Item C3 statements approved by Qeis and frozen (5 statements). Freeze now 177.
