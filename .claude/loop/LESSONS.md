@@ -68,3 +68,5 @@
 - Asymptotics on ℕ: transfer real-variable facts with `.comp_tendsto tendsto_natCast_atTop_atTop`;
   `IsTheta.add_isLittleO` absorbs a smaller term; `isLittleO_irrefl` (needs `∃ᶠ x, f x ≠ 0`) refutes
   a claimed Θ against a strictly larger order.
+- In `∀ᶠ N in atTop, (N : ℝ) * …` Lean infers `N : ℝ`; write `∀ᶠ N : ℕ in atTop` when the sequence is on ℕ.
+- Two-sided log bounds: `log(εdN) = log(εd) + log N` by `Real.log_mul`, then absorb constants once `log N ≥ 2|k|` (`tendsto_log_atTop … eventually_ge_atTop`).

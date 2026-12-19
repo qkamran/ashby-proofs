@@ -58,3 +58,4 @@
 ## CareProofs
 - `CareProofs.nat_isLittleO_mul_log`: `N = o(N log N)` on ℕ (via `isLittleO_one_left_iff`, log → ∞).
 - `CareProofs.nat_mul_log_isLittleO_rpow`: `N log N = o(N^{3/2})` (via `isLittleO_log_rpow_atTop`, `rpow_add`).
+- `CareProofs.gap_theta_regimeI/II`: from `N log(1+ε₀δ) ≤ G ≤ N log(1+ε₁δ) + C·N`, bounded δ gives Θ(N), δ ≍ N gives Θ(N log N).
