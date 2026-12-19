@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C5: Theorem R(i) and Corollary 0 (Arrow 1951 recovered)
 
-Status: proved; definitions and statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; definitions and statements approved by Qeis and frozen (2026-12-19).
 
 Oxford poster (Sept 2026), Theorem R(i), Unconditional: under A1–A4 with `λᵢ ≡ 0`, `T = {0}`,
 depth-0 Care is utility of the market bundle, `𝒞ᵢ⁽⁰⁾[ω] = uᵢ(xᵢ)`, so the argmax sets coincide and
