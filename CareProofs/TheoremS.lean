@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C6: Theorem S, matrix version
 
-Status: proved; statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; statements approved by Qeis and frozen (2026-12-19).
 
 Oxford poster (Sept 2026), Theorem S (after repair C4); chapter Thm 2.10. The three generators
 `F` (Fürsorge), `P` (market) and `A` (Mitsein) act on the history space; when they commute pairwise

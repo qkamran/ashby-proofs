@@ -849,6 +849,11 @@
   "sha256": "9dc98276a778079f03454492d8541ac755c2c3fae8dc43bd83cb1724f127ecfd",
   "text": "{u C : I → (L → ℝ) → ℝ} {a b : I → ℝ} (ha : ∀ i, 0 < a i) (hC : ∀ i y, C i y = a i * u i y + b i) (x' x : I → L → ℝ) : CareParetoDominates C x' x ↔ ParetoDominates u x' x"
  },
+ "CareProofs.commute_of_exp_smul_mul": {
+  "file": "TheoremS.lean",
+  "sha256": "0ea9764b465af8c7dbe2b39ed481ff2f4e8fd04bbb9ee12abe24b6953a83c909",
+  "text": "{F P : 𝔸} (h : ∀ t : ℝ, exp (t • (F + P)) = exp (t • F) * exp (t • P)) : Commute F P"
+ },
  "CareProofs.continuous_value": {
   "file": "Recovery.lean",
   "sha256": "1a0567ce8cceebad8f31164cc8f30fec9c8955907d4ddb53d860b764b77c74ec",
@@ -858,6 +863,16 @@
   "file": "Recovery.lean",
   "sha256": "dd57218ea5bcd355c1486c2e1637c318cae45ab3691a0a9959c84661fed2ab84",
   "text": "{Ω X : Type*} (π₀ : Ω → X) (u : X → ℝ) (C : Ω → ℝ) {a b : ℝ} (ha : 0 < a) (hC : ∀ ω, C ω = a * u (π₀ ω) + b) (S : Set Ω) (ω : Ω) : IsMaxOn C S ω ↔ IsMaxOn u (π₀ '' S) (π₀ ω)"
+ },
+ "CareProofs.exp_add_add_of_commute": {
+  "file": "TheoremS.lean",
+  "sha256": "95eba9d8cca5949bc8424aa3ef0b9b693469cfac3bd9ad42a82599aaae524df2",
+  "text": "{F P A : 𝔸} (hFP : Commute F P) (hFA : Commute F A) (hPA : Commute P A) : exp (F + P + A) = exp F * exp P * exp A"
+ },
+ "CareProofs.exp_smul_add_iff_commute": {
+  "file": "TheoremS.lean",
+  "sha256": "17c0b9eec39d9d33753cc82fcd2b1ff7269109578b0a4a4939b6c7c454f53ea9",
+  "text": "(F P : 𝔸) : (∀ t : ℝ, exp (t • (F + P)) = exp (t • F) * exp (t • P)) ↔ Commute F P"
  },
  "CareProofs.first_welfare": {
   "file": "Recovery.lean",
@@ -954,6 +969,16 @@
   "sha256": "da37558d2dee6eb0dccfc577e9da92e35884fd35480da24c7a29a4daee0b00c3",
   "text": "{a c : ℝ} (ha : 0 < a) (hc : 0 < c) : log (c * a) = log a + log c"
  },
+ "CareProofs.matrix_commute_of_exp_smul_mul": {
+  "file": "TheoremS.lean",
+  "sha256": "4ed0e79cffc6436f38ea9d5c0f449159f605fa4abfda0a922f1c7beff8c649e0",
+  "text": "{F P : Matrix m m ℝ} (h : ∀ t : ℝ, exp (t • (F + P)) = exp (t • F) * exp (t • P)) : Commute F P"
+ },
+ "CareProofs.matrix_exp_add_add_of_commute": {
+  "file": "TheoremS.lean",
+  "sha256": "3d1282ced3d68af59e9b1206fc8ae0b9d5f2d5051e9e99328a5dfa8379d1c706",
+  "text": "{F P A : Matrix m m ℝ} (hFP : Commute F P) (hFA : Commute F A) (hPA : Commute P A) : exp (F + P + A) = exp F * exp P * exp A"
+ },
  "CareProofs.nat_isLittleO_mul_log": {
   "file": "Orders.lean",
   "sha256": "8ea16eedaf82089482062dde5ced7f301aa1d7afa3ba8e7fb75cecf596305695",
@@ -963,6 +988,16 @@
   "file": "Orders.lean",
   "sha256": "51a26c03d4d9a0054acf24b71b3652e0f242d5cf0b9fee5b234d65f7460761c1",
   "text": ": (fun N : ℕ => (N : ℝ) * log N) =o[atTop] (fun N : ℕ => (N : ℝ) ^ ((3 : ℝ) / 2))"
+ },
+ "CareProofs.norm_conj_exp_le": {
+  "file": "TheoremS.lean",
+  "sha256": "fa00add46c2a716eea266598ef1afcd22bc1a7c5ded4350a574c7b6b89918f44",
+  "text": "[NormOneClass 𝔸] (X A : 𝔸) : ‖exp X * A * exp (-X)‖ ≤ Real.exp (2 * ‖X‖) * ‖A‖"
+ },
+ "CareProofs.norm_exp_le": {
+  "file": "TheoremS.lean",
+  "sha256": "de2ea863f991ab02f4e9305da5243e7786bdd388d9853b75321298fdb5f9cd54",
+  "text": "[NormOneClass 𝔸] (X : 𝔸) : ‖exp X‖ ≤ Real.exp ‖X‖"
  },
  "CareProofs.not_theta_rpow_three_halves": {
   "file": "Orders.lean",

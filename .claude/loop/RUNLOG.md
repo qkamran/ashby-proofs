@@ -95,3 +95,4 @@
 - 2026-12-19: Item C5 (Theorem R(i), Corollary 0: First Welfare Theorem at depth 0) proved in Recovery.lean: build OK (18,351 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 8 statements and 6 definitions proposed, not frozen.
 - 2026-12-19: Item C5 definitions and statements approved by Qeis; 8 statements frozen. Freeze now 201.
 - 2026-12-19: Item C6 (Theorem S, matrix version; chapter Thm 2.10) proved in TheoremS.lean: build OK (18,353 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 7 statements proposed, not frozen.
+- 2026-12-19: Item C6 statements approved by Qeis; 7 statements frozen. Freeze now 208.
