@@ -65,3 +65,5 @@
 - `CareProofs.isMaxOn_affine_iff`, `depth0_recovery`: positive affine maps preserve maximisers; argmax over S of a·u∘π₀ + b ↔ argmax of u over π₀ '' S (`Set.forall_mem_image`).
 - `CareProofs.budget_le_of_utility_ge`: local non-satiation + budget-optimal x + u x ≤ u y ⇒ w ≤ p·y (open strict budget set, `Metric.isOpen_iff`).
 - `CareProofs.first_welfare`: sum the per-agent value inequalities (`Finset.sum_lt_sum`), `value_sum` turns Σ p·xᵢ into p·Σxᵢ, feasibility gives a contradiction.
+- `CareProofs.norm_exp_le`: ‖exp X‖ ≤ Real.exp ‖X‖ with `NormOneClass` (series: `exp_eq_tsum ℝ`, `norm_tsum_le_tsum_norm`, `Real.exp_eq_exp_ℝ`, `exp_eq_tsum_div`); no completeness needed.
+- `CareProofs.commute_of_exp_smul_mul`: compare second derivatives at 0 of t ↦ exp(t(F+P)) and t ↦ exp(tF)exp(tP) (`hasDerivAt_exp_smul_const`, `HasDerivAt.fun_mul`, `.mul_const`, `HasDerivAt.unique`), then cancel with `add_left_cancel`/`add_right_cancel`.

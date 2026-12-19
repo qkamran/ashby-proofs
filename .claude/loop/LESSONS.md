@@ -77,3 +77,6 @@
 - Avoid `unfold` on defs over ℝ before `fun_prop`: it can expose `Real.ofCauchy`; build continuity from `Continuous.mul`, `Real.continuous_exp.comp`, `continuous_finsetSum`.
 - `push_neg` is deprecated in this Mathlib: write `push Not at h`.
 - `omit [Fintype I] [Fintype L] in` must come before the doc comment, not between the doc comment and `theorem` ("unexpected token 'omit'; expected 'lemma'").
+- `exp_add_of_commute` needs `[NormedAlgebra ℚ 𝔸]`; from a real Banach algebra use `let +nondep : NormedAlgebra ℚ 𝔸 := .restrictScalars ℚ ℝ 𝔸`.
+- Matrices: get the normed instances for one step with `open scoped Matrix.Norms.Operator in exact …`, so the statement carries no norm.
+- `exp` is now `NormedSpace.exp` with no field argument; the product rule for noncommutative algebras is `HasDerivAt.fun_mul` (derivative `c' * d x + c x * d'`).

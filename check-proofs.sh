@@ -190,6 +190,13 @@ open CareProofs
 #print axioms first_welfare
 #print axioms careParetoDominates_iff
 #print axioms first_welfare_care
+#print axioms norm_exp_le
+#print axioms exp_add_add_of_commute
+#print axioms norm_conj_exp_le
+#print axioms commute_of_exp_smul_mul
+#print axioms exp_smul_add_iff_commute
+#print axioms matrix_exp_add_add_of_commute
+#print axioms matrix_commute_of_exp_smul_mul
 LEAN
 lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="
