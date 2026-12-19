@@ -70,3 +70,4 @@
   a claimed Θ against a strictly larger order.
 - In `∀ᶠ N in atTop, (N : ℝ) * …` Lean infers `N : ℝ`; write `∀ᶠ N : ℕ in atTop` when the sequence is on ℕ.
 - Two-sided log bounds: `log(εdN) = log(εd) + log N` by `Real.log_mul`, then absorb constants once `log N ≥ 2|k|` (`tendsto_log_atTop … eventually_ge_atTop`).
+- This Mathlib renames `measure_add_diff` → `measure_add_sdiff`, `Set.diff_subset` → `Set.sdiff_subset`. `freeze.py` skips `private lemma` (regex anchors on `theorem|lemma` at line start).

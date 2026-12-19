@@ -167,6 +167,11 @@ open CareProofs
 #print axioms gap_theta_regimeI
 #print axioms gap_theta_regimeII
 #print axioms gap_not_theta_rpow_three_halves
+#print axioms log_ratio_unit_free
+#print axioms log_scale_shift
+#print axioms log_not_unit_free
+#print axioms log_ratio_nonneg
+#print axioms log_ratio_pos_iff
 LEAN
 lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="
