@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C1: the arithmetic of orders (poster repair C2)
 
-Status: proved; statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; statements approved by Qeis and frozen on 19 December 2026.
 
 The chapter "Sorge, the Invisible Hand, and the Care-Equilibrium Theorem" (Thm 6.3 and the
 gap-rate display) reads `Ω(N) + Θ(N log N) = Θ(N^{3/2})`. The Oxford poster (Sept 2026),

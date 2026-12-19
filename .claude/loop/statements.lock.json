@@ -823,5 +823,25 @@
   "file": "Deterministic.lean",
   "sha256": "f63c9522480115a4bf6db60e7a2c680b55c111ca5f891f2a09c3c49f52af7ff7",
   "text": ": 1000 + (1000 : ℕ).choose 2 = 500500"
+ },
+ "CareProofs.nat_isLittleO_mul_log": {
+  "file": "Orders.lean",
+  "sha256": "8ea16eedaf82089482062dde5ced7f301aa1d7afa3ba8e7fb75cecf596305695",
+  "text": ": (fun N : ℕ => (N : ℝ)) =o[atTop] (fun N : ℕ => (N : ℝ) * log N)"
+ },
+ "CareProofs.nat_mul_log_isLittleO_rpow": {
+  "file": "Orders.lean",
+  "sha256": "51a26c03d4d9a0054acf24b71b3652e0f242d5cf0b9fee5b234d65f7460761c1",
+  "text": ": (fun N : ℕ => (N : ℝ) * log N) =o[atTop] (fun N : ℕ => (N : ℝ) ^ ((3 : ℝ) / 2))"
+ },
+ "CareProofs.not_theta_rpow_three_halves": {
+  "file": "Orders.lean",
+  "sha256": "59027b5a697a3b34c3e52861b4ca38b573c4532faf8d1393d9c79086e79e7b04",
+  "text": "{f g : ℕ → ℝ} (hf : f =Θ[atTop] (fun N : ℕ => (N : ℝ))) (hg : g =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)) : ¬ (f + g) =Θ[atTop] (fun N : ℕ => (N : ℝ) ^ ((3 : ℝ) / 2))"
+ },
+ "CareProofs.theta_linear_add_theta_nlogn": {
+  "file": "Orders.lean",
+  "sha256": "71aec23fa8515daa9592e2946eb2167856fe860bcc4bbccc3e7eac6a61125e00",
+  "text": "{f g : ℕ → ℝ} (hf : f =Θ[atTop] (fun N : ℕ => (N : ℝ))) (hg : g =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)) : (f + g) =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)"
  }
 }

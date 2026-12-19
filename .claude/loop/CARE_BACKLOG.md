@@ -6,7 +6,7 @@
 
 | # | Item | Paper | Deps | Status | Next step |
 |---|---|---|---|---|---|
-| C1 | Arithmetic of orders: N log N = o(N^{3/2}); Θ(N) + Θ(N log N) = Θ(N log N); never Θ(N^{3/2}) | P repair C2; ch Thm 6.3, gap rates | — | proposed | 2026-12-19 in Orders.lean, all three checks pass. Awaiting Qeis's approval of the four statements. |
+| C1 | Arithmetic of orders: N log N = o(N^{3/2}); Θ(N) + Θ(N log N) = Θ(N log N); never Θ(N^{3/2}) | P repair C2; ch Thm 6.3, gap rates | — | checked | 2026-12-19 in Orders.lean, all three checks pass. Statements approved by Qeis and frozen 2026-12-19. Unblocks C2. |
 | C2 | Regime arithmetic of R(ii): the two-sided bound N log(1+ε₀δ̄_N) ≤ G_N ≤ N log(1+ε₁δ̄_N) + O(N) gives Θ(N) when δ̄_N is bounded above and below, Θ(N log N) when δ̄_N = Θ(N) | P Theorem R(ii); ch Thm 5.3(iv) | C1 | todo | Pure real analysis; the bound itself stays a hypothesis (R(ii) is Conditional). |
 | C3 | Log-ratio repair: log(c·a / (c·ρ)) = log(a/ρ) (unit-free) while log(c·a) shifts by log c; strict inclusion of finite-measure sets ⇒ log-ratio > 0 (Mitsein in solitude) | P repair C3; ch Defs 2.8–2.9, Thm 2.9 | — | todo | Measure-theoretic version with `MeasureTheory.measure_lt_measure_of...`; finite-type version first. |
 | C4 | Habit as KL-nearest policy (Gibbs): on a finite action set, the maximiser of E_π[V] − (1/β)·KL(π‖π_hab) is π ∝ π_hab·e^{βV}, unique | P ledger (Unconditional); ch Thm 2.4, Eq. (12) | — | todo | Reuse the Gibbs-inequality pattern of AshbyProofs (`log t ≤ t − 1`). |
