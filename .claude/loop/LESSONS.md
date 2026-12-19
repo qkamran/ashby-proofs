@@ -80,3 +80,7 @@
 - `exp_add_of_commute` needs `[NormedAlgebra ℚ 𝔸]`; from a real Banach algebra use `let +nondep : NormedAlgebra ℚ 𝔸 := .restrictScalars ℚ ℝ 𝔸`.
 - Matrices: get the normed instances for one step with `open scoped Matrix.Norms.Operator in exact …`, so the statement carries no norm.
 - `exp` is now `NormedSpace.exp` with no field argument; the product rule for noncommutative algebras is `HasDerivAt.fun_mul` (derivative `c' * d x + c x * d'`).
+- `Submodule.mem_span_range_iff_exists_fun` takes the ring explicitly: `(Submodule.mem_span_range_iff_exists_fun ℝ).mp`.
+- `real_inner_comm x y : ⟪y, x⟫ = ⟪x, y⟫`: to flip `⟪k j, z⟫` write `real_inner_comm _ (k j)`.
+- `IsMaxOn.localize` is deprecated: use `IsMaxOn.isLocalMaxOn`. Linter rejects `show` for goal changes; use `simpa using`.
+- `ConcaveOn.2` takes the weights' facts positionally: `hf.2 hx hy (show 0 ≤ 1 - t by …) ht.le (show 1 - t + t = 1 by ring)`.

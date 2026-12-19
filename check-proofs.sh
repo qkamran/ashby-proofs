@@ -197,6 +197,12 @@ open CareProofs
 #print axioms exp_smul_add_iff_commute
 #print axioms matrix_exp_add_add_of_commute
 #print axioms matrix_commute_of_exp_smul_mul
+#print axioms representer_project
+#print axioms representer_exists
+#print axioms representer_mem_span
+#print axioms le_add_fderiv_of_concaveOn
+#print axioms vi_of_isCareEquilibrium
+#print axioms isCareEquilibrium_iff_vi
 LEAN
 lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

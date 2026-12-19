@@ -67,3 +67,6 @@
 - `CareProofs.first_welfare`: sum the per-agent value inequalities (`Finset.sum_lt_sum`), `value_sum` turns Σ p·xᵢ into p·Σxᵢ, feasibility gives a contradiction.
 - `CareProofs.norm_exp_le`: ‖exp X‖ ≤ Real.exp ‖X‖ with `NormOneClass` (series: `exp_eq_tsum ℝ`, `norm_tsum_le_tsum_norm`, `Real.exp_eq_exp_ℝ`, `exp_eq_tsum_div`); no completeness needed.
 - `CareProofs.commute_of_exp_smul_mul`: compare second derivatives at 0 of t ↦ exp(t(F+P)) and t ↦ exp(tF)exp(tP) (`hasDerivAt_exp_smul_const`, `HasDerivAt.fun_mul`, `.mul_const`, `HasDerivAt.unique`), then cancel with `add_left_cancel`/`add_right_cancel`.
+- `CareProofs.representer_project`: projection onto `span ℝ (range k)` (`starProjection`, finite-dim via `FiniteDimensional.span_of_finite`) keeps every ⟪k j, ·⟫, shrinks the norm, strictly off the span (`mem_iff_norm_starProjection`); coefficients from `(Submodule.mem_span_range_iff_exists_fun ℝ).mp`.
+- `CareProofs.le_add_fderiv_of_concaveOn`: concave f on s, HasFDerivWithinAt f f' s x ⇒ f y ≤ f x + f'(y − x). Proof: path γ t = x + t•(y−x), `comp_hasDerivWithinAt` on Icc 0 1, restrict to Ioc 0 1, `hasDerivWithinAt_iff_tendsto_slope'`, `left_nhdsWithin_Ioc_neBot`, `ge_of_tendsto`.
+- `CareProofs.vi_of_isCareEquilibrium`: Fermat on convex sets via `IsMaxOn.isLocalMaxOn.hasFDerivWithinAt_nonpos` and `sub_mem_posTangentConeAt_of_segment_subset`.
