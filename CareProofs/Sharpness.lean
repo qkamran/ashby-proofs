@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C8: sharpness of Theorem R(ii) by linear coupling
 
-Status: proved; definition and statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; definition and statements approved by Qeis and frozen (2026-12-19).
 
 Oxford poster (Sept 2026), Theorem R(ii) and its proof sketch: under linear coupling the
 possibility-space ratio is `|P_i| / |P_i^iso| = 1 + Σ_{j≠i} ε_ij δ_j`, so the Mitsein part of the

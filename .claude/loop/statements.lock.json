@@ -954,6 +954,26 @@
   "sha256": "32fcaf943c1ce39c8417f373ef82293f91101214f0bb623c3b501d574f2117a3",
   "text": "{E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {s : Set E} {f : E → ℝ} {f' : E →L[ℝ] ℝ} {x y : E} (hf : ConcaveOn ℝ s f) (hx : x ∈ s) (hy : y ∈ s) (hd : HasFDerivWithinAt f f' s x) : f y ≤ f x + f' (y - x)"
  },
+ "CareProofs.linearCouplingGap_concentrated": {
+  "file": "Sharpness.lean",
+  "sha256": "40912d7d3a19ff13bbb8eb938e0e1f89ae16b9fe7126c104bcc29c9e46276d51",
+  "text": "(ε S : ℝ) (hε : 0 < ε) (hS : 0 < S) : linearCouplingGap (fun _ _ : Fin (N + 1) => ε) ((Pi.single 0 S : Fin (N + 1) → ℝ)) = N * log (1 + ε * S) ∧ linearCouplingGap (fun _ _ : Fin (N + 1) => ε) ((Pi.single 0 S : Fin (N + 1) → ℝ)) < ((N + 1 : ℕ) : ℝ) * log (1 + ε * (∑ j, (Pi.single (0 : Fin (N + 1)) S : Fin (N + 1) → ℝ) j))"
+ },
+ "CareProofs.linearCouplingGap_ge": {
+  "file": "Sharpness.lean",
+  "sha256": "4a3a92191ad0065172283d136e5255db2bb369e382b2bff86b4e8769ead189c9",
+  "text": "{ε : Fin N → Fin N → ℝ} {δ : Fin N → ℝ} {ε₀ : ℝ} (hε₀ : 0 ≤ ε₀) (hε : ∀ i j, ε₀ ≤ ε i j) (hδ : ∀ j, 0 ≤ δ j) : ((N : ℝ) - 1) * log (1 + ε₀ * ∑ j, δ j) ≤ linearCouplingGap ε δ"
+ },
+ "CareProofs.linearCouplingGap_le": {
+  "file": "Sharpness.lean",
+  "sha256": "5e0127453aa6c51d4a5f982bd29ce4011fd7e542ba75f149623a0c88b55bf1ef",
+  "text": "{ε : Fin N → Fin N → ℝ} {δ : Fin N → ℝ} {ε₁ : ℝ} (hε0 : ∀ i j, 0 ≤ ε i j) (hε1 : ∀ i j, ε i j ≤ ε₁) (hδ : ∀ j, 0 ≤ δ j) : linearCouplingGap ε δ ≤ N * log (1 + ε₁ * ∑ j, δ j)"
+ },
+ "CareProofs.linearCouplingGap_uniform": {
+  "file": "Sharpness.lean",
+  "sha256": "a9ca70499b5fbe4dca3317decde07a802eb9fa4368202bb20bc59a3bd3f5fd5c",
+  "text": "(ε u : ℝ) : linearCouplingGap (fun _ _ : Fin N => ε) (fun _ => u) = N * log (1 + ε * u * ((N : ℝ) - 1))"
+ },
  "CareProofs.log_not_unit_free": {
   "file": "LogRatio.lean",
   "sha256": "62c45215801e3b7b605b5a0dda07f002802c32bed6bcb4149efc41d8d7279f7a",
@@ -1033,6 +1053,16 @@
   "file": "Representer.lean",
   "sha256": "f298bea019b4becca513e2797cc95b48d1d13e70dddc46f67f39e0e2cfd6fe29",
   "text": "(k : Fin N → H) (f : H) : ∃ β : Fin N → ℝ, (∀ j, ⟪k j, ∑ i, β i • k i⟫ = ⟪k j, f⟫) ∧ ‖∑ i, β i • k i‖ ≤ ‖f‖ ∧ (f ∉ Submodule.span ℝ (range k) → ‖∑ i, β i • k i‖ < ‖f‖)"
+ },
+ "CareProofs.sharp_regimeI": {
+  "file": "Sharpness.lean",
+  "sha256": "5045edf85b8dc07ac89b58892cd61574d034dfc74f6e58361b86a5a6976780e4",
+  "text": "{ε c : ℝ} (hε : 0 < ε) (hc : 0 < c) : (fun N : ℕ => linearCouplingGap (fun _ _ : Fin N => ε) (fun _ => c / N)) =Θ[atTop] (fun N : ℕ => (N : ℝ))"
+ },
+ "CareProofs.sharp_regimeII": {
+  "file": "Sharpness.lean",
+  "sha256": "a2f006292e22e9f2dc04328fea098b6b3ec8f38a21877efb602bdf9fe1118357",
+  "text": "{ε c : ℝ} (hε : 0 < ε) (hc : 0 < c) : (fun N : ℕ => linearCouplingGap (fun _ _ : Fin N => ε) (fun _ => c)) =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)"
  },
  "CareProofs.sum_gibbs": {
   "file": "Habit.lean",
