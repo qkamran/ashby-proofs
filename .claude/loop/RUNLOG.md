@@ -97,3 +97,4 @@
 - 2026-12-19: Item C6 (Theorem S, matrix version; chapter Thm 2.10) proved in TheoremS.lean: build OK (18,353 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 7 statements proposed, not frozen.
 - 2026-12-19: Item C6 statements approved by Qeis; 7 statements frozen. Freeze now 208.
 - 2026-12-19: Item C7 (Representer theorem Thm 7.4 and variational inequality Thm 7.5) proved in Representer.lean: build OK (18,355 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. 6 statements and 1 definition proposed, not frozen.
+- 2026-12-19: Item C7 definition and statements approved by Qeis; 6 statements frozen. Freeze now 214.

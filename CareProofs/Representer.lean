@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C7: Representer theorem and variational inequality
 
-Status: proved; definitions and statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; definitions and statements approved by Qeis and frozen (2026-12-19).
 
 Chapter Thm 7.4 (Eq. 62, Representer theorem for Care, after Kimeldorf–Wahba 1971) and Thm 7.5
 (Eq. 63, Care-equilibrium as a variational inequality, after Stampacchia 1964); poster ledger,

@@ -919,6 +919,11 @@
   "sha256": "ab14edb7d6a61e0416f7b4000ef6d8eed2bb98288e704b9f2f7edd7d429bed88",
   "text": "(hh1 : ∑ a, h a = 1) : gibbs h V 0 = h"
  },
+ "CareProofs.isCareEquilibrium_iff_vi": {
+  "file": "Representer.lean",
+  "sha256": "e1b36446f836e7a361066ccfd53104e34779c2d3321f6dd22df9b4b122e555e0",
+  "text": "{C : I → (∀ i, E i) → ℝ} {X : ∀ i, Set (E i)} (hX : ∀ i, Convex ℝ (X i)) {ω : ∀ i, E i} (hω : ∀ i, ω i ∈ X i) {D : ∀ i, E i →L[ℝ] ℝ} (hD : ∀ i, HasFDerivWithinAt (fun y => C i (update ω i y)) (D i) (X i) (ω i)) (hconc : ∀ i, ConcaveOn ℝ (X i) (fun y => C i (update ω i y))) : IsCareEquilibrium C X ω ↔ ∀ ω' ∈ Set.pi univ X, ∑ i, D i (ω' i - ω i) ≤ 0"
+ },
  "CareProofs.isMaxOn_affine_iff": {
   "file": "Recovery.lean",
   "sha256": "5d437944aa7526ae50112f44e0ca8c0fe9085b2ddbe2b9d59acc0456ae094c16",
@@ -943,6 +948,11 @@
   "file": "Habit.lean",
   "sha256": "c1cfe1c046fc84ccc683e8532289164c6cbb80edb4a2de7692a06c60c3c9c82b",
   "text": "{p q : A → ℝ} (hp : IsProb p) (hq0 : ∀ a, 0 < q a) (hq1 : ∑ a, q a = 1) : 0 ≤ kl p q"
+ },
+ "CareProofs.le_add_fderiv_of_concaveOn": {
+  "file": "Representer.lean",
+  "sha256": "32fcaf943c1ce39c8417f373ef82293f91101214f0bb623c3b501d574f2117a3",
+  "text": "{E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {s : Set E} {f : E → ℝ} {f' : E →L[ℝ] ℝ} {x y : E} (hf : ConcaveOn ℝ s f) (hx : x ∈ s) (hy : y ∈ s) (hd : HasFDerivWithinAt f f' s x) : f y ≤ f x + f' (y - x)"
  },
  "CareProofs.log_not_unit_free": {
   "file": "LogRatio.lean",
@@ -1009,6 +1019,21 @@
   "sha256": "4de8c4919ce994f44532491fc6267f6234f4e9f84d9986f68b769c3cf26a42bc",
   "text": "[Nonempty A] (hh : ∀ a, 0 < h a) : 0 < partition h V lam"
  },
+ "CareProofs.representer_exists": {
+  "file": "Representer.lean",
+  "sha256": "3d27b4c82c5c8870fc2a36a2ab02850bcebc84e6dc923dbc3ead06050cc8390b",
+  "text": "(k : Fin N → H) (L : (Fin N → ℝ) → ℝ) {g : ℝ → ℝ} (hg : Monotone g) {f : H} (hf : ∀ h : H, L (fun j => ⟪k j, h⟫) - g ‖h‖ ≤ L (fun j => ⟪k j, f⟫) - g ‖f‖) : ∃ β : Fin N → ℝ, ∀ h : H, L (fun j => ⟪k j, h⟫) - g ‖h‖ ≤ L (fun j => ⟪k j, ∑ i, β i • k i⟫) - g ‖∑ i, β i • k i‖"
+ },
+ "CareProofs.representer_mem_span": {
+  "file": "Representer.lean",
+  "sha256": "bafd0ad30e21cc08c4c9fbb5cae12f67f9a4366e36a515c654426443bafe6503",
+  "text": "(k : Fin N → H) (L : (Fin N → ℝ) → ℝ) {g : ℝ → ℝ} (hg : StrictMono g) {f : H} (hf : ∀ h : H, L (fun j => ⟪k j, h⟫) - g ‖h‖ ≤ L (fun j => ⟪k j, f⟫) - g ‖f‖) : ∃ β : Fin N → ℝ, f = ∑ i, β i • k i"
+ },
+ "CareProofs.representer_project": {
+  "file": "Representer.lean",
+  "sha256": "f298bea019b4becca513e2797cc95b48d1d13e70dddc46f67f39e0e2cfd6fe29",
+  "text": "(k : Fin N → H) (f : H) : ∃ β : Fin N → ℝ, (∀ j, ⟪k j, ∑ i, β i • k i⟫ = ⟪k j, f⟫) ∧ ‖∑ i, β i • k i‖ ≤ ‖f‖ ∧ (f ∉ Submodule.span ℝ (range k) → ‖∑ i, β i • k i‖ < ‖f‖)"
+ },
  "CareProofs.sum_gibbs": {
   "file": "Habit.lean",
   "sha256": "41aa042188b0438d169d2b52928a7199f3227f0e962829dfccaa2c5eea6ba595",
@@ -1038,5 +1063,10 @@
   "file": "Recovery.lean",
   "sha256": "cfd397c4d93de2da6d6fc66dff650f4f3860a37d7a302b9c174524995988eaf6",
   "text": "(p : L → ℝ) (x : I → L → ℝ) : value p (∑ i, x i) = ∑ i, value p (x i)"
+ },
+ "CareProofs.vi_of_isCareEquilibrium": {
+  "file": "Representer.lean",
+  "sha256": "a549816f0166bf6beef37bda2d4f5d2490fedb2d7f10d1d02378b30b404f1d46",
+  "text": "{C : I → (∀ i, E i) → ℝ} {X : ∀ i, Set (E i)} (hX : ∀ i, Convex ℝ (X i)) {ω : ∀ i, E i} {D : ∀ i, E i →L[ℝ] ℝ} (hD : ∀ i, HasFDerivWithinAt (fun y => C i (update ω i y)) (D i) (X i) (ω i)) (heq : IsCareEquilibrium C X ω) : ∀ ω' ∈ Set.pi univ X, ∑ i, D i (ω' i - ω i) ≤ 0"
  }
 }
