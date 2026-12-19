@@ -172,6 +172,16 @@ open CareProofs
 #print axioms log_not_unit_free
 #print axioms log_ratio_nonneg
 #print axioms log_ratio_pos_iff
+#print axioms gibbs_pos
+#print axioms sum_gibbs
+#print axioms kl_nonneg
+#print axioms kl_eq_zero_iff
+#print axioms careLagrangian_le_gibbs
+#print axioms careLagrangian_eq_gibbs_iff
+#print axioms gibbs_kl_nearest
+#print axioms gibbs_kl_nearest_unique
+#print axioms gibbs_zero
+#print axioms tendsto_gibbs_zero
 LEAN
 lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

@@ -71,3 +71,7 @@
 - In `∀ᶠ N in atTop, (N : ℝ) * …` Lean infers `N : ℝ`; write `∀ᶠ N : ℕ in atTop` when the sequence is on ℕ.
 - Two-sided log bounds: `log(εdN) = log(εd) + log N` by `Real.log_mul`, then absorb constants once `log N ≥ 2|k|` (`tendsto_log_atTop … eventually_ge_atTop`).
 - This Mathlib renames `measure_add_diff` → `measure_add_sdiff`, `Set.diff_subset` → `Set.sdiff_subset`. `freeze.py` skips `private lemma` (regex anchors on `theorem|lemma` at line start).
+- `π` is notation for `Real.pi` under `open Real`: never use it as a variable name (use `pol`).
+- `continuous_finset_sum` is `continuous_finsetSum` here; `div_left_inj'` → `div_left_inj₀`.
+- `rw [lemma hh hpol]` with an implicit parameter absent from the rewritten LHS can unify it wrongly later; pass it explicitly `(lam := lam)`.
+- Avoid `unfold` on defs over ℝ before `fun_prop`: it can expose `Real.ofCauchy`; build continuity from `Continuous.mul`, `Real.continuous_exp.comp`, `continuous_finsetSum`.
