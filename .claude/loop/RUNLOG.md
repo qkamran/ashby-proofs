@@ -87,3 +87,4 @@
 - 2026-12-19: Care-Equilibrium formalisation started as library `CareProofs` (lakefile, freeze.py, check-proofs.sh extended). Item C1 (poster repair C2, arithmetic of orders) proved in Orders.lean: build OK (18,343 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. Four statements proposed, not frozen. Ashby freeze unchanged (165 frozen, 0 drifted).
 - 2026-12-19: Item C1 statements approved by Qeis and frozen (4 statements). Freeze now 169.
 - 2026-12-19: Item C2 (regimes of Theorem R(ii)) proved in Regimes.lean: build OK (18,345 jobs), no sorry/admit/axiom, axioms propext/Classical.choice/Quot.sound. Three statements proposed, not frozen.
+- 2026-12-19: Item C2 statements approved by Qeis and frozen (3 statements). Freeze now 172.

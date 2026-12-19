@@ -824,6 +824,21 @@
   "sha256": "f63c9522480115a4bf6db60e7a2c680b55c111ca5f891f2a09c3c49f52af7ff7",
   "text": ": 1000 + (1000 : ℕ).choose 2 = 500500"
  },
+ "CareProofs.gap_not_theta_rpow_three_halves": {
+  "file": "Regimes.lean",
+  "sha256": "940c14af2e9a94f8978b92a1972b76373a24d2a9c88e47dfdafbe50bbfdf9360",
+  "text": "{G δ : ℕ → ℝ} {ε₀ ε₁ d D C : ℝ} (hε₀ : 0 < ε₀) (hε : ε₀ ≤ ε₁) (hd : 0 < d) (hδ : (∀ᶠ N : ℕ in atTop, d ≤ δ N ∧ δ N ≤ D) ∨ (∀ᶠ N : ℕ in atTop, d * N ≤ δ N ∧ δ N ≤ D * N)) (hlow : ∀ᶠ N : ℕ in atTop, (N : ℝ) * log (1 + ε₀ * δ N) ≤ G N) (hup : ∀ᶠ N : ℕ in atTop, G N ≤ (N : ℝ) * log (1 + ε₁ * δ N) + C * N) : ¬ G =Θ[atTop] (fun N : ℕ => (N : ℝ) ^ ((3 : ℝ) / 2))"
+ },
+ "CareProofs.gap_theta_regimeI": {
+  "file": "Regimes.lean",
+  "sha256": "62897e799ae4aa04673604900dcfee68fb9389d18bf378a6121a5aeaccbb89d2",
+  "text": "{G δ : ℕ → ℝ} {ε₀ ε₁ d D C : ℝ} (hε₀ : 0 < ε₀) (hε : ε₀ ≤ ε₁) (hd : 0 < d) (hδ : ∀ᶠ N : ℕ in atTop, d ≤ δ N ∧ δ N ≤ D) (hlow : ∀ᶠ N : ℕ in atTop, (N : ℝ) * log (1 + ε₀ * δ N) ≤ G N) (hup : ∀ᶠ N : ℕ in atTop, G N ≤ (N : ℝ) * log (1 + ε₁ * δ N) + C * N) : G =Θ[atTop] (fun N : ℕ => (N : ℝ))"
+ },
+ "CareProofs.gap_theta_regimeII": {
+  "file": "Regimes.lean",
+  "sha256": "083f7a801db7b18d8a342b675523af960d26f1723a5774bfc02566f428f3f533",
+  "text": "{G δ : ℕ → ℝ} {ε₀ ε₁ d D C : ℝ} (hε₀ : 0 < ε₀) (hε : ε₀ ≤ ε₁) (hd : 0 < d) (hδ : ∀ᶠ N : ℕ in atTop, d * N ≤ δ N ∧ δ N ≤ D * N) (hlow : ∀ᶠ N : ℕ in atTop, (N : ℝ) * log (1 + ε₀ * δ N) ≤ G N) (hup : ∀ᶠ N : ℕ in atTop, G N ≤ (N : ℝ) * log (1 + ε₁ * δ N) + C * N) : G =Θ[atTop] (fun N : ℕ => (N : ℝ) * log N)"
+ },
  "CareProofs.nat_isLittleO_mul_log": {
   "file": "Orders.lean",
   "sha256": "8ea16eedaf82089482062dde5ced7f301aa1d7afa3ba8e7fb75cecf596305695",

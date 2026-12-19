@@ -5,7 +5,7 @@ set_option linter.style.header false
 /-!
 # Care-Equilibrium backlog item C2: the two regimes of Theorem R(ii)
 
-Status: proved; statements proposed, awaiting Qeis's approval (not frozen).
+Status: proved; statements approved by Qeis and frozen on 19 December 2026.
 
 Theorem R(ii) of the Oxford poster (Sept 2026), chapter Thm 5.3(iv), is Conditional: under
 `εᵢⱼ ∈ [ε₀, ε₁]`, `0 < ε₀ ≤ ε₁`, and feasible variations (R4) with aggregate `δ̄_N`, the
