@@ -203,6 +203,12 @@ open CareProofs
 #print axioms le_add_fderiv_of_concaveOn
 #print axioms vi_of_isCareEquilibrium
 #print axioms isCareEquilibrium_iff_vi
+#print axioms linearCouplingGap_le
+#print axioms linearCouplingGap_ge
+#print axioms linearCouplingGap_uniform
+#print axioms linearCouplingGap_concentrated
+#print axioms sharp_regimeI
+#print axioms sharp_regimeII
 LEAN
 lake env lean /tmp/care_axioms.lean 2>&1
 echo "== done: paste everything above into the chat =="

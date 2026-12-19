@@ -70,3 +70,5 @@
 - `CareProofs.representer_project`: projection onto `span ℝ (range k)` (`starProjection`, finite-dim via `FiniteDimensional.span_of_finite`) keeps every ⟪k j, ·⟫, shrinks the norm, strictly off the span (`mem_iff_norm_starProjection`); coefficients from `(Submodule.mem_span_range_iff_exists_fun ℝ).mp`.
 - `CareProofs.le_add_fderiv_of_concaveOn`: concave f on s, HasFDerivWithinAt f f' s x ⇒ f y ≤ f x + f'(y − x). Proof: path γ t = x + t•(y−x), `comp_hasDerivWithinAt` on Icc 0 1, restrict to Ioc 0 1, `hasDerivWithinAt_iff_tendsto_slope'`, `left_nhdsWithin_Ioc_neBot`, `ge_of_tendsto`.
 - `CareProofs.vi_of_isCareEquilibrium`: Fermat on convex sets via `IsMaxOn.isLocalMaxOn.hasFDerivWithinAt_nonpos` and `sub_mem_posTangentConeAt_of_segment_subset`.
+- `CareProofs.linearCouplingGap_ge`: concave chord `(x/S) log(1+ε₀S) ≤ log(1+ε₀x)` on [0,S] from `strictConcaveOn_log_Ioi.concaveOn.2` with endpoints 1 and 1+ε₀S; sum of (S−δ_i)/S is N−1.
+- `CareProofs.sharp_regimeI/II`: reuse frozen `gap_theta_regimeI/II` by supplying the hypotheses for an explicit sequence (ε₀ := ε/2 absorbs the (N−1)/N factor for N ≥ 2).

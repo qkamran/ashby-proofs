@@ -84,3 +84,6 @@
 - `real_inner_comm x y : ⟪y, x⟫ = ⟪x, y⟫`: to flip `⟪k j, z⟫` write `real_inner_comm _ (k j)`.
 - `IsMaxOn.localize` is deprecated: use `IsMaxOn.isLocalMaxOn`. Linter rejects `show` for goal changes; use `simpa using`.
 - `ConcaveOn.2` takes the weights' facts positionally: `hf.2 hx hy (show 0 ≤ 1 - t by …) ht.le (show 1 - t + t = 1 by ring)`.
+- `concaveOn_log_Ioi` does not exist here: use `strictConcaveOn_log_Ioi.concaveOn`. `if_true` is deprecated: `ite_true`.
+- `Pi.single 0 S` needs a type ascription `(Pi.single 0 S : Fin (N + 1) → ℝ)` when used as a real-valued family.
+- `Finset.filter (¬ · = 0) univ`: rewrite to `univ.erase 0` with `ext x; simp`, then `card_erase_of_mem`.
